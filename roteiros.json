@@ -1,0 +1,3397 @@
+{
+ "versao": "2026.12.12",
+ "atualizado_em": "2026-12-12",
+ "fonte": "skill roteirista-senior",
+ "roteiros": [
+  {
+   "tipo_slug": "curiosidade-ciencia",
+   "tema": "Por que o céu fica vermelho no pôr do sol?",
+   "titulo_trabalho": "Por que o céu fica vermelho no pôr do sol?",
+   "promessa": "Explicar por que o pôr do sol fica vermelho, sem dizer que o céu muda de cor.",
+   "gancho": "O céu não muda. A luz muda.",
+   "gancho_formula": "contraste + correção de crença",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "O céu não muda de cor no pôr do sol. Quem muda é o caminho da luz.",
+     "na_tela": "Pôr do sol em timelapse; uma linha luminosa do Sol até a câmera engrossa conforme ele desce.",
+     "legenda": "O céu não muda",
+     "segundos": 7,
+     "retencao": "Contraste abre a pergunta: se não é o céu, o que é?"
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Durante o dia, a luz cruza pouco ar e o azul se espalha, dominando o que você enxerga.",
+     "na_tela": "Meio-dia azul com setas curtas de luz azul se espalhando em todas as direções sobre uma cidade.",
+     "legenda": "De dia, o azul domina",
+     "segundos": 8,
+     "retencao": "Confirma o tema e prepara a virada do fim de tarde."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "No fim da tarde, o Sol fica baixo e a luz precisa atravessar uma camada bem mais espessa da atmosfera para chegar até os seus olhos.",
+     "na_tela": "Corte lateral da atmosfera: raio rasante atravessando uma faixa longa de ar até um observador no chão.",
+     "legenda": "O caminho fica muito mais longo",
+     "segundos": 9,
+     "retencao": "A imagem do trajeto longo sustenta a explicação sem fórmula."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Nesse trajeto, boa parte do azul vai se perdendo pelo caminho, espalhada para longe antes de alcançar você. É como um filtro natural gigante.",
+     "na_tela": "Animação do raio perdendo partículas azuis pelo caminho, restando tons quentes na ponta.",
+     "legenda": "O azul se perde no caminho",
+     "segundos": 9,
+     "retencao": "Metáfora do filtro torna o mecanismo memorável."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Sobram com mais força os vermelhos e laranjas, que atravessam melhor essa viagem e tingem nuvens, poeira e o horizonte inteiro ao redor.",
+     "na_tela": "Nuvens acendendo em laranja e rosa sobre o mar, com zoom lento nas bordas coloridas.",
+     "legenda": "Sobram vermelho e laranja",
+     "segundos": 9,
+     "retencao": "Payoff visual crescente antes da resposta verbal."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: o pôr do sol é vermelho porque o ar filtra o azul e deixa o vermelho chegar até você.",
+     "na_tela": "Sol encostando no horizonte; texto grande surge palavra a palavra: o ar filtra o azul.",
+     "legenda": "Resposta: o ar filtra o azul",
+     "segundos": 10,
+     "retencao": "Entrega explícita da promessa, em uma frase repetível."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Da próxima vez, repare como a cor esquenta conforme o Sol desce. Compartilhe com quem ama o fim de tarde.",
+     "na_tela": "Sequência de três céus do mesmo lugar, do dourado ao vermelho profundo, em cortes rápidos.",
+     "legenda": "Repare na próxima vez",
+     "segundos": 8,
+     "retencao": "Um único pedido, ligado à observação prometida."
+    }
+   ],
+   "verificar": [
+    "Confirmar a explicação de espalhamento com fonte de física atmosférica antes de produzir."
+   ]
+  },
+  {
+   "tipo_slug": "curiosidade-ciencia",
+   "tema": "O que acontece com seu corpo em 24 horas sem dormir",
+   "titulo_trabalho": "O que acontece com seu corpo em 24 horas sem dormir",
+   "promessa": "Mostrar, em camadas, o que degrada em 24 horas sem dormir. Conteúdo educativo, sem diagnóstico.",
+   "gancho": "Um dia sem dormir cobra tudo",
+   "gancho_formula": "prazo concreto + consequência",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Ficar vinte e quatro horas sem dormir não desliga você de uma vez. O corpo falha em camadas.",
+     "na_tela": "Relógio acelerando sobre uma mesa de trabalho; a luz da sala muda de manhã para madrugada.",
+     "legenda": "Falha em camadas",
+     "segundos": 6,
+     "retencao": "Nega o apagão único e promete degradação progressiva."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Primeiro, atenção e memória ficam instáveis: você relê a mesma frase e esquece recados simples. Isto é educativo, não diagnóstico.",
+     "na_tela": "Pessoa relendo a mesma linha na tela, com a frase duplicando e desfocando a cada leitura.",
+     "legenda": "Atenção e memória instáveis",
+     "segundos": 9,
+     "retencao": "Primeira camada concreta, com disclaimer educacional."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Depois, o humor oscila. Pequenos incômodos parecem enormes, a paciência encurta e decisões simples começam a custar muito mais energia mental do que deveriam custar.",
+     "na_tela": "Mesma fila de mercado vista duas vezes: calma de manhã, irritante e barulhenta de madrugada.",
+     "legenda": "O humor oscila",
+     "segundos": 9,
+     "retencao": "Escalada do cognitivo para o emocional."
+    },
+    {
+     "funcao": "virada",
+     "fala": "O corpo também cobra: fome e vontade de comer podem mudar, a coordenação piora e dirigir ou operar máquinas se torna perigoso de verdade.",
+     "na_tela": "Chave de carro pousada sobre a mesa e afastada com a mão, sem ninguém dirigir.",
+     "legenda": "Reflexos e coordenação pioram",
+     "segundos": 10,
+     "retencao": "Stakes sobem para segurança, sem alarmismo gráfico."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Por dentro, o cérebro tenta compensar com cochilos involuntários curtíssimos, apagões de segundos que você nem percebe, mas que interrompem atenção e reação.",
+     "na_tela": "Tela piscando em preto por frações de segundo enquanto uma conversa continua ao fundo.",
+     "legenda": "Apagões de segundos",
+     "segundos": 9,
+     "retencao": "O detalhe invisível segura até o payoff."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: em um dia sem dormir, mente, humor e reflexos degradam juntos, mesmo que você ainda se sinta acordado.",
+     "na_tela": "Três medidores lado a lado — mente, humor, reflexos — descendo juntos no mesmo ritmo.",
+     "legenda": "Mente, humor e reflexos caem",
+     "segundos": 9,
+     "retencao": "Fecha a promessa nomeando as três camadas mostradas."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se noites assim se repetem, procure ajuda profissional de saúde. Esse é o único pedido deste vídeo para você.",
+     "na_tela": "Janela amanhecendo e celular virado para baixo sobre a cama arrumada.",
+     "legenda": "Procure ajuda profissional",
+     "segundos": 8,
+     "retencao": "Um pedido responsável, sem recomendação personalizada."
+    }
+   ],
+   "verificar": [
+    "Validar cada efeito descrito com fonte médica educacional; não afirmar limiares nem equivalências com álcool sem fonte."
+   ]
+  },
+  {
+   "tipo_slug": "curiosidade-ciencia",
+   "tema": "Por que bocejar é contagioso de verdade",
+   "titulo_trabalho": "Por que bocejar é contagioso de verdade",
+   "promessa": "Explicar o contágio do bocejo com honestidade: o que se sabe e o que ainda é hipótese.",
+   "gancho": "Você bocejou só lendo isso?",
+   "gancho_formula": "teste imediato no espectador",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Você bocejou só de ler a palavra bocejo? Então seu cérebro entrou na conversa sem pedir licença.",
+     "na_tela": "Palavra BOCEJO surgindo letra a letra sobre fundo escuro, com pausa antes da última letra.",
+     "legenda": "Bocejou só de ler?",
+     "segundos": 8,
+     "retencao": "Teste corporal imediato prende nos primeiros segundos."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Bocejar não é só sono ou tédio. Ver, ouvir ou imaginar alguém bocejando pode disparar o mesmo reflexo em você.",
+     "na_tela": "Três janelas rápidas: pessoa bocejando, áudio de bocejo em forma de onda, balão de pensamento com bocejo.",
+     "legenda": "Ver, ouvir, imaginar",
+     "segundos": 7,
+     "retencao": "Amplia o fenômeno além do sono, como o título pede."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "A explicação mais estudada envolve espelhamento social: o cérebro copia sinais de outras pessoas para sincronizar o grupo, quase como um eco corporal involuntário.",
+     "na_tela": "Fileira de pessoas em um ônibus bocejando em sequência, como dominós caindo devagar.",
+     "legenda": "Espelhamento social",
+     "segundos": 10,
+     "retencao": "Mecanismo principal apresentado como explicação estudada."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Mas atenção: isso ainda é hipótese em investigação, não resposta fechada. Empatia pode participar do processo, porém não explica todos os casos que os pesquisadores observam.",
+     "na_tela": "Quadro de investigação com fios ligando empatia, imitação e alerta, um fio solto balançando.",
+     "legenda": "Ainda é hipótese",
+     "segundos": 9,
+     "retencao": "Honestidade científica vira tensão, não fraqueza."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Também se pesquisa ligação com nível de alerta e temperatura do cérebro, mas nenhuma teoria sozinha venceu o debate científico até o momento atual.",
+     "na_tela": "Termômetro e medidor de alerta disputando espaço na tela, nenhum dos dois chegando ao topo.",
+     "legenda": "Nenhuma teoria venceu",
+     "segundos": 9,
+     "retencao": "Mostra o campo aberto sem inventar consenso."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então, a resposta honesta prometida: bocejar contagia porque o cérebro imita o outro, e a ciência ainda está fechando o porquê completo disso.",
+     "na_tela": "Dois rostos de perfil, um bocejando e o outro copiando com um segundo de atraso.",
+     "legenda": "O cérebro imita o outro",
+     "segundos": 9,
+     "retencao": "Entrega a promessa e declara o limite do conhecimento."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Mande este vídeo para alguém e veja se a pessoa boceja também. O teste faz parte da graça.",
+     "na_tela": "Botão de compartilhar desenhado à mão apontando para um rosto prestes a bocejar.",
+     "legenda": "Teste com alguém",
+     "segundos": 8,
+     "retencao": "Um pedido que reproduz o fenômeno do vídeo."
+    }
+   ],
+   "verificar": [
+    "Confirmar o estado das hipóteses (espelhamento social, empatia, termorregulação) em revisão científica atual."
+   ]
+  },
+  {
+   "tipo_slug": "historia-absurda",
+   "tema": "E se o Papai Noel tivesse que entregar tudo em 1 hora?",
+   "titulo_trabalho": "E se o Papai Noel tivesse que entregar tudo em 1 hora?",
+   "promessa": "Levar a hipótese ao limite: ou quebra a física, ou o Natal vira entrega parcial.",
+   "gancho": "Uma hora para entregar o Natal",
+   "gancho_formula": "prazo impossível + escala global",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Se o Papai Noel tivesse só uma hora, o problema não seria a pressa. Seria a física pedindo demissão.",
+     "na_tela": "Cronômetro gigante de uma hora sobre um trenó parado, renas olhando para a câmera.",
+     "legenda": "A física pede demissão",
+     "segundos": 7,
+     "retencao": "Absurdo com consequência clara já no gancho."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Ele teria que escolher: entregar perfeitamente para poucas casas ou passar voando e transformar cada chaminé num borrão de presente.",
+     "na_tela": "Tela dividida: poucas casas com laço perfeito de um lado, presentes voando borrados do outro.",
+     "legenda": "Poucas perfeitas ou tudo borrado",
+     "segundos": 8,
+     "retencao": "Dilema binário fácil de acompanhar."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "As renas virariam atletas de emergência, o trenó precisaria de um freio impossível e o saco teria que se organizar sozinho, presente por presente.",
+     "na_tela": "Renas com faixa de atleta, trenó derrapando no céu e saco cuspindo presentes etiquetados em ordem.",
+     "legenda": "Renas atletas, saco autônomo",
+     "segundos": 9,
+     "retencao": "Escalada visual de comédia, item a item."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Qualquer criança acordada viraria testemunha, qualquer cachorro latindo atrasaria a rota e um único endereço errado bagunçaria o planeta inteiro naquela noite.",
+     "na_tela": "Criança de pijama na janela, cachorro latindo no quintal e GPS recalculando em pânico.",
+     "legenda": "Um erro bagunça o planeta",
+     "segundos": 9,
+     "retencao": "Stakes cômicos crescem do detalhe ao global."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "No fim, a saída seria trapacear no tempo: parar o relógio, multiplicar ajudantes ou aceitar que nem magia resolve uma logística mal planejada assim.",
+     "na_tela": "Relógio congelando no ar enquanto dezenas de ajudantes idênticos surgem dos telhados vizinhos.",
+     "legenda": "Trapacear no tempo",
+     "segundos": 9,
+     "retencao": "Três saídas absurdas preparam a escolha final."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: em uma hora, ou ele quebra as leis da física, ou o Natal vira entrega parcial para quase todo mundo.",
+     "na_tela": "Mapa-múndi acendendo só em alguns pontos enquanto o cronômetro zera em vermelho.",
+     "legenda": "Ou física quebrada, ou parcial",
+     "segundos": 10,
+     "retencao": "Payoff devolve o dilema inicial resolvido."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Escolha seu time nos comentários: magia que para o tempo ou um exército de ajudantes escondidos pelo mundo inteiro?",
+     "na_tela": "Dois cartões lado a lado, relógio congelado e exército de ajudantes, com espaço de comentário abaixo.",
+     "legenda": "Qual é o seu time?",
+     "segundos": 8,
+     "retencao": "Um pedido de escolha que continua a brincadeira."
+    }
+   ],
+   "verificar": []
+  },
+  {
+   "tipo_slug": "historia-absurda",
+   "tema": "E se seu celular cobrasse aluguel de você?",
+   "titulo_trabalho": "E se seu celular cobrasse aluguel de você?",
+   "promessa": "Transformar atenção em fatura: o que mudaria se cada minuto no celular custasse dinheiro.",
+   "gancho": "Seu celular cobrando aluguel de você",
+   "gancho_formula": "objeto cotidiano + cobrança absurda",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "E se seu celular cobrasse aluguel de você, todo mês, pelo tempo que você passa morando dentro dele?",
+     "na_tela": "Celular com plaquinha de aluga-se na tela e chave de casa pendurada na capinha.",
+     "legenda": "Aluguel pelo seu tempo",
+     "segundos": 6,
+     "retencao": "Metáfora de moradia aplicada ao hábito diário."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "A fatura chegaria detalhada: horas em redes sociais, horas em vídeos curtos e taxa extra por abrir aplicativo sem motivo nenhum.",
+     "na_tela": "Boleto sendo impresso com itens de fatura: redes sociais, vídeos curtos, aberturas sem motivo.",
+     "legenda": "A fatura detalhada",
+     "segundos": 9,
+     "retencao": "Concretiza a hipótese em itens reconhecíveis."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "De repente, rolar a tela sem pensar doeria no bolso. Antes de desbloquear, você perguntaria a si mesmo: isso aqui vale mesmo o preço cobrado?",
+     "na_tela": "Dedo pairando sobre o desbloqueio enquanto um medidor de custo sobe a cada segundo de hesitação.",
+     "legenda": "Isso vale o preço?",
+     "segundos": 9,
+     "retencao": "Muda o comportamento dentro da própria cena."
+    },
+    {
+     "funcao": "virada",
+     "fala": "As notificações virariam cobradores educados. Cada alerta tentaria puxar você de volta, porque quanto mais tempo dentro, maior o aluguel no fim do mês.",
+     "na_tela": "Notificações vestidas de cobradores batendo numa portinha desenhada na tela do aparelho.",
+     "legenda": "Notificações cobradoras",
+     "segundos": 10,
+     "retencao": "Personifica o mecanismo de retenção dos aplicativos."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Talvez a gente descobrisse que nem toda visita é necessidade. Muita abertura de tela é só hábito disfarçado de urgência, repetido sem perceber.",
+     "na_tela": "Pessoa abrindo e fechando o mesmo aplicativo no elevador, no ônibus e na fila do café.",
+     "legenda": "Hábito disfarçado de urgência",
+     "segundos": 9,
+     "retencao": "Virada reflexiva depois da comédia."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: se o celular cobrasse aluguel, você perceberia quanto da sua atenção ele já cobra de graça, todos os dias.",
+     "na_tela": "Fatura final com o total riscado e substituído pela palavra atenção em destaque.",
+     "legenda": "Ele já cobra sua atenção",
+     "segundos": 9,
+     "retencao": "Payoff nomeia o custo real por trás da hipótese."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Hoje, antes de desbloquear, pergunte se vale o aluguel. Só essa pergunta, uma vez, já muda o gesto automático.",
+     "na_tela": "Tela de bloqueio com a pergunta vale o aluguel? escrita como lembrete adesivo.",
+     "legenda": "Vale o aluguel?",
+     "segundos": 8,
+     "retencao": "Um pedido prático e pequeno para testar hoje."
+    }
+   ],
+   "verificar": []
+  },
+  {
+   "tipo_slug": "historia-absurda",
+   "tema": "E se todo mundo falasse só por rimas por um dia?",
+   "titulo_trabalho": "E se todo mundo falasse só por rimas por um dia?",
+   "promessa": "Um dia rimando: mais engraçado, mais lento e estranhamente mais honesto nas palavras.",
+   "gancho": "Um dia inteiro só rimando",
+   "gancho_formula": "regra absurda + duração fechada",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Se todo mundo falasse só por rimas por um dia, o bom-dia já viraria competição de poesia ruim.",
+     "na_tela": "Vizinhos se cumprimentando no portão com balões de fala rimando e tropeçando no ritmo.",
+     "legenda": "Competição de poesia ruim",
+     "segundos": 8,
+     "retencao": "A regra absurda aparece já na primeira cena."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "No trabalho, pedir um relatório exigiria criatividade. Quem travasse na rima ficaria em silêncio, fingindo que era estratégia profunda de reunião importante.",
+     "na_tela": "Reunião silenciosa com uma pessoa suando diante de um quadro cheio de rimas riscadas.",
+     "legenda": "Silêncio fingindo estratégia",
+     "segundos": 7,
+     "retencao": "Consequência social reconhecível e engraçada."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Discussões perderiam força, porque é difícil brigar sério terminando cada frase com som de cantiga. A raiva tropeçaria no ritmo e viraria risada.",
+     "na_tela": "Casal discutindo em balões rimados até os dois começarem a rir no meio da frase.",
+     "legenda": "A raiva tropeça no ritmo",
+     "segundos": 8,
+     "retencao": "Efeito inesperado e positivo da regra."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Mas emergências ficariam perigosas: explicar endereço, sintoma ou erro urgente rimando poderia atrasar exatamente aquilo que não pode esperar nem um minuto sequer.",
+     "na_tela": "Telefone de emergência com balões de rima embaralhando um endereço escrito às pressas.",
+     "legenda": "Emergência não rima",
+     "segundos": 9,
+     "retencao": "Stakes reais quebram o tom só cômico."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "No fim do dia, alguns virariam mestres da rima, outros economizariam palavras e muita conversa inútil simplesmente morreria, sem plateia e sem fôlego.",
+     "na_tela": "Pôr do sol sobre a cidade com balões de fala cada vez menores e mais espaçados.",
+     "legenda": "Conversa inútil morre",
+     "segundos": 9,
+     "retencao": "Fecha o arco do dia com seleção natural das palavras."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: um dia rimando deixaria o mundo mais engraçado, mais lento e, estranhamente, mais honesto na escolha das palavras.",
+     "na_tela": "Três palavras surgindo em sequência sobre a cidade ao entardecer: engraçado, lento, honesto.",
+     "legenda": "Engraçado, lento, honesto",
+     "segundos": 9,
+     "retencao": "Payoff em três termos que resumem as cenas."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Aceite o desafio por uma hora e rime suas mensagens.",
+     "na_tela": "Celular com conversa rimada e um cronômetro de uma hora ao lado da tela.",
+     "legenda": "Desafio de uma hora",
+     "segundos": 8,
+     "retencao": "Um pedido jogável que gera retorno nos comentários."
+    }
+   ],
+   "verificar": []
+  },
+  {
+   "tipo_slug": "psicologia-comportamento",
+   "tema": "Por que você compra mais quando está cansado",
+   "titulo_trabalho": "Por que você compra mais quando está cansado",
+   "promessa": "Explicar por que cansaço aumenta compras: o cérebro troca decisão cuidadosa por alívio rápido. Educacional, sem diagnóstico.",
+   "gancho": "Cansado, você compra alívio",
+   "gancho_formula": "estado + comportamento nomeado",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Quando você está cansado, seu cérebro não fica burro. Ele fica econômico, e comprar parece atalho para descansar.",
+     "na_tela": "Pessoa exausta no sofá com o carrinho de compras aberto no celular, luz baixa ao redor.",
+     "legenda": "Econômico, não burro",
+     "segundos": 7,
+     "retencao": "Tira a culpa e promete mecanismo, não sermão."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Cansaço reduz a paciência para comparar preços e ler detalhes. A oferta imediata ganha porque exige menos esforço mental naquele momento. Conteúdo educativo, sem diagnóstico.",
+     "na_tela": "Duas abas de preço lado a lado sendo fechadas sem leitura enquanto um botão comprar brilha.",
+     "legenda": "Menos esforço, mais compra",
+     "segundos": 8,
+     "retencao": "Confirma a promessa com o atalho mental central."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Além disso, recompensa rápida vira consolo: comida, roupa ou um gadget prometem alívio instantâneo para um dia que já cobrou demais de você.",
+     "na_tela": "Sacola de delivery, caixa de roupa e fone novo surgindo como troféus sobre a mesa do jantar.",
+     "legenda": "Recompensa vira consolo",
+     "segundos": 11,
+     "retencao": "Nomeia as categorias de compra por alívio."
+    },
+    {
+     "funcao": "virada",
+     "fala": "É por isso que tentações aparecem no caminho da saída, perto do caixa e na tela inicial, bem quando sua resistência está no ponto mais baixo.",
+     "na_tela": "Prateleira de doces junto ao caixa e banner de oferta ocupando a tela inicial do aparelho.",
+     "legenda": "Tentação no caminho",
+     "segundos": 9,
+     "retencao": "Mostra o ambiente explorando o estado, sem teoria da conspiração."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Não é falta de caráter: é contexto. Sono, fome e estresse mudam o peso que cada escolha parece ter na hora de decidir qualquer coisa.",
+     "na_tela": "Balança antiga pesando de um lado sono, fome e estresse, do outro um carrinho pequeno.",
+     "legenda": "É contexto, não caráter",
+     "segundos": 10,
+     "retencao": "Reenquadra sem diagnosticar ninguém."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: cansado, você compra mais porque o cérebro troca decisão cuidadosa por alívio rápido e pouco esforço mental imediato.",
+     "na_tela": "Frase de payoff surgindo sobre o carrinho fechando sozinho na tela escurecida.",
+     "legenda": "Alívio rápido vence",
+     "segundos": 10,
+     "retencao": "Entrega explícita ligando cansaço e compra."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Da próxima vez, durma antes de decidir compras não urgentes. Esse é o único pedido que deixo para você hoje.",
+     "na_tela": "Celular carregando longe da cama enquanto a pessoa apaga a luz do quarto.",
+     "legenda": "Durma antes de decidir",
+     "segundos": 8,
+     "retencao": "Um pedido único, executável na mesma noite."
+    }
+   ],
+   "verificar": [
+    "Revisar as afirmações sobre cansaço e decisão com fonte de psicologia do consumidor; manter tom educacional."
+   ]
+  },
+  {
+   "tipo_slug": "psicologia-comportamento",
+   "tema": "O truque do preço que termina em 99 no seu cérebro",
+   "titulo_trabalho": "O truque do preço que termina em 99 no seu cérebro",
+   "promessa": "Explicar o efeito do dígito esquerdo: o cérebro classifica o preço antes de calcular.",
+   "gancho": "O truque mora no primeiro número",
+   "gancho_formula": "segredo localizado + curiosidade",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Um preço terminado em noventa e nove não engana seus olhos. Ele conversa com a parte rápida do seu cérebro.",
+     "na_tela": "Etiqueta de preço gigante com o final noventa e nove pulsando sobre fundo de loja.",
+     "legenda": "Conversa com o cérebro rápido",
+     "segundos": 6,
+     "retencao": "Desloca o truque dos olhos para o cérebro."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Ao ler um valor, a gente ancora no primeiro número, o da esquerda, antes de processar o restante com calma e atenção.",
+     "na_tela": "Olho desenhado pousando primeiro no dígito da esquerda de uma etiqueta ampliada.",
+     "legenda": "Âncora no primeiro número",
+     "segundos": 9,
+     "retencao": "Nomeia o mecanismo logo nos primeiros segundos."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Por isso, R$ 99,99 parece pertencer à casa dos noventa, mesmo estando a apenas um centavo de distância da casa dos cem reais.",
+     "na_tela": "Dois preços lado a lado, noventa e nove e noventa e nove contra cem, com uma moeda de um centavo entre eles.",
+     "legenda": "Um centavo de distância",
+     "segundos": 10,
+     "retencao": "Exemplo numérico simples e verificável na tela."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Esse atalho tem nome: efeito do dígito esquerdo. O cérebro classifica primeiro, calcula depois, e a sensação de desconto aparece antes da conta.",
+     "na_tela": "Etiqueta sendo carimbada com as palavras efeito do dígito esquerdo em tinta vermelha.",
+     "legenda": "Efeito do dígito esquerdo",
+     "segundos": 10,
+     "retencao": "Dar nome ao fenômeno fixa a aprendizagem."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Ele não funciona sempre nem em todo mundo. Quando o preço importa muito, você compara, soma taxas e o truque perde força rapidamente.",
+     "na_tela": "Calculadora somando taxas sobre uma etiqueta enquanto o brilho do noventa e nove apaga.",
+     "legenda": "Nem sempre funciona",
+     "segundos": 10,
+     "retencao": "Limite honesto aumenta credibilidade do payoff."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: o noventa e nove funciona porque seu cérebro lê o começo do preço e sente economia antes de fazer a conta.",
+     "na_tela": "Primeiro dígito acendendo em verde enquanto o restante do preço fica em cinza apagado.",
+     "legenda": "Economia antes da conta",
+     "segundos": 9,
+     "retencao": "Payoff repete mecanismo e sensação em uma frase."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Na próxima compra, arredonde o preço para cima antes de decidir. Só esse gesto já enfraquece bastante o truque inteiro.",
+     "na_tela": "Mão arredondando uma etiqueta para cima com caneta, escrevendo o valor cheio ao lado.",
+     "legenda": "Arredonde para cima",
+     "segundos": 8,
+     "retencao": "Um pedido prático que aplica o aprendizado."
+    }
+   ],
+   "verificar": [
+    "Confirmar o termo efeito do dígito esquerdo e seus limites em fonte de economia comportamental."
+   ]
+  },
+  {
+   "tipo_slug": "psicologia-comportamento",
+   "tema": "Por que adiamos tudo para janeiro (e falhamos)",
+   "titulo_trabalho": "Por que adiamos tudo para janeiro (e falhamos)",
+   "promessa": "Explicar o efeito recomeço de janeiro e por que promessa sem sistema não sobrevive à rotina.",
+   "gancho": "Janeiro promete. Fevereiro cobra.",
+   "gancho_formula": "contraste de meses + fracasso anunciado",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Todo janeiro você promete uma vida nova. Em fevereiro, a vida antiga já recuperou a senha da sua rotina.",
+     "na_tela": "Calendário virando de janeiro para fevereiro enquanto alarmes antigos voltam a tocar na tela.",
+     "legenda": "A vida antiga volta",
+     "segundos": 8,
+     "retencao": "Humor reconhecível com o fracasso já anunciado."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Isso acontece porque datas marcantes criam sensação de recomeço: o calendário vira a página e o cérebro sente que também pode virar. Conteúdo educativo.",
+     "na_tela": "Página de calendário sendo virada com luz nova entrando pela janela do quarto.",
+     "legenda": "Sensação de recomeço",
+     "segundos": 7,
+     "retencao": "Nomeia o efeito que o título promete explicar."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "O problema é trocar sistema por empolgação. Meta grande, sem passo pequeno e horário definido, depende de motivação todos os dias.",
+     "na_tela": "Lista enorme de metas na parede caindo folha a folha sobre uma mesa vazia.",
+     "legenda": "Empolgação não é sistema",
+     "segundos": 12,
+     "retencao": "Contraste central entre intenção e estrutura."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Quando a primeira semana falha, vem a armadilha do tudo ou nada: já que estraguei, espero o próximo mês para recomeçar do zero outra vez.",
+     "na_tela": "Calendário com um dia riscado em vermelho e o restante do mês apagando em cinza.",
+     "legenda": "Tudo ou nada",
+     "segundos": 9,
+     "retencao": "Nomeia a armadilha que mata a meta cedo."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Quem avança costuma fazer o contrário: reduz a meta até caber num dia ruim e repete a versão mínima, mesmo sem vontade nenhuma naquele dia.",
+     "na_tela": "Meta gigante encolhendo até virar um único quadradinho marcado num calendário de parede.",
+     "legenda": "Caber num dia ruim",
+     "segundos": 10,
+     "retencao": "Solução concreta antes do payoff, sem promessa milagrosa."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: adiamos para janeiro pelo efeito recomeço, e falhamos porque promessa sem sistema não sobrevive ao contato com a rotina.",
+     "na_tela": "Frase de payoff sobre o calendário de janeiro já marcado com dias comuns, sem festa.",
+     "legenda": "Promessa sem sistema cai",
+     "segundos": 9,
+     "retencao": "Entrega as duas metades do título, adiar e falhar."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Escolha hoje uma versão mínima da sua meta e faça uma única vez. Só isso; o resto nasce da repetição paciente.",
+     "na_tela": "Quadradinho de hoje sendo marcado à mão num calendário simples de papel.",
+     "legenda": "Uma versão mínima hoje",
+     "segundos": 8,
+     "retencao": "Um pedido pequeno e imediato, sem esperar janeiro."
+    }
+   ],
+   "verificar": [
+    "Confirmar o termo efeito de recomeço (fresh start) em fonte de psicologia comportamental."
+   ]
+  },
+  {
+   "tipo_slug": "historia-real",
+   "tema": "Ele vendeu 10% da Apple por 800 dólares",
+   "titulo_trabalho": "Ele vendeu 10% da Apple por 800 dólares",
+   "promessa": "Contar a venda de Ronald Wayne em 1976: dez por cento da Apple por oitocentos dólares.",
+   "gancho": "Dez por cento por oitocentos dólares",
+   "gancho_formula": "número chocante + objeto famoso",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Ele ajudou a fundar a Apple e vendeu sua parte por oitocentos dólares. Sim, oitocentos, não oitocentos mil.",
+     "na_tela": "Contrato antigo sobre mesa de madeira com o valor oitocentos dólares circulado em vermelho.",
+     "legenda": "Oitocentos, não oitocentos mil",
+     "segundos": 7,
+     "retencao": "Número do título confirmado de imediato, sem enrolação."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Ronald Wayne era um dos fundadores, ao lado de Steve Jobs e Steve Wozniak, mas ficou pouquíssimo tempo na empresa que nascia.",
+     "na_tela": "Três cadeiras numa garagem simples dos anos setenta, uma delas já vazia e afastada.",
+     "legenda": "Um dos fundadores",
+     "segundos": 8,
+     "retencao": "Personagens nomeados e saída anunciada cedo."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Em mil novecentos e setenta e seis, ele vendeu sua participação de dez por cento por oitocentos dólares e saiu da sociedade de vez.",
+     "na_tela": "Calendário de mil novecentos e setenta e seis e assinatura sendo feita num documento simples.",
+     "legenda": "1976: vendeu e saiu",
+     "segundos": 11,
+     "retencao": "Data, percentual e valor juntos, como o título promete."
+    },
+    {
+     "funcao": "virada",
+     "fala": "A decisão costuma ser contada como cautela diante do risco: Wayne já tinha experiência com negócio próprio e temia responder pessoalmente por dívidas da empresa.",
+     "na_tela": "Pilhas de contas sobre uma mesa enquanto uma mão hesita antes de assinar outro papel.",
+     "legenda": "Cautela diante do risco",
+     "segundos": 9,
+     "retencao": "Motivo apresentado como relato comum, não certeza íntima."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Com o tempo, a Apple virou uma gigante global da tecnologia, e aqueles dez por cento passaram a simbolizar a venda mais famosa do setor inteiro.",
+     "na_tela": "Garagem simples se transformando, em cortes, numa loja moderna cheia de telas acesas.",
+     "legenda": "A venda mais famosa",
+     "segundos": 10,
+     "retencao": "Contraste entre origem humilde e escala atual, sem inventar valor."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: Ronald Wayne vendeu dez por cento da Apple, em mil novecentos e setenta e seis, por oitocentos dólares.",
+     "na_tela": "Nome, ano, percentual e valor surgindo em sequência sobre o contrato antigo.",
+     "legenda": "Wayne, 1976, 10%, US$ 800",
+     "segundos": 10,
+     "retencao": "Payoff repete os quatro dados essenciais do título."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Antes de julgar, responda nos comentários com sinceridade: você ficaria numa empresa incerta, podendo responder por dívidas, sem conhecer o futuro?",
+     "na_tela": "Pergunta escrita à mão sobre o contrato, com espaço em branco para respostas abaixo.",
+     "legenda": "Você ficaria?",
+     "segundos": 8,
+     "retencao": "Um pedido que julga a decisão sem o viés do futuro."
+    }
+   ],
+   "verificar": [
+    "Verificar data exata da venda e o motivo relatado por Wayne em fonte biográfica confiável.",
+    "Não afirmar quanto os 10% valeriam hoje sem cálculo e fonte atualizados."
+   ]
+  },
+  {
+   "tipo_slug": "historia-real",
+   "tema": "A mulher que salvou um banco com uma xícara de chá",
+   "titulo_trabalho": "A mulher que salvou um banco com uma xícara de chá: é verdade?",
+   "promessa": "Verificar a história do chá com honestidade: o que se conta, o que falta provar e o que ela ensina sobre pânico, tratando o caso como lenda sem fonte até prova em contrário.",
+   "gancho": "Um chá salvou um banco?",
+   "gancho_formula": "objeto pequeno + feito enorme + dúvida",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Uma mulher, uma xícara de chá e um banco salvo: essa história circula há anos, mas falta a parte principal.",
+     "na_tela": "Xícara de chá fumegante sobre um balcão bancário antigo, fila desfocada ao fundo.",
+     "legenda": "Falta a parte principal",
+     "segundos": 6,
+     "retencao": "Promete a história e a dúvida ao mesmo tempo."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "Na versão contada, durante um pânico bancário, ela teria servido chá com calma enquanto clientes nervosos queriam sacar tudo de uma vez.",
+     "na_tela": "Fila tensa num banco antigo e uma bandeja de chá atravessando a cena devagar.",
+     "legenda": "A versão contada",
+     "segundos": 9,
+     "retencao": "Narrativa marcada como versão, não como fato."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "A calma dela, diz a história, teria quebrado o contágio do medo: se ninguém corre para sacar, ninguém precisa correr para não ficar sem nada.",
+     "na_tela": "Fileira de clientes se acalmando um a um, como dominós parando de cair no meio.",
+     "legenda": "Calma quebra o contágio",
+     "segundos": 11,
+     "retencao": "Mecanismo do pânico explicado dentro da lenda."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Só que aqui vai o problema: sem nome, banco, cidade e data verificáveis, eu não posso afirmar que isso aconteceu exatamente assim.",
+     "na_tela": "Ficha de arquivo com campos nome, banco, cidade e data todos em branco, carimbada como sem fonte.",
+     "legenda": "Sem nome, sem fonte",
+     "segundos": 10,
+     "retencao": "A virada é a ausência de prova, dita claramente."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Histórias assim sobrevivem porque ensinam algo verdadeiro sobre pânico coletivo, mesmo quando o episódio específico não tem fonte sólida para sustentar a afirmação.",
+     "na_tela": "Xícara de chá ao lado de jornais antigos empilhados, nenhum deles aberto na página certa.",
+     "legenda": "Ensina sobre pânico",
+     "segundos": 10,
+     "retencao": "Separa a lição verdadeira do episódio incerto."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então, sendo honesto: o chá simboliza calma contra o pânico, mas o caso, do jeito contado, continua sem verificação suficiente até aqui.",
+     "na_tela": "Xícara no centro da tela com as palavras calma contra pânico surgindo no vapor.",
+     "legenda": "Calma contra o pânico",
+     "segundos": 9,
+     "retencao": "Payoff entrega a história e o seu limite, sem inventar."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você conhece uma fonte primária dessa história, deixe nos comentários. Sem fonte, a gente trata como lenda, não como fato.",
+     "na_tela": "Lupa sobre uma página em branco de jornal antigo, esperando uma referência aparecer.",
+     "legenda": "Traga a fonte",
+     "segundos": 8,
+     "retencao": "Um pedido que convida verificação em vez de crença."
+    }
+   ],
+   "verificar": [
+    "VERIFICAR PESADO: identificar a origem da história (nome, banco, cidade, data) em fonte primária ou jornalística confiável antes de afirmar qualquer detalhe.",
+    "Enquanto não houver fonte, manter a moldura de história contada/lenda e não inventar nome, banco nem desfecho."
+   ]
+  },
+  {
+   "tipo_slug": "historia-real",
+   "tema": "O Natal em que soldados inimigos jogaram futebol",
+   "titulo_trabalho": "O Natal em que soldados inimigos jogaram futebol",
+   "promessa": "Contar a trégua de Natal de 1914 com nuance: houve futebol em alguns setores, não em toda a frente.",
+   "gancho": "Inimigos jogando futebol no Natal",
+   "gancho_formula": "inimigos + gesto improvável",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "No Natal de mil novecentos e catorze, soldados inimigos saíram das trincheiras e, em alguns trechos, jogaram futebol.",
+     "na_tela": "Trincheiras lamacentas sob neve fina, com uma bola de couro antiga pousada entre elas.",
+     "legenda": "Natal de 1914",
+     "segundos": 8,
+     "retencao": "Data e feito central entregues no gancho, com nuance."
+    },
+    {
+     "funcao": "promessa",
+     "fala": "A Primeira Guerra Mundial tinha começado meses antes, e britânicos e alemães estavam frente a frente numa linha de lama, arame e frio.",
+     "na_tela": "Mapa simples da frente ocidental com duas linhas opostas e neve caindo sobre o desenho.",
+     "legenda": "Frente a frente na lama",
+     "segundos": 7,
+     "retencao": "Contexto mínimo para o improvável fazer sentido."
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Naquela noite e no dia seguinte, houve cantos, trocas de presentes, enterro de mortos e conversas entre homens que, horas antes, deveriam se matar.",
+     "na_tela": "Velas acesas sobre o parapeito da trincheira e mãos trocando pequenos pacotes no escuro.",
+     "legenda": "Cantos, presentes, conversas",
+     "segundos": 12,
+     "retencao": "Sequência de gestos que constrói a trégua."
+    },
+    {
+     "funcao": "virada",
+     "fala": "O futebol apareceu em relatos de alguns setores, não em toda a frente. A trégua foi local, frágil e sem ordem oficial de nenhum comando.",
+     "na_tela": "Bola rolando num trecho da terra de ninguém enquanto, ao longe, outros trechos seguem em silêncio tenso.",
+     "legenda": "Só em alguns setores",
+     "segundos": 9,
+     "retencao": "Nuance histórica que protege a história do exagero."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Depois, os comandantes apertaram a disciplina para evitar repetição, e a guerra voltou a engolir aqueles mesmos homens por anos a fio, sem trégua parecida.",
+     "na_tela": "Ordens escritas sendo pregadas na parede da trincheira enquanto a neve cobre a bola esquecida.",
+     "legenda": "A guerra voltou",
+     "segundos": 10,
+     "retencao": "Desfecho amargo que dá peso ao episódio."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: sim, no Natal de mil novecentos e catorze, inimigos fizeram trégua e alguns deles jogaram futebol entre as trincheiras.",
+     "na_tela": "Bola de couro no centro da terra de ninguém com a data surgindo escrita na neve.",
+     "legenda": "Sim, aconteceu em 1914",
+     "segundos": 9,
+     "retencao": "Payoff confirma o título mantendo o alguns da nuance."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Compartilhe com quem acha que humanidade e guerra não cabem na mesma frase. Essa história mostra que, infelizmente, cabem sim.",
+     "na_tela": "Duas mãos de uniformes diferentes apertadas sobre a bola, neve caindo devagar ao redor.",
+     "legenda": "Humanidade e guerra cabem",
+     "segundos": 8,
+     "retencao": "Um pedido ligado à emoção central da história."
+    }
+   ],
+   "verificar": [
+    "Verificar detalhes (cantos, trocas, enterros, setores com futebol) em fonte histórica confiável.",
+    "Não afirmar placar, times nem partida oficial sem fonte específica."
+   ]
+  },
+  {
+   "tipo_slug": "misterio-suspense",
+   "tema": "O sinal de rádio que se repete a cada 22 minutos",
+   "titulo_trabalho": "Um sinal do espaço volta a cada 22 minutos. O que é?",
+   "promessa": "Explicar o que se sabe sobre um sinal de rádio periódico de cerca de 22 minutos, por que ele intriga astrônomos e quais hipóteses naturais estão na mesa, sem afirmar origem alienígena.",
+   "gancho": "Algo no espaço tem relógio?",
+   "gancho_formula": "the-question — pergunta aberta que confirma o título e só fecha no payoff",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Algo no espaço parece ter relógio: um sinal de rádio que volta em intervalos regulares, relatados em torno de vinte e dois minutos.",
+     "na_tela": "Animação de ondas de rádio saindo de um ponto no céu; cronômetro grande marcando 22:00 e zerando",
+     "legenda": "SINAL A CADA 22 MIN?",
+     "segundos": 9,
+     "retencao": "Confirma o título na primeira frase e abre a pergunta: o que tem relógio no espaço?"
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "Não é uma mensagem decifrada nem prova de vida inteligente. É um pulso que aparece, some e reaparece com uma regularidade difícil de ignorar.",
+     "na_tela": "Pulso aparece e some numa linha do tempo; selo 'não é mensagem decifrada'",
+     "legenda": "PULSO, NÃO MENSAGEM",
+     "segundos": 9,
+     "retencao": "Corta o exagero cedo e mantém o mistério real: a regularidade."
+    },
+    {
+     "funcao": "contexto",
+     "fala": "Sinais periódicos costumam vir de objetos que giram, como faróis cósmicos. O problema é quando o ritmo não combina bem com os modelos mais comuns.",
+     "na_tela": "Farol girando ao lado de estrela girando; os dois ritmos dessincronizam",
+     "legenda": "FARÓIS CÓSMICOS GIRAM",
+     "segundos": 9,
+     "retencao": "Dá a explicação esperada para depois mostrar onde ela falha."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Se o ritmo relatado se confirmar, ele pode não caber nos modelos mais comuns, e é aí que os astrônomos precisam rever as contas.",
+     "na_tela": "Gráfico simples: ritmo esperado versus ritmo observado, com ponto de interrogação",
+     "legenda": "O RITMO NÃO FECHA",
+     "segundos": 8,
+     "retencao": "Stakes sobem: não é só curioso, pode quebrar um modelo."
+    },
+    {
+     "funcao": "hipoteses",
+     "fala": "As hipóteses discutidas são naturais: talvez um tipo incomum de estrela morta, interação com uma companheira ou um mecanismo de emissão ainda mal entendido.",
+     "na_tela": "Três cartas viram na tela: estrela morta / companheira / emissão nova",
+     "legenda": "3 HIPÓTESES NATURAIS",
+     "segundos": 9,
+     "retencao": "Lista nomeada segura porque cada carta é uma resposta possível."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: o mistério não é quem ligou, e sim qual objeto consegue pulsar nesse ritmo sem apagar.",
+     "na_tela": "Cronômetro 22:00 volta; texto 'quem? não. o quê?'",
+     "legenda": "O MISTÉRIO É O OBJETO",
+     "segundos": 8,
+     "retencao": "Payoff explícito reposiciona a pergunta e cumpre a promessa sem inventar origem."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta aqui: você aposta em estrela exótica ou em algo que a ciência ainda nem nomeou direito?",
+     "na_tela": "Duas opções de voto na tela: estrela exótica / ainda sem nome",
+     "legenda": "QUAL SUA APOSTA?",
+     "segundos": 8,
+     "retencao": "Um único pedido, ligado à pergunta aberta do gancho."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: qual objeto/sinal específico é citado como repetindo a cada ~22 minutos, com fonte primária ou de observatório]",
+    "[VERIFICAR: período exato medido, duração do pulso e desde quando é observado]",
+    "[VERIFICAR: quais hipóteses naturais os pesquisadores do caso realmente propõem]",
+    "[VERIFICAR: se há consenso de que não é interferência terrestre]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "misterio-suspense",
+   "tema": "A casa que aparece no mapa, mas não existe na rua",
+   "titulo_trabalho": "O mapa manda você para uma casa que não existe",
+   "promessa": "Mostrar por que um endereço pode existir no mapa e não na rua — erro de base, demolição não atualizada ou armadilha cartográfica — e como investigar em três checagens.",
+   "gancho": "O mapa inventou esta casa?",
+   "gancho_formula": "the-question — pergunta que confirma o título e promete explicação investigável",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Você segue o mapa, chega ao endereço e não há casa nenhuma. Só terreno, muro ou outra rua. O mapa inventou aquilo?",
+     "na_tela": "Celular com pino de localização sobre terreno vazio; câmera gira e não há casa",
+     "legenda": "CADÊ A CASA?",
+     "segundos": 9,
+     "retencao": "Confirma o título com cena concreta e abre a pergunta."
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "Isso acontece, e nem sempre é erro bobo. Um endereço fantasma pode nascer de três causas bem diferentes, e dá para separar cada uma.",
+     "na_tela": "Três ícones surgem: base de dados, demolição, armadilha",
+     "legenda": "3 CAUSAS POSSÍVEIS",
+     "segundos": 9,
+     "retencao": "Prova que há payoff: três causas nomeadas, não só mistério."
+    },
+    {
+     "funcao": "causa-1",
+     "fala": "Primeira: a base de dados errou ou ficou velha. A casa foi demolida, o lote mudou, mas o cadastro continuou vivo no aplicativo.",
+     "na_tela": "Foto antiga de casa desvanecendo sobre o terreno atual; relógio de atualização parado",
+     "legenda": "1. CADASTRO VELHO",
+     "segundos": 9,
+     "retencao": "Primeira causa simples cria base para as mais estranhas."
+    },
+    {
+     "funcao": "causa-2",
+     "fala": "Segunda: número trocado, rua renomeada ou CEP reaproveitado. O pino cai no lugar errado, mas o endereço existe em outro ponto.",
+     "na_tela": "Pino desliza pela rua até outra casa; placas de rua trocam de nome",
+     "legenda": "2. PINO NO LUGAR ERRADO",
+     "segundos": 9,
+     "retencao": "Pergunta carregada: e se nenhuma das duas explicar?"
+    },
+    {
+     "funcao": "causa-3",
+     "fala": "Terceira, a mais curiosa: cartógrafos já incluíram ruas e lugares falsos de propósito, para flagrar quem copiasse o mapa sem permissão.",
+     "na_tela": "Mapa de papel antigo; uma rua falsa acende em vermelho com lupa sobre ela",
+     "legenda": "3. ARMADILHA NO MAPA",
+     "segundos": 9,
+     "retencao": "Interrupção de padrão: o erro pode ser intencional."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Para investigar: compare imagem de satélite antiga e nova, confira o número oficial da rua e veja se o lugar aparece em mais de um mapa.",
+     "na_tela": "Checklist na tela com três itens sendo marcados um a um",
+     "legenda": "3 CHECAGENS RÁPIDAS",
+     "segundos": 9,
+     "retencao": "Payoff entrega o método prometido, executável pelo espectador."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Já caiu num endereço fantasma? Conta nos comentários o que tinha no lugar da casa.",
+     "na_tela": "Pino de mapa sobre ponto de interrogação; espaço de comentário em destaque",
+     "legenda": "JÁ ACONTECEU COM VOCÊ?",
+     "segundos": 7,
+     "retencao": "Um único pedido, pedindo a história que o vídeo acabou de destravar."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: exemplos documentados de ruas/lugares falsos inseridos como armadilha cartográfica, com fonte]",
+    "[VERIFICAR: como os principais aplicativos de mapa tratam demolições e endereços desatualizados, se for citar algum]",
+    "[VERIFICAR: qualquer caso específico de casa fantasma citado na produção]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "misterio-suspense",
+   "tema": "O navio encontrado navegando sem tripulação",
+   "titulo_trabalho": "Encontraram o navio navegando. A tripulação, não.",
+   "promessa": "Recontar o caso clássico do navio achado à deriva sem tripulação — o que foi encontrado a bordo, o que faltava e quais hipóteses sobrevivem — sem inventar desfecho.",
+   "gancho": "O navio chegou. Ninguém dentro.",
+   "gancho_formula": "the-impossible — afirmação impossível aparente que exige explicação",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Relatos contam de um navio encontrado à deriva no oceano, aparentemente navegando, sem ninguém a bordo. Para onde foi todo mundo?",
+     "na_tela": "Navio à vela em mar aberto, convés vazio; câmera percorre o convés sem ninguém",
+     "legenda": "NAVIO SEM NINGUÉM",
+     "segundos": 9,
+     "retencao": "Confirma o título e abre a pergunta central nos primeiros segundos."
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "O caso mais famoso desse tipo virou lenda do mar, mas o estranho de verdade está nos detalhes registrados por quem abordou o navio.",
+     "na_tela": "Diário de bordo antigo sendo aberto; lupa sobre anotações",
+     "legenda": "O DETALHE É O MISTÉRIO",
+     "segundos": 9,
+     "retencao": "Promete detalhe verificável, não só lenda, e segura para a abordagem."
+    },
+    {
+     "funcao": "cena",
+     "fala": "Segundo os relatos, a bordo havia sinais de vida interrompida: pertences e carga ainda presentes, como se a saída tivesse sido apressada.",
+     "na_tela": "Cabine com objetos pessoais parados no tempo; porão com carga intacta",
+     "legenda": "VIDA INTERROMPIDA",
+     "segundos": 9,
+     "retencao": "Cena concreta aumenta stakes: não parece fuga organizada."
+    },
+    {
+     "funcao": "ausencia",
+     "fala": "O que faltava chamava tanta atenção quanto o que ficou: gente, explicações e um registro claro do que aconteceu nas últimas horas.",
+     "na_tela": "Página do diário com trecho em branco em destaque; relógio parado",
+     "legenda": "FALTA A EXPLICAÇÃO",
+     "segundos": 8,
+     "retencao": "A ausência vira pergunta carregada para as hipóteses."
+    },
+    {
+     "funcao": "hipoteses",
+     "fala": "As hipóteses sérias são humanas e marítimas: medo de naufrágio, mau tempo, vapores da carga ou uma evacuação que deu muito errado.",
+     "na_tela": "Quatro cartas: naufrágio / tempestade / vapores / evacuação",
+     "legenda": "4 HIPÓTESES SÉRIAS",
+     "segundos": 9,
+     "retencao": "Lista nomeada organiza o mistério sem apelar para sobrenatural."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: nenhuma hipótese explica tudo sem deixar uma ponta solta, e é por isso que o caso sobrevive até hoje.",
+     "na_tela": "Quatro cartas com uma ponta solta piscando em cada uma",
+     "legenda": "NENHUMA FECHA TUDO",
+     "segundos": 8,
+     "retencao": "Payoff honesto: entrega o estado real do caso, sem desfecho inventado."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Qual hipótese você compraria? Vota nos comentários: tempestade, vapores da carga ou evacuação desastrosa.",
+     "na_tela": "Três opções de voto na tela sobre o navio ao fundo",
+     "legenda": "QUAL SUA HIPÓTESE?",
+     "segundos": 8,
+     "retencao": "Um único pedido que usa as hipóteses apresentadas."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: se o caso usado será o Mary Celeste: data, rota, quem o encontrou e onde, com fonte histórica]",
+    "[VERIFICAR: estado exato do navio ao ser abordado — velas, carga, pertences, bote salva-vidas e última anotação do diário]",
+    "[VERIFICAR: quais hipóteses têm respaldo em fontes históricas e quais são lenda posterior]",
+    "[VERIFICAR: número de pessoas a bordo, sem afirmar na fala antes de confirmar]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "financas-negocios",
+   "tema": "Para onde vai seu 13º salário em 7 dias",
+   "titulo_trabalho": "Seu 13º some em 7 dias. Para onde ele vai?",
+   "promessa": "Mapear os destinos mais comuns do 13º na primeira semana — dívida cara, contas do começo do ano, consumo adiado — e mostrar uma ordem simples de decisão antes de gastar.",
+   "gancho": "Seu décimo terceiro some rápido?",
+   "gancho_formula": "the-direct-address — fala direto com quem acabou de receber e sente o sumiço",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "O décimo terceiro cai na conta e, uma semana depois, parece que nunca existiu. Para onde esse dinheiro vai tão rápido?",
+     "na_tela": "Extrato bancário animado: saldo sobe e despenca em sete dias de calendário",
+     "legenda": "SUMIU EM 7 DIAS",
+     "segundos": 9,
+     "retencao": "Confirma o título e abre a pergunta que o payoff responde."
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "Quase nunca é um gasto só. São três destinos disputando o mesmo dinheiro, e dois deles nem parecem gasto quando acontecem.",
+     "na_tela": "Três setas saindo de uma nota: dívida, contas, consumo",
+     "legenda": "3 DESTINOS DISPUTANDO",
+     "segundos": 8,
+     "retencao": "Prova que há mapa completo, não sermão genérico."
+    },
+    {
+     "funcao": "destino-1",
+     "fala": "Primeiro destino: a dívida que já estava esperando. Cartão, cheque especial e parcela atrasada costumam engolir a maior fatia sem fazer barulho.",
+     "na_tela": "Fatura de cartão sendo paga; fatia grande do bolo do 13º some",
+     "legenda": "1. DÍVIDA ESPERANDO",
+     "segundos": 9,
+     "retencao": "Destino nomeado com cena reconhecível segura a identificação."
+    },
+    {
+     "funcao": "destino-2",
+     "fala": "Segundo: as contas do começo do ano que a gente paga adiantado, como impostos, matrícula e seguros, para não apertar depois.",
+     "na_tela": "Calendário de janeiro com boletos marcados sendo antecipados",
+     "legenda": "2. CONTAS DE JANEIRO",
+     "segundos": 8,
+     "retencao": "Segundo destino muda o tom: nem todo sumiço é desperdício."
+    },
+    {
+     "funcao": "destino-3",
+     "fala": "Terceiro: o consumo adiado o ano inteiro. Presente, viagem, conserto e aquele item guardado no carrinho esperando justamente esse dinheiro.",
+     "na_tela": "Carrinho de compras online com itens guardados sendo finalizado",
+     "legenda": "3. CONSUMO ADIADO",
+     "segundos": 8,
+     "retencao": "Terceiro destino fecha o mapa e prepara a ordem de decisão."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então a ordem é esta: antes de gastar, liste dívida cara, contas com data e um valor livre. Quem decide a ordem não acorda sem saber para onde foi.",
+     "na_tela": "Checklist em ordem: dívida cara, contas com data, valor livre",
+     "legenda": "DECIDA A ORDEM ANTES",
+     "segundos": 10,
+     "retencao": "Payoff entrega o método prometido, sem promessa de ganho."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Conteúdo educacional, sem recomendação personalizada. Salva para reler quando o décimo terceiro cair.",
+     "na_tela": "Botão de salvar em destaque sobre o checklist",
+     "legenda": "SALVA PARA O DIA DO PAGAMENTO",
+     "segundos": 7,
+     "retencao": "Um único pedido, útil no momento exato do tema."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: regras e prazos de pagamento do 13º salário vigentes, se forem citados na produção]",
+    "[VERIFICAR: qualquer dado de pesquisa sobre destino do 13º antes de citar percentual ou média]"
+   ],
+   "disclaimer": "Conteúdo educacional, não é recomendação financeira personalizada. Avalie sua situação e, se precisar, busque um profissional habilitado."
+  },
+  {
+   "tipo_slug": "financas-negocios",
+   "tema": "Frete grátis: quem paga a conta de verdade?",
+   "titulo_trabalho": "Frete grátis não é grátis. Quem paga?",
+   "promessa": "Explicar quem realmente paga o frete 'grátis' — preço do produto, margem da loja, ticket mínimo ou assinatura — e como comparar o custo total antes de comprar.",
+   "gancho": "Frete grátis não existe, né?",
+   "gancho_formula": "contrarian-flip — nega o senso comum do anúncio e promete o mecanismo",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Frete grátis não significa entrega sem custo. Significa que alguém pagou por você. A pergunta é: quem, e de que bolso saiu?",
+     "na_tela": "Caixa de entrega com etiqueta 'frete grátis' e uma nota saindo de trás dela",
+     "legenda": "QUEM PAGOU?",
+     "segundos": 9,
+     "retencao": "Confirma o título virando o anúncio do avesso."
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "Transportadora cobra, combustível custa e entregador recebe. Se não saiu do seu checkout, saiu de algum outro lugar da compra.",
+     "na_tela": "Caminhão de entrega, posto de combustível e entregador em sequência rápida",
+     "legenda": "A CONTA EXISTE",
+     "segundos": 8,
+     "retencao": "Prova a premissa com custos visíveis antes de revelar os bolsos."
+    },
+    {
+     "funcao": "bolso-1",
+     "fala": "Primeiro bolso: o preço do produto. A loja embute parte da entrega no valor final, e o frete some só da linha do checkout.",
+     "na_tela": "Preço do produto com uma fatia destacada rotulada 'entrega'",
+     "legenda": "1. EMBUTIDO NO PREÇO",
+     "segundos": 9,
+     "retencao": "Primeiro mecanismo nomeado; espectador começa a desconfiar do total."
+    },
+    {
+     "funcao": "bolso-2",
+     "fala": "Segundo bolso: a margem da loja, que aceita ganhar menos naquela venda para você não abandonar o carrinho na última tela.",
+     "na_tela": "Carrinho abandonado voltando ao checkout com selo de frete grátis",
+     "legenda": "2. MARGEM DA LOJA",
+     "segundos": 8,
+     "retencao": "Muda o ângulo: às vezes a loja paga para não perder a venda."
+    },
+    {
+     "funcao": "bolso-3",
+     "fala": "Terceiro bolso: você mesmo, no ticket mínimo ou na assinatura. Você compra mais itens, ou paga por mês, para o frete parecer zero.",
+     "na_tela": "Barra de 'faltam itens para frete grátis' enchendo; cartão de assinatura ao lado",
+     "legenda": "3. VOCÊ, INDIRETAMENTE",
+     "segundos": 9,
+     "retencao": "Virada que devolve a conta ao espectador sem acusar ninguém."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é simples: compare sempre o custo total, produto mais frete, na mesma loja e nas concorrentes. É o total que decide, não o selo.",
+     "na_tela": "Dois checkouts lado a lado com totais circulados, selos de frete riscados",
+     "legenda": "COMPARE O TOTAL",
+     "segundos": 10,
+     "retencao": "Payoff entrega o critério prático prometido no título."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Conteúdo educacional. Manda para aquela pessoa que só compra quando vê frete grátis.",
+     "na_tela": "Botão de compartilhar sobre caixa de entrega",
+     "legenda": "MANDA PARA QUEM AMA FRETE GRÁTIS",
+     "segundos": 7,
+     "retencao": "Um único pedido com destinatário óbvio."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: qualquer dado de custo logístico ou taxa de transportadora antes de citar número]",
+    "[VERIFICAR: regras atuais de programas de frete de marketplaces citados, se algum for nomeado]"
+   ],
+   "disclaimer": "Conteúdo educacional, não é recomendação financeira personalizada. Avalie sua situação e, se precisar, busque um profissional habilitado."
+  },
+  {
+   "tipo_slug": "financas-negocios",
+   "tema": "Por que lojas colocam o preço riscado do lado",
+   "titulo_trabalho": "O preço riscado mexe com a sua cabeça",
+   "promessa": "Explicar o efeito âncora do preço riscado, como distinguir desconto real de referência inflada e a checagem rápida antes de comprar pela 'promoção'.",
+   "gancho": "O preço riscado te engana?",
+   "gancho_formula": "the-question — pergunta direta sobre um truque que o espectador vê todo dia",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Você vê um preço riscado do lado do atual e sente que está ganhando. Mas ganhando em relação a quê, exatamente?",
+     "na_tela": "Etiqueta com preço riscado grande e preço atual menor piscando",
+     "legenda": "GANHANDO EM RELAÇÃO A QUÊ?",
+     "segundos": 8,
+     "retencao": "Confirma o título e planta a dúvida que o vídeo resolve."
+    },
+    {
+     "funcao": "confirmacao",
+     "fala": "Isso tem nome: efeito âncora. O primeiro número que você vê vira referência, e o segundo parece barato só por comparação.",
+     "na_tela": "Âncora caindo ao lado dos dois preços; o atual encolhe visualmente",
+     "legenda": "EFEITO ÂNCORA",
+     "segundos": 8,
+     "retencao": "Nomeia o mecanismo cedo, provando que há explicação, não opinião."
+    },
+    {
+     "funcao": "mecanismo",
+     "fala": "Seu cérebro não avalia o preço sozinho. Ele avalia a diferença. Por isso riscar um valor alto faz o desconto parecer maior do que é.",
+     "na_tela": "Balança comparando diferença entre preços, não o preço final",
+     "legenda": "VOCÊ COMPARA A DIFERENÇA",
+     "segundos": 9,
+     "retencao": "Aprofunda o mecanismo e prepara o alerta sobre referência falsa."
+    },
+    {
+     "funcao": "alerta",
+     "fala": "O problema começa quando o preço riscado nunca foi praticado de verdade. Aí o desconto é teatro: muda o cartaz, não o seu bolso.",
+     "na_tela": "Cartaz de promoção sendo trocado sem o preço final mudar",
+     "legenda": "DESCONTO DE TEATRO",
+     "segundos": 9,
+     "retencao": "Stakes sobem: nem todo riscado é economia real."
+    },
+    {
+     "funcao": "checagem",
+     "fala": "A checagem rápida é olhar o histórico daquele produto e comparar o preço final, com frete, em pelo menos outra loja confiável.",
+     "na_tela": "Gráfico de histórico de preço e dois preços finais lado a lado",
+     "legenda": "OLHE O HISTÓRICO",
+     "segundos": 9,
+     "retencao": "Entrega ferramenta executável antes do payoff resumir."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: preço riscado é referência, não prova de economia. Quem manda é o preço final comparado com o histórico.",
+     "na_tela": "Preço riscado desvanecendo; preço final e histórico em destaque",
+     "legenda": "REFERÊNCIA NÃO É PROVA",
+     "segundos": 9,
+     "retencao": "Payoff explícito cumpre a promessa do título."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Conteúdo educacional. Comenta: você já comprou algo só por causa do preço riscado?",
+     "na_tela": "Etiqueta riscada com espaço de comentário em destaque",
+     "legenda": "JÁ CAIU NESSA?",
+     "segundos": 7,
+     "retencao": "Um único pedido de confissão leve, ligado ao mecanismo."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: regras brasileiras de publicidade de preço e preço de referência vigentes, antes de citar norma ou órgão]",
+    "[VERIFICAR: estudo ou fonte do efeito âncora se for atribuir a algum autor]"
+   ],
+   "disclaimer": "Conteúdo educacional, não é recomendação financeira personalizada. Avalie sua situação e, se precisar, busque um profissional habilitado."
+  },
+  {
+   "tipo_slug": "ia-tecnologia",
+   "tema": "5 tarefas chatas que a IA já faz por você hoje",
+   "titulo_trabalho": "5 tarefas chatas que a IA já resolve hoje",
+   "promessa": "Listar cinco tarefas chatas e reais que ferramentas de IA já executam hoje — resumir, transcrever, organizar, rascunhar e transformar notas em lista — com o cuidado de revisão em cada uma.",
+   "gancho": "Cinco tarefas chatas, resolvidas hoje.",
+   "gancho_formula": "the-list — número mais benefício imediato, sem promessa futura",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Cinco tarefas chatas que a inteligência artificial já faz por você hoje, sem código e sem curso. A última é a que mais economiza tempo.",
+     "na_tela": "Cinco ícones de tarefa acendendo em sequência; o quinto fica borrado",
+     "legenda": "5 TAREFAS, HOJE",
+     "segundos": 8,
+     "retencao": "Confirma o título e guarda a quinta como pergunta aberta."
+    },
+    {
+     "funcao": "tarefa-1-2",
+     "fala": "Um: resumir texto longo em tópicos. Dois: transcrever áudio de reunião ou aula, para você buscar a frase exata depois, sem ouvir tudo de novo.",
+     "na_tela": "Documento longo virando tópicos; onda de áudio virando texto pesquisável",
+     "legenda": "1. RESUMIR  2. TRANSCREVER",
+     "segundos": 9,
+     "retencao": "Duas tarefas nomeadas de uma vez mantêm ritmo de lista."
+    },
+    {
+     "funcao": "tarefa-3",
+     "fala": "Três: organizar bagunça. Cole uma lista confusa de itens, gastos ou ideias e peça uma tabela limpa, agrupada por categoria.",
+     "na_tela": "Lista bagunçada se reorganizando em tabela com categorias",
+     "legenda": "3. ORGANIZAR A BAGUNÇA",
+     "segundos": 8,
+     "retencao": "Tarefa visual e imediata; espectador imagina a própria bagunça."
+    },
+    {
+     "funcao": "tarefa-4",
+     "fala": "Quatro: rascunhar o texto que você trava para começar, como e-mail difícil ou resposta educada. Você edita o tom, não parte do zero.",
+     "na_tela": "Tela em branco virando rascunho de e-mail com trechos editáveis destacados",
+     "legenda": "4. RASCUNHAR POR VOCÊ",
+     "segundos": 9,
+     "retencao": "Reconhecimento pessoal segura quem trava para escrever."
+    },
+    {
+     "funcao": "tarefa-5",
+     "fala": "Cinco: transformar notas soltas em lista de tarefas com responsáveis e prazos sugeridos. É aqui que a reunião finalmente vira ação.",
+     "na_tela": "Notas soltas virando checklist com nomes e datas",
+     "legenda": "5. NOTAS VIRAM TAREFAS",
+     "segundos": 8,
+     "retencao": "Entrega a quinta guardada no gancho, fechando a pergunta aberta."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então o cuidado é este: confira nomes, números e datas antes de usar. A IA acelera o rascunho; quem assina o resultado ainda é você.",
+     "na_tela": "Checklist de revisão: nomes, números, datas sendo conferidos",
+     "legenda": "REVISE ANTES DE USAR",
+     "segundos": 9,
+     "retencao": "Payoff honesto evita promessa mágica e aumenta confiança."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Testa hoje uma tarefa, a mais chata da sua lista.",
+     "na_tela": "Botão de salvar sobre a lista das cinco tarefas",
+     "legenda": "TESTA UMA HOJE",
+     "segundos": 7,
+     "retencao": "Um único pedido de ação imediata e pequena."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: ferramentas nomeadas na produção e se cada função está disponível no plano citado]",
+    "[VERIFICAR: limites de privacidade ao colar documentos e áudios na ferramenta escolhida]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "ia-tecnologia",
+   "tema": "Como resumir um PDF de 100 páginas em 1 minuto",
+   "titulo_trabalho": "PDF de 100 páginas resumido em 1 minuto?",
+   "promessa": "Mostrar o passo a passo para resumir um PDF longo com IA em cerca de um minuto de leitura do resultado — enviar, pedir resumo estruturado, perguntar e conferir as páginas citadas.",
+   "gancho": "Cem páginas. Um minuto. Sério?",
+   "gancho_formula": "the-clock — prazo curto mais volume grande cria tensão verificável",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Um PDF de cem páginas não precisa roubar sua tarde. Com o pedido certo, você lê o essencial em cerca de um minuto. Olha o passo a passo.",
+     "na_tela": "PDF grosso na tela; cronômetro de um minuto ao lado",
+     "legenda": "100 PÁGINAS, 1 MINUTO",
+     "segundos": 9,
+     "retencao": "Confirma o título com prazo e promete passos, não mágica."
+    },
+    {
+     "funcao": "passo-1",
+     "fala": "Passo um: envie o arquivo para uma ferramenta de IA que leia documentos e confirme que ela enxergou o texto, não só imagens escaneadas.",
+     "na_tela": "Upload do PDF com barra de progresso; texto sendo reconhecido",
+     "legenda": "PASSO 1: ENVIAR E CONFIRMAR",
+     "segundos": 9,
+     "retencao": "Primeiro passo executável; alerta de escaneado evita frustração."
+    },
+    {
+     "funcao": "passo-2",
+     "fala": "Passo dois: peça resumo em tópicos com conclusão, argumentos principais e números citados, sempre indicando a página de cada ponto.",
+     "na_tela": "Prompt sendo digitado; resumo surgindo com números de página ao lado",
+     "legenda": "PASSO 2: PEDIR COM PÁGINAS",
+     "segundos": 9,
+     "retencao": "O detalhe das páginas é o truque que diferencia de resumo comum."
+    },
+    {
+     "funcao": "passo-3",
+     "fala": "Passo três: faça três perguntas diretas ao documento, como qual é a recomendação final e o que ele admite não saber.",
+     "na_tela": "Três perguntas aparecendo sobre o documento com respostas destacadas",
+     "legenda": "PASSO 3: PERGUNTAR AO PDF",
+     "segundos": 8,
+     "retencao": "Perguntas nomeadas mostram uso real além do resumo."
+    },
+    {
+     "funcao": "passo-4",
+     "fala": "Passo quatro: abra duas ou três páginas citadas e confira se o resumo não inventou nada. Resumo bom é o que sobrevive à conferência.",
+     "na_tela": "Página citada aberta ao lado do tópico do resumo, com marca de conferido",
+     "legenda": "PASSO 4: CONFERIR A FONTE",
+     "segundos": 9,
+     "retencao": "Stakes de confiança: ensina a não aceitar resumo cegamente."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: em um minuto você tem o mapa do documento. Para decidir algo importante, leia as páginas-chave que o resumo apontou.",
+     "na_tela": "Mapa do documento com páginas-chave acesas",
+     "legenda": "MAPA, NÃO SUBSTITUTO",
+     "segundos": 9,
+     "retencao": "Payoff cumpre o prazo sem prometer leitura completa disfarçada."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Salva este passo a passo para o próximo PDF gigante que cair no seu colo.",
+     "na_tela": "Botão de salvar sobre o PDF e o cronômetro",
+     "legenda": "SALVA O PASSO A PASSO",
+     "segundos": 7,
+     "retencao": "Um único pedido ligado ao uso futuro óbvio."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: ferramenta usada na demonstração, limite de páginas/tamanho e se cita páginas de forma confiável]",
+    "[VERIFICAR: tempo real do processo na gravação, sem prometer um minuto exato se variar]",
+    "[VERIFICAR: cuidados de privacidade com documentos sensíveis na ferramenta escolhida]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "ia-tecnologia",
+   "tema": "A IA que transforma foto em vídeo: teste real",
+   "titulo_trabalho": "Foto virou vídeo com IA: teste sem maquiagem",
+   "promessa": "Testar de verdade uma IA que anima foto — mesma imagem, pedido simples — e avaliar movimento, rosto, mãos e consistência, mostrando o antes e depois sem esconder defeito.",
+   "gancho": "Esta foto vai se mexer?",
+   "gancho_formula": "the-reveal — promete mostrar o resultado na tela, começando pela foto parada",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Esta foto está parada agora. Em instantes, uma inteligência artificial vai tentar animá-la. O teste é real, e eu não vou esconder os defeitos.",
+     "na_tela": "Foto parada em tela cheia com selo 'antes'; botão de gerar ao lado",
+     "legenda": "FOTO PARADA, POR ENQUANTO",
+     "segundos": 9,
+     "retencao": "Confirma o título e promete honestidade, que vira a pergunta aberta."
+    },
+    {
+     "funcao": "metodo",
+     "fala": "O método é simples: uma foto nítida, um pedido de movimento curto e direto, e nada de trocar a imagem até sair uma perfeita.",
+     "na_tela": "Foto escolhida, pedido de movimento digitado, selo 'primeira tentativa'",
+     "legenda": "MÉTODO: SEM ESCOLHER A MELHOR",
+     "segundos": 9,
+     "retencao": "Regra do teste prova que o payoff é confiável."
+    },
+    {
+     "funcao": "criterio-1",
+     "fala": "Primeiro critério: o movimento faz sentido? Câmera e personagem se mexem de forma natural ou tudo derrete no caminho?",
+     "na_tela": "Vídeo gerado em reprodução com zoom nos trechos de movimento",
+     "legenda": "CRITÉRIO 1: MOVIMENTO",
+     "segundos": 8,
+     "retencao": "Critério nomeado transforma curiosidade em avaliação."
+    },
+    {
+     "funcao": "criterio-2",
+     "fala": "Segundo critério: rosto e mãos sobrevivem? É neles que a animação costuma entregar o truque, com dedos extras e expressão mudando sozinha.",
+     "na_tela": "Zoom em rosto e mãos do vídeo gerado, pausando nos defeitos",
+     "legenda": "CRITÉRIO 2: ROSTO E MÃOS",
+     "segundos": 9,
+     "retencao": "Aponta onde olhar; espectador passa a caçar defeito junto."
+    },
+    {
+     "funcao": "criterio-3",
+     "fala": "Terceiro critério: a cena continua a mesma do começo ao fim, ou objetos nascem, somem e trocam de lugar sem explicação?",
+     "na_tela": "Antes e depois lado a lado com objetos circulados",
+     "legenda": "CRITÉRIO 3: CONSISTÊNCIA",
+     "segundos": 8,
+     "retencao": "Terceiro critério fecha a grade de avaliação prometida."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então o teste vira esta grade: movimento, rosto e mãos, consistência. Com ela, você julga qualquer foto animada em segundos, sem cair no anúncio.",
+     "na_tela": "Grade com três critérios e espaços de nota ao lado do antes e depois",
+     "legenda": "JULGUE EM SEGUNDOS",
+     "segundos": 10,
+     "retencao": "Payoff entrega o critério reutilizável, não só o truque visual."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta aqui que foto você animaria primeiro: retrato, paisagem ou seu pet?",
+     "na_tela": "Três opções na tela: retrato, paisagem, pet",
+     "legenda": "QUAL FOTO VOCÊ ANIMARIA?",
+     "segundos": 7,
+     "retencao": "Um único pedido que projeta o teste na vida do espectador."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: ferramenta testada, plano usado, tempo e custo de geração antes de citar]",
+    "[VERIFICAR: resultado real da geração gravada — defeitos e acertos descritos devem ser os da tela]",
+    "[VERIFICAR: direitos de uso da foto animada e regras de divulgação de conteúdo gerado por IA da plataforma]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "ranking-lista",
+   "tema": "7 invenções brasileiras que o mundo usa sem saber",
+   "titulo_trabalho": "7 invenções brasileiras escondidas no seu dia",
+   "promessa": "Listar sete invenções atribuídas a brasileiros que aparecem no cotidiano — do chuveiro elétrico ao identificador de chamadas — nomeando inventor ou contexto de cada uma, com atribuições conferidas antes de gravar.",
+   "gancho": "Sete invenções brasileiras escondidas aí.",
+   "gancho_formula": "the-list — número mais orgulho escondido no cotidiano",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Sete invenções atribuídas a brasileiros, que o mundo usa sem saber, e três estão na sua casa. A última aparece toda vez que o telefone toca.",
+     "na_tela": "Casa comum com pontos de luz acendendo onde estão as invenções; telefone tocando borrado",
+     "legenda": "7 INVENÇÕES BRASILEIRAS",
+     "segundos": 10,
+     "retencao": "Confirma o título e guarda a sétima como pergunta aberta."
+    },
+    {
+     "funcao": "itens-1-2",
+     "fala": "Um: o chuveiro elétrico, atribuído a inventores brasileiros. Dois: o escorredor de arroz, também atribuído a brasileiro, padrão na cozinha.",
+     "na_tela": "Chuveiro elétrico ligado; escorredor de arroz em uso na pia",
+     "legenda": "1. CHUVEIRO ELÉTRICO  2. ESCORREDOR DE ARROZ",
+     "segundos": 9,
+     "retencao": "Dois itens domésticos nomeados criam reconhecimento imediato."
+    },
+    {
+     "funcao": "itens-3-4",
+     "fala": "Três: o soro antiofídico, atribuído a Vital Brazil, contra picadas de cobra. Quatro: a máquina de escrever atribuída a um padre brasileiro inventor.",
+     "na_tela": "Frasco de soro em laboratório; máquina de escrever antiga em museu",
+     "legenda": "3. SORO ANTIOFÍDICO  4. MÁQUINA DE ESCREVER",
+     "segundos": 8,
+     "retencao": "Sobe de utensílio para ciência, aumentando stakes da lista."
+    },
+    {
+     "funcao": "itens-5-6",
+     "fala": "Cinco: o balão dirigível atribuído a Santos Dumont, que teria contornado a Torre Eiffel. Seis: transmissões de rádio atribuídas ao padre Landell de Moura.",
+     "na_tela": "Dirigível contornando a Torre Eiffel em ilustração; aparelho de rádio antigo",
+     "legenda": "5. DIRIGÍVEL  6. RÁDIO PIONEIRO",
+     "segundos": 8,
+     "retencao": "Itens históricos nomeados; atribuição cuidadosa mantém credibilidade."
+    },
+    {
+     "funcao": "item-7",
+     "fala": "Sete: o identificador de chamadas, o bina, atribuído a inventor brasileiro, que mostra quem liga antes de você atender. Ele decide se você atende.",
+     "na_tela": "Celular tocando com número identificado em destaque",
+     "legenda": "7. IDENTIFICADOR DE CHAMADAS",
+     "segundos": 8,
+     "retencao": "Entrega o item guardado no gancho, fechando a pergunta aberta."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: a lista atribuída ao Brasil vai além de avião e futebol. Banho quente, cozinha, ciência e o número na sua tela.",
+     "na_tela": "Montagem rápida dos sete itens em grade",
+     "legenda": "ESTÁ NO SEU DIA A DIA",
+     "segundos": 10,
+     "retencao": "Payoff recapitula a promessa com os itens nomeados."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta aqui qual dessas sete você não fazia ideia que era brasileira.",
+     "na_tela": "Grade das sete invenções com espaço de comentário",
+     "legenda": "QUAL TE SURPREENDEU?",
+     "segundos": 6,
+     "retencao": "Um único pedido usando a surpresa da lista."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: atribuição e inventor de cada uma das sete invenções, com fonte confiável — chuveiro elétrico, escorredor de arroz, soro antiofídico, máquina de escrever, dirigível, rádio e identificador de chamadas]",
+    "[VERIFICAR: voo do dirigível ao redor da Torre Eiffel: data, prêmio e contexto, se citado na produção]",
+    "[VERIFICAR: se alguma atribuição é disputada internacionalmente, ajustar a fala para 'atribuída a']"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "ranking-lista",
+   "tema": "5 ceias de Natal mais caras do mundo (preço médio)",
+   "titulo_trabalho": "O que encarece uma ceia de Natal?",
+   "promessa": "Comparar cinco fatores que encarecem uma ceia de Natal — serviço, ingrediente, importação, experiência e escassez — e mostrar o critério para comparar preços sem chute. Sem ranking e sem preço inventado.",
+   "gancho": "Ceia cara nem sempre é comida cara.",
+   "gancho_formula": "contraste + critério — custo escondido além do prato",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Uma ceia de Natal pode custar caro sem o prato principal ser o vilão. Cinco fatores pesam na conta, e o último nem é comida.",
+     "na_tela": "Mesa de Natal luxuosa; etiquetas de preço em branco sendo viradas",
+     "legenda": "O QUE ENCARECE A CEIA?",
+     "segundos": 10,
+     "retencao": "Abre a comparação por critério e guarda o quinto fator; nenhum ranking ou preço é prometido."
+    },
+    {
+     "funcao": "itens-1-2",
+     "fala": "Fator um: serviço. Peru completo de restaurante em grande capital cobra equipe e reserva. Fator dois: ingrediente nobre, como frutos do mar dependentes de pesca e transporte.",
+     "na_tela": "Peru assado servido em restaurante; mesa com frutos do mar sobre gelo",
+     "legenda": "1. PERU DE RESTAURANTE  2. FRUTOS DO MAR",
+     "segundos": 11,
+     "retencao": "Dois itens nomeados com o fator de custo de cada um."
+    },
+    {
+     "funcao": "itens-3-4",
+     "fala": "Fator três: importação fora de época, que paga frete e câmbio. Fator quatro: experiência, como banquete de hotel com menu fechado, bebida e equipe dedicada.",
+     "na_tela": "Caixas de ingredientes importados com etiquetas; salão de hotel montado para banquete",
+     "legenda": "3. IMPORTADOS  4. BANQUETE DE HOTEL",
+     "segundos": 11,
+     "retencao": "Custo migra do ingrediente para a experiência, variando a lista."
+    },
+    {
+     "funcao": "item-5",
+     "fala": "Fator cinco: escassez. Ceia-encomenda disputada, com fila, reserva antecipada e edição limitada, vira evento. A disputa também entra na conta.",
+     "na_tela": "Fila de encomenda natalina; calendário de reservas lotado",
+     "legenda": "5. CEIA DISPUTADA",
+     "segundos": 9,
+     "retencao": "Entrega a quinta guardada: ritual e escassez como custo."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então o critério é este: preço de ceia só compara bem com mesma cesta, mesma cidade, mesmo ano e mesma moeda. Sem isso, qualquer ranking vira chute.",
+     "na_tela": "Cinco etiquetas com cesta, cidade, ano e moeda sendo alinhadas",
+     "legenda": "COMPARAR EXIGE CRITÉRIO",
+     "segundos": 11,
+     "retencao": "Payoff honesto entrega o método e protege contra número inventado."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta aqui: na sua casa, o que mais pesa no custo da ceia de Natal?",
+     "na_tela": "Mesa de Natal familiar com espaço de comentário",
+     "legenda": "O QUE PESA NA SUA CEIA?",
+     "segundos": 7,
+     "retencao": "Um único pedido que traz o ranking para a realidade do espectador."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: se um dia entrar ranking/preço, fonte com ano, moeda, cesta e número de pessoas — nada disso é afirmado neste roteiro]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "ranking-lista",
+   "tema": "7 animais com 'superpoderes' reais da natureza",
+   "titulo_trabalho": "7 animais com superpoderes de verdade",
+   "promessa": "Listar sete animais com habilidades reais que parecem superpoder — regeneração, resistência extrema, camuflagem, ecolocalização, visão especial, eletricidade e congelamento — nomeando o poder de cada um.",
+   "gancho": "Sete superpoderes reais, sem ficção.",
+   "gancho_formula": "the-list — número mais promessa de fato que parece inventado",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Sete animais com superpoderes reais, sem ficção e sem efeito especial. O último sobrevive a algo que mataria quase qualquer outro ser vivo.",
+     "na_tela": "Sete silhuetas de animais acendendo; a sétima fica em sombra",
+     "legenda": "7 SUPERPODERES REAIS",
+     "segundos": 9,
+     "retencao": "Confirma o título e guarda o sétimo como pergunta aberta."
+    },
+    {
+     "funcao": "itens-1-2",
+     "fala": "Um: o axolote, que regenera partes do corpo, incluindo membros. Dois: o polvo, mestre da camuflagem, que muda cor e textura para sumir no cenário.",
+     "na_tela": "Axolote nadando com destaque no membro; polvo mudando de cor sobre pedras",
+     "legenda": "1. AXOLOTE REGENERA  2. POLVO SOME",
+     "segundos": 10,
+     "retencao": "Dois poderes visuais nomeados prendem pelo espanto concreto."
+    },
+    {
+     "funcao": "itens-3-4",
+     "fala": "Três: o morcego, que enxerga pelo som usando ecolocalização. Quatro: o camarão mantis, dono de uma visão de cores muito além da nossa.",
+     "na_tela": "Morcego emitindo ondas sonoras em caverna; olhos do camarão mantis em close",
+     "legenda": "3. MORCEGO OUVE O MAPA  4. VISÃO EXTREMA",
+     "segundos": 9,
+     "retencao": "Poderes sensoriais variam a lista e mantêm ritmo."
+    },
+    {
+     "funcao": "itens-5-6",
+     "fala": "Cinco: a enguia elétrica, que gera descargas para caçar e se defender. Seis: certas rãs que suportam congelar no inverno e voltam a se mexer no degelo.",
+     "na_tela": "Enguia com faíscas ilustradas na água; rã congelada derretendo e se mexendo",
+     "legenda": "5. ENGUIA ELÉTRICA  6. RÃ QUE CONGELA",
+     "segundos": 10,
+     "retencao": "Escalada de estranheza prepara o item final guardado."
+    },
+    {
+     "funcao": "item-7",
+     "fala": "Sete: o tardígrado, microscópico e quase indestrutível, capaz de suportar condições extremas que poucos seres vivos aguentariam.",
+     "na_tela": "Tardígrado em microscópio com ícones de calor, frio e vácuo ao redor",
+     "legenda": "7. TARDÍGRADO EXTREMO",
+     "segundos": 8,
+     "retencao": "Entrega o sétimo prometido no gancho."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: a natureza já inventou regeneração, invisibilidade, radar, visão extrema, eletricidade, congelamento e resistência quase total.",
+     "na_tela": "Grade com os sete animais e o poder de cada um",
+     "legenda": "A NATUREZA INVENTOU ANTES",
+     "segundos": 9,
+     "retencao": "Payoff recapitula os sete poderes nomeados, cumprindo a promessa."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta aqui qual desses superpoderes você escolheria para você.",
+     "na_tela": "Sete ícones de poder com espaço de comentário",
+     "legenda": "QUAL VOCÊ ESCOLHERIA?",
+     "segundos": 6,
+     "retencao": "Um único pedido de escolha pessoal entre os itens."
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: limites reais de cada habilidade — regeneração do axolote, camuflagem do polvo, ecolocalização, visão do camarão mantis, descarga da enguia, congelamento de rãs e resistência do tardígrado — com fonte científica]",
+    "[VERIFICAR: qualquer número de voltagem, temperatura ou espectro de cor antes de exibir na tela]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "humor-personagem",
+   "tema": "O tio do pavê na ceia de Natal: edição 2026",
+   "titulo_trabalho": "O tio do pavê finalmente encontrou a avó",
+   "promessa": "Mostrar a esquete completa do tio do pavê sendo desarmado pela avó na ceia.",
+   "gancho": "Ele esperou o pavê só pra isso",
+   "gancho_formula": "pergunta aberta implícita + especificidade (pavê/ceia)",
+   "duracao_alvo_s": 60,
+   "verificar": [],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Ele esperou o pavê só pra fazer a mesma piada.",
+     "na_tela": "Close no tio de gorro de Papai Noel encarando a geladeira fechada; relógio da cozinha ao fundo.",
+     "legenda": "ELE ESPEROU O PAVÊ",
+     "segundos": 5,
+     "retencao": "Abre a pergunta: qual piada e quem vai reagir."
+    },
+    {
+     "funcao": "setup",
+     "fala": "Na ceia, todo mundo já conhece o roteiro: o tio senta, elogia o peru, pergunta da namoradinha e guarda a munição pra sobremesa.",
+     "na_tela": "Mesa de ceia vista de cima; tio gesticula, família troca olhares de quem já viu o filme.",
+     "legenda": "TODO MUNDO CONHECE O ROTEIRO",
+     "segundos": 9,
+     "retencao": "Reconhecimento imediato segura quem viveu a cena."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "A família tenta se defender. Escondem o pavê, servem pudim primeiro e avisam: hoje ninguém fala o nome da sobremesa em voz alta.",
+     "na_tela": "Prima empurra a travessa de pavê para o fundo da geladeira; pudim entra na mesa como isca.",
+     "legenda": "OPERAÇÃO ANTI-PAVÊ",
+     "segundos": 9,
+     "retencao": "Plano da família cria expectativa de falha."
+    },
+    {
+     "funcao": "escalada/diálogo",
+     "fala": "Ele fareja a geladeira e sussurra: 'Vocês estão escondendo alguma coisa de mim?' A prima responde: 'Só a sua dignidade, tio.'",
+     "na_tela": "Tio abre a geladeira e fareja; prima responde sem levantar da cadeira, câmera corta para a avó observando.",
+     "legenda": "SÓ A SUA DIGNIDADE, TIO",
+     "segundos": 9,
+     "retencao": "Diálogo de conflito eleva e planta a avó como virada."
+    },
+    {
+     "funcao": "escalada/clímax",
+     "fala": "Quando a travessa finalmente aparece, a mesa inteira prende a respiração. Ele levanta a colher, olha pra plateia e faz aquela pausa dramática.",
+     "na_tela": "Travessa de pavê em câmera lenta até a mesa; rostos congelados, colher erguida do tio.",
+     "legenda": "A PAUSA DRAMÁTICA",
+     "segundos": 9,
+     "retencao": "Pausa antes da piada conhecida prende até o payoff."
+    },
+    {
+     "funcao": "payoff/punchline",
+     "fala": "'É pavê ou pra comer?' Silêncio. Aí a avó, sem olhar pra ele, responde: 'É pra você lavar a louça.' A mesa explode.",
+     "na_tela": "Avó entrega uma esponja ao tio sem olhar; família rindo, tio segurando a esponja como troféu.",
+     "legenda": "É PRA VOCÊ LAVAR A LOUÇA",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: piada feita e tio desarmado pela avó."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Moral da ceia: toda família tem um tio do pavê, e toda avó tem a resposta final. Marca aqui o tio da sua família.",
+     "na_tela": "Tio lavando louça de gorro, avó comendo pavê tranquila ao lado.",
+     "legenda": "MARCA O TIO DA SUA FAMÍLIA",
+     "segundos": 9,
+     "retencao": "Um único pedido: marcar o tio, fácil de cumprir."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "humor-personagem",
+   "tema": "Quando a mãe diz 'na volta a gente compra'",
+   "titulo_trabalho": "'Na volta a gente compra': o golpe da infância",
+   "promessa": "Contar a esquete da promessa da mãe que só se cumpre anos depois, paga pelo filho.",
+   "gancho": "'Na volta a gente compra' era golpe",
+   "gancho_formula": "frase reconhecível + virada (golpe)",
+   "duracao_alvo_s": 60,
+   "verificar": [],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "'Na volta a gente compra' era o maior golpe da infância.",
+     "na_tela": "Criança colada na vitrine de brinquedos; mãe passa sem desacelerar, sacolas na mão.",
+     "legenda": "O MAIOR GOLPE DA INFÂNCIA",
+     "segundos": 5,
+     "retencao": "Frase universal abre identificação instantânea."
+    },
+    {
+     "funcao": "setup",
+     "fala": "Você via o brinquedo na vitrine, fazia cara de cachorro abandonado e ouvia a frase mágica da mãe, sem nem desacelerar o passo.",
+     "na_tela": "Close na cara de cachorro abandonado da criança; mãe aponta para frente e segue andando.",
+     "legenda": "A FRASE MÁGICA",
+     "segundos": 9,
+     "retencao": "Cena reconhecível segura pela memória afetiva."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Na sua cabeça, a volta já tinha data, hora e sacola garantida. Você passava o passeio inteiro planejando onde ia guardar o tesouro.",
+     "na_tela": "Balão de pensamento da criança: brinquedo na prateleira do quarto com holofote imaginário.",
+     "legenda": "A VOLTA JÁ TINHA DATA",
+     "segundos": 9,
+     "retencao": "Expectativa inflada prepara a queda cômica."
+    },
+    {
+     "funcao": "escalada/queda",
+     "fala": "Aí chegava a volta de verdade: outro caminho, pressa, mercado fechando e a frase fatal: 'Semana que vem a gente vê isso.'",
+     "na_tela": "Mapa animado desviando da loja; criança olhando para trás enquanto a mãe acelera.",
+     "legenda": "SEMANA QUE VEM A GENTE VÊ",
+     "segundos": 9,
+     "retencao": "Segunda frase clássica renova o reconhecimento."
+    },
+    {
+     "funcao": "virada/diálogo",
+     "fala": "Anos depois, você volta na mesma loja, compra sozinho e manda foto pra mãe: 'Voltei. Comprei.' Ela responde: 'Viu? Eu falei.'",
+     "na_tela": "Adulto na mesma vitrine segurando o brinquedo; tela de celular com a conversa com a mãe.",
+     "legenda": "VOLTEI. COMPREI.",
+     "segundos": 9,
+     "retencao": "Virada temporal e diálogo funcional preparam o payoff."
+    },
+    {
+     "funcao": "payoff/punchline",
+     "fala": "A promessa se cumpriu, só demorou uns vinte anos e quem pagou foi você. Mãe nunca erra, ela só não fala o prazo.",
+     "na_tela": "Adulto pagando no caixa; mãe ao fundo de braços cruzados com ar de vitória.",
+     "legenda": "ELA SÓ NÃO FALA O PRAZO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: promessa cumprida, com custo cômico."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você também caiu nesse golpe, comenta qual era o brinquedo que ficou esperando na vitrine até hoje na sua memória.",
+     "na_tela": "Vitrine com espaço vazio e plaquinha 'reservado desde a infância'.",
+     "legenda": "QUAL ERA O BRINQUEDO?",
+     "segundos": 9,
+     "retencao": "Um único pedido: comentar o brinquedo, memória fácil."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "humor-personagem",
+   "tema": "O vizinho que testa o som às 7h da manhã",
+   "titulo_trabalho": "O vizinho DJ das 7h da manhã",
+   "promessa": "Mostrar a escalada do vizinho que testa o som às 7h até o prédio inteiro pedir silêncio.",
+   "gancho": "Sete da manhã. Virou DJ do prédio",
+   "gancho_formula": "horário específico + personagem absurdo",
+   "duracao_alvo_s": 60,
+   "verificar": [],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Sete da manhã. O vizinho já virou DJ do prédio.",
+     "na_tela": "Relógio marcando 7h; parede do quarto vibrando, quadro torto na parede.",
+     "legenda": "7H DA MANHÃ. DJ DO PRÉDIO",
+     "segundos": 5,
+     "retencao": "Horário específico cria indignação compartilhada."
+    },
+    {
+     "funcao": "setup",
+     "fala": "Você ainda está de pijama, com um olho aberto, quando a parede começa a tremer no ritmo de um grave que ninguém pediu.",
+     "na_tela": "Personagem de pijama com um olho aberto; copo d'água tremendo na mesa de cabeceira.",
+     "legenda": "UM GRAVE QUE NINGUÉM PEDIU",
+     "segundos": 9,
+     "retencao": "Detalhe visual do grave segura pela comédia física."
+    },
+    {
+     "funcao": "escalada/diálogo",
+     "fala": "Ele testa o som como se fosse show: sobe o volume, desce, sobe de novo e grita: 'Agora sim, ficou limpo o grave!'",
+     "na_tela": "Vizinho com fones no pescoço girando botão de volume como DJ em palco imaginário.",
+     "legenda": "AGORA SIM, FICOU LIMPO!",
+     "segundos": 9,
+     "retencao": "Diálogo mostra o personagem alheio ao incômodo."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "A vizinha bate na parede. Ele entende como aplauso, aumenta mais um pouquinho e dedica a próxima música pra todo o condomínio.",
+     "na_tela": "Vizinha batendo na parede com vassoura; vizinho faz reverência de agradecimento do outro lado.",
+     "legenda": "ELE ENTENDEU COMO APLAUSO",
+     "segundos": 9,
+     "retencao": "Mal-entendido clássico eleva o conflito."
+    },
+    {
+     "funcao": "escalada/clímax",
+     "fala": "Você desce de chinelo pra conversar e encontra o síndico, a vizinha e meio prédio, todos de pijama, formando a plateia mais irritada do bairro.",
+     "na_tela": "Corredor cheio de moradores de pijama e chinelo encarando a porta do vizinho.",
+     "legenda": "A PLATEIA MAIS IRRITADA DO BAIRRO",
+     "segundos": 9,
+     "retencao": "Plateia reunida promete confronto no payoff."
+    },
+    {
+     "funcao": "payoff/punchline",
+     "fala": "Ele abre a porta, sorri e pergunta: 'Querem pedir uma música?' O síndico responde: 'Queremos o silêncio, no volume máximo, por favor.'",
+     "na_tela": "Porta se abre com luz de festa; síndico de pijama entrega o pedido com cara séria.",
+     "legenda": "SILÊNCIO NO VOLUME MÁXIMO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: pedido de silêncio como punchline."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se o seu vizinho também acorda o bairro testando som, manda esse vídeo pra ele antes das sete da manhã.",
+     "na_tela": "Celular enviando o vídeo; relógio prestes a marcar 7h ao fundo.",
+     "legenda": "MANDA ANTES DAS 7H",
+     "segundos": 9,
+     "retencao": "Um único pedido: enviar ao vizinho, com timing cômico."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "terror-leve",
+   "tema": "A lenda da noiva da estrada contada por caminhoneiros",
+   "titulo_trabalho": "A noiva da estrada: lenda de caminhoneiro",
+   "promessa": "Contar a lenda da noiva da estrada como lenda, e revelar o alerta que ela carrega.",
+   "gancho": "Caminhoneiros contam essa lenda à noite",
+   "gancho_formula": "autoridade do relato + mistério noturno",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Variantes regionais da lenda da noiva da estrada e estradas citadas nas versões mais conhecidas, antes de citar qualquer local específico."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Essa é uma lenda que caminhoneiros contam para não dirigir sozinhos à noite.",
+     "na_tela": "Cabine de caminhão à noite, faróis cortando neblina em estrada vazia; rótulo 'LENDA' na tela.",
+     "legenda": "LENDA DE CAMINHONEIRO",
+     "segundos": 5,
+     "retencao": "Rótulo de lenda e estrada vazia abrem o mistério."
+    },
+    {
+     "funcao": "setup/relato",
+     "fala": "Segundo o relato, numa curva escura, um motorista vê uma mulher de vestido branco pedindo carona, imóvel, bem no acostamento da estrada.",
+     "na_tela": "Silhueta distante de vestido branco no acostamento, vista pelo para-brisa, sem rosto visível.",
+     "legenda": "SEGUNDO O RELATO...",
+     "segundos": 9,
+     "retencao": "Imagem clássica segura sem afirmar fato."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Ele diminui, mas não para. No retrovisor, dizem, ela continua no mesmo lugar, olhando para o caminhão até sumir na curva seguinte.",
+     "na_tela": "Retrovisor mostrando a silhueta parada enquanto o caminhão se afasta na curva.",
+     "legenda": "ELA CONTINUA NO MESMO LUGAR",
+     "segundos": 9,
+     "retencao": "Retrovisor cria a pergunta: ela se mexeu ou não?"
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Mais adiante, num posto, outro caminhoneiro ouve a história e responde que já viu a mesma noiva, sempre na mesma curva, sempre de madrugada.",
+     "na_tela": "Posto de estrada de madrugada; dois caminhoneiros conversando com café na mão.",
+     "legenda": "SEMPRE NA MESMA CURVA",
+     "segundos": 9,
+     "retencao": "Segundo relato dentro da lenda aumenta a tensão."
+    },
+    {
+     "funcao": "virada",
+     "fala": "A lenda muda de cidade e de nome, mas o aviso é sempre igual: à noite, na estrada, nem toda carona deve ser aceita.",
+     "na_tela": "Mapa com pinos genéricos se apagando; placa de estrada à noite sem nome de cidade.",
+     "legenda": "NEM TODA CARONA DEVE SER ACEITA",
+     "segundos": 9,
+     "retencao": "Virada do sobrenatural para o aviso prático."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso que a lenda deixa: não uma prova do sobrenatural, mas um alerta disfarçado de história para quem dirige cansado e sozinho.",
+     "na_tela": "Motorista parando em posto iluminado para descansar; amanhecer ao fundo.",
+     "legenda": "UM ALERTA DISFARÇADO DE HISTÓRIA",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: sentido da lenda, sem afirmar fato."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você já ouviu uma versão dessa lenda, conta nos comentários de qual estrada ela era na história da sua região.",
+     "na_tela": "Estrada ao amanhecer vista da cabine; espaço livre na tela para comentários.",
+     "legenda": "DE QUAL ESTRADA ERA A SUA?",
+     "segundos": 9,
+     "retencao": "Um único pedido: contar a versão regional."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "terror-leve",
+   "tema": "O casarão abandonado que a cidade evita à noite",
+   "titulo_trabalho": "O casarão que a cidade evita à noite",
+   "promessa": "Contar o relato do casarão evitado à noite e mostrar por que a dúvida mantém o medo vivo.",
+   "gancho": "Toda cidade tem esse casarão",
+   "gancho_formula": "universalidade + mistério local",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Se for citado um casarão real, confirmar história, propriedade e permissão antes de identificar o imóvel ou o endereço."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Toda cidade tem um casarão que ninguém encara à noite.",
+     "na_tela": "Casarão escuro visto da calçada oposta; poste falhando; rótulo 'RELATO' na tela.",
+     "legenda": "NINGUÉM ENCARA À NOITE",
+     "segundos": 5,
+     "retencao": "Reconhecimento local abre a pergunta do porquê."
+    },
+    {
+     "funcao": "setup/relato",
+     "fala": "Este é um relato contado por moradores: janelas quebradas, portão rangendo e um quintal onde o mato já tomou conta de tudo.",
+     "na_tela": "Detalhes em sequência: janela quebrada, portão rangendo ao vento, mato alto no quintal.",
+     "legenda": "RELATO DOS MORADORES",
+     "segundos": 9,
+     "retencao": "Detalhes concretos constroem o cenário do medo."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Dizem que, em noites de vento, dá para ouvir passos no assoalho, mesmo com a casa vazia e trancada há muito tempo.",
+     "na_tela": "Interior escuro e vazio; assoalho de madeira em close, sem ninguém em cena.",
+     "legenda": "PASSOS NO ASSOALHO?",
+     "segundos": 9,
+     "retencao": "Som imaginado segura mais que qualquer aparição."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "As crianças atravessam a rua para passar longe. Os adultos riem, mas também apertam o passo quando a luz do poste falha.",
+     "na_tela": "Crianças atravessando a rua; adulto rindo e acelerando o passo sob o poste que falha.",
+     "legenda": "ATÉ OS ADULTOS APERTAM O PASSO",
+     "segundos": 9,
+     "retencao": "Comportamento de todos valida o medo sem afirmar fato."
+    },
+    {
+     "funcao": "virada",
+     "fala": "A explicação mais simples é vento, madeira velha e imaginação. Mas é justamente a dúvida que mantém a história viva na cidade.",
+     "na_tela": "Vento balançando galho contra a janela; madeira rangendo em close.",
+     "legenda": "VENTO, MADEIRA VELHA E IMAGINAÇÃO",
+     "segundos": 9,
+     "retencao": "Explicação racional sem matar o mistério."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "No fim, o casarão assusta menos pelo que tem dentro e mais pelo que cada morador imagina quando passa na frente dele.",
+     "na_tela": "Moradores passando e olhando de relance; casarão permanece imóvel e escuro.",
+     "legenda": "O MEDO ESTÁ NA IMAGINAÇÃO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: o medo vem da dúvida, não de prova."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se na sua cidade também existe uma casa assim, comenta o apelido que ela ganhou, sem passar o endereço de ninguém.",
+     "na_tela": "Rua vazia à noite com casas genéricas ao fundo, sem placa nem número visível.",
+     "legenda": "QUAL O APELIDO DA CASA?",
+     "segundos": 9,
+     "retencao": "Um único pedido: comentar o apelido, com cuidado de privacidade."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "terror-leve",
+   "tema": "A boneca antiga que mudava de lugar (relato de família)",
+   "titulo_trabalho": "A boneca que mudava de lugar: relato de família",
+   "promessa": "Contar o relato de família da boneca que mudava de lugar, sem afirmar o sobrenatural como fato.",
+   "gancho": "Neste relato, a boneca se mexia",
+   "gancho_formula": "relato rotulado + objeto assustador",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Origem do relato se for atribuído a uma família real; sem fonte, manter como relato genérico de família, sem nomes."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Neste relato de família, a boneca mudava de lugar sozinha.",
+     "na_tela": "Boneca antiga em prateleira, luz baixa; rótulo 'RELATO DE FAMÍLIA' na tela.",
+     "legenda": "RELATO DE FAMÍLIA",
+     "segundos": 5,
+     "retencao": "Rótulo honesto e objeto clássico abrem o mistério."
+    },
+    {
+     "funcao": "setup/relato",
+     "fala": "Segundo quem conta, ela ficava numa prateleira do quarto, antiga, de vestido desbotado, olhando sempre para a porta entreaberta do corredor.",
+     "na_tela": "Boneca de vestido desbotado na prateleira, enquadrada com a porta entreaberta ao fundo.",
+     "legenda": "OLHANDO PARA A PORTA",
+     "segundos": 9,
+     "retencao": "Detalhe do olhar para a porta planta a tensão."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Numa manhã, apareceu sentada na cadeira. Ninguém assumiu a brincadeira, e a casa inteira começou a conferir onde ela estava antes de dormir.",
+     "na_tela": "Cadeira vazia de noite; corte para a boneca sentada nela pela manhã.",
+     "legenda": "APARECEU SENTADA NA CADEIRA",
+     "segundos": 9,
+     "retencao": "Primeira mudança concreta eleva a aposta."
+    },
+    {
+     "funcao": "escalada",
+     "fala": "Na noite seguinte, dizem que ela estava virada para a parede. A avó guardou a boneca numa caixa e proibiu qualquer um de abrir.",
+     "na_tela": "Boneca virada para a parede; mãos da avó fechando a caixa com fita.",
+     "legenda": "A AVÓ PROIBIU ABRIR A CAIXA",
+     "segundos": 9,
+     "retencao": "Proibição da avó é o clímax do relato."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Pode ter sido pegadinha de primo, memória falhando ou exagero de família. O relato não prova nada, e é aí que mora o medo.",
+     "na_tela": "Primo rindo ao fundo desfocado; caixa fechada em primeiro plano.",
+     "legenda": "O RELATO NÃO PROVA NADA",
+     "segundos": 9,
+     "retencao": "Dúvida explícita mantém honestidade e tensão."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "A boneca sumiu da prateleira, mas ficou na história da família, que é o lugar onde ela continua mudando de lugar até hoje.",
+     "na_tela": "Prateleira vazia; família reunida contando a história na sala.",
+     "legenda": "ELA FICOU NA HISTÓRIA DA FAMÍLIA",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: desfecho do relato sem afirmar fato."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se a sua família guarda um relato assim, conta nos comentários, deixando claro o que é lenda e o que você viu.",
+     "na_tela": "Caixa fechada sobre a mesa, luz acesa, clima calmo de encerramento.",
+     "legenda": "O QUE É LENDA E O QUE VOCÊ VIU?",
+     "segundos": 9,
+     "retencao": "Um único pedido: contar separando lenda de testemunho."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "geografia-mundos",
+   "tema": "A cidade onde o sol não se põe por 2 meses",
+   "titulo_trabalho": "Tromsø: a cidade que fica semanas sem noite",
+   "promessa": "Explicar, com o exemplo real de Tromsø, no norte da Noruega, como uma cidade pode ficar cerca de dois meses de verão sem o sol se pôr, pelo sol da meia-noite.",
+   "gancho": "Cidade onde o sol não se põe",
+   "gancho_formula": "fenômeno impossível aparente + lugar",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "[VERIFICAR: datas exatas do período de sol da meia-noite em Tromsø em fonte oficial de turismo/astronomia; na fala, manter \"cerca de dois meses\"]",
+    "[VERIFICAR: latitude de Tromsø se for citada na produção]"
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Em Tromsø, no norte da Noruega, o sol não se põe por cerca de dois meses no verão.",
+     "na_tela": "Cidade costeira de Tromsø sob céu claro com relógio marcando meia-noite na tela.",
+     "legenda": "SOL SEM SE PÔR POR SEMANAS",
+     "segundos": 5,
+     "retencao": "Fenômeno contraintuitivo abre a pergunta do como."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Isso acontece perto dos polos, quando o eixo inclinado da Terra mantém aquela região virada para o Sol durante o verão local.",
+     "na_tela": "Globo inclinado girando, polo iluminado continuamente, seta do eixo destacada.",
+     "legenda": "O EIXO INCLINADO DA TERRA",
+     "segundos": 9,
+     "retencao": "Causa visual simples segura a explicação."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "O fenômeno tem nome: sol da meia-noite. A luz diminui, o céu muda de cor, mas a noite escura simplesmente não chega.",
+     "na_tela": "Timelapse de céu claro mudando de cor sem escurecer, relógio avançando.",
+     "legenda": "SOL DA MEIA-NOITE",
+     "segundos": 9,
+     "retencao": "Nome do fenômeno dá a sensação de resposta chegando."
+    },
+    {
+     "funcao": "consequência",
+     "fala": "Para quem mora lá, relógio vira referência principal: jantar com céu claro, dormir com cortina grossa e tentar não confundir os horários.",
+     "na_tela": "Mesa de jantar com janela clara; quarto com cortina blackout sendo fechada.",
+     "legenda": "DORMIR COM CORTINA GROSSA",
+     "segundos": 9,
+     "retencao": "Consequência humana torna o fato imaginável."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Não é o Sol que parou. É a geometria do planeta: conforme a Terra gira, aquele ponto continua recebendo luz o dia inteiro.",
+     "na_tela": "Animação da Terra girando com o ponto polar sempre na luz.",
+     "legenda": "NÃO É O SOL QUE PAROU",
+     "segundos": 9,
+     "retencao": "Correção da intuição é a virada do vídeo."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: em Tromsø há semanas de luz contínua no verão, e o motivo é a inclinação da Terra, não um mistério.",
+     "na_tela": "Cidade sob luz contínua com o globo inclinado em miniatura no canto da tela.",
+     "legenda": "O MOTIVO É A INCLINAÇÃO DA TERRA",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: fenômeno confirmado e explicado."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você moraria num lugar sem noite por semanas, comenta como você faria para dormir com o céu claro lá fora.",
+     "na_tela": "Quarto escuro por cortina com fresta de luz clara na janela.",
+     "legenda": "COMO VOCÊ DORMIRIA?",
+     "segundos": 9,
+     "retencao": "Um único pedido: comentar a estratégia de sono."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "geografia-mundos",
+   "tema": "O lugar mais quente habitado do planeta Terra",
+   "titulo_trabalho": "O lugar mais quente habitado depende da régua",
+   "promessa": "Mostrar por que o recorde de lugar mais quente habitado muda conforme o critério de medição.",
+   "gancho": "O lugar mais quente depende da régua",
+   "gancho_formula": "recorde + reviravolta de critério",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Candidatos ao recorde (máxima já registrada x maior média anual), valores e fontes meteorológicas oficiais, antes de nomear um vencedor ou citar temperaturas.",
+    "Definição de 'habitado' usada no recorde (moradores permanentes) e quais comunidades entram na disputa."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "O lugar mais quente habitado depende de como você mede.",
+     "na_tela": "Termômetro gigante sobre paisagem desértica com casas ao fundo, sem nome de lugar.",
+     "legenda": "DEPENDE DE COMO VOCÊ MEDE",
+     "segundos": 5,
+     "retencao": "Reviravolta imediata segura quem esperava um nome."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Se a medida é temperatura máxima já registrada, um lugar pode liderar. Se é média ao longo do ano, o campeão pode mudar.",
+     "na_tela": "Dois gráficos lado a lado: pico único de calor x linha de média anual.",
+     "legenda": "MÁXIMA X MÉDIA ANUAL",
+     "segundos": 9,
+     "retencao": "Dois critérios claros criam a disputa."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Também importa se há moradores permanentes, estação meteorológica confiável e registro contínuo, porque recorde sem medição séria vira só boato repetido.",
+     "na_tela": "Estação meteorológica em área habitada; caderno de registros sendo preenchido.",
+     "legenda": "RECORDE SEM MEDIÇÃO É BOATO",
+     "segundos": 9,
+     "retencao": "Critério de prova eleva a credibilidade."
+    },
+    {
+     "funcao": "consequência",
+     "fala": "Desertos extremos entram na disputa, e comunidades que vivem sob calor brutal mostram que habitar não significa conforto, significa adaptação diária.",
+     "na_tela": "Comunidade em região árida, pessoas buscando sombra em rua de terra.",
+     "legenda": "HABITAR NÃO SIGNIFICA CONFORTO",
+     "segundos": 9,
+     "retencao": "Lado humano do recorde segura o interesse."
+    },
+    {
+     "funcao": "consequência",
+     "fala": "Sombra, água, horários de trabalho e construção pensada para o calor viram parte da rotina de quem enfrenta esse clima o ano inteiro.",
+     "na_tela": "Sequência rápida: sombra de muro, jarra d'água, trabalho ao amanhecer, casa de paredes grossas.",
+     "legenda": "ADAPTAÇÃO TODO DIA",
+     "segundos": 9,
+     "retencao": "Detalhes de rotina tornam o calor concreto."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Por isso, a resposta honesta é: existe disputa pelo recorde, e o vencedor muda conforme o critério que você escolhe para medir.",
+     "na_tela": "Pódio vazio com dois termômetros empatados sob sol forte.",
+     "legenda": "O VENCEDOR MUDA COM O CRITÉRIO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: recorde explicado sem inventar vencedor."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comenta qual critério você acha mais justo: o dia mais quente já registrado ou a média de calor do ano inteiro?",
+     "na_tela": "Tela dividida: um dia de sol extremo x calendário inteiro sob sol.",
+     "legenda": "QUAL CRITÉRIO É MAIS JUSTO?",
+     "segundos": 9,
+     "retencao": "Um único pedido: escolher o critério nos comentários."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "geografia-mundos",
+   "tema": "A ilha brasileira que muda de tamanho com a maré",
+   "titulo_trabalho": "A ilha brasileira que a maré apaga",
+   "promessa": "Explicar como uma ilha brasileira de banco de areia aparece na maré baixa e some na maré alta.",
+   "gancho": "Ilha brasileira que some na maré",
+   "gancho_formula": "lugar próximo + desaparecimento",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Ilha/banco de areia brasileiro específico a citar (nome e estado), antes de nomear o local na fala.",
+    "Regras e horários de visitação e tábua de marés do local escolhido, se forem mencionados."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Tem ilha brasileira que aparece e some com a maré.",
+     "na_tela": "Banco de areia surgindo entre águas rasas, barco ao fundo, sem placa de local.",
+     "legenda": "APARECE E SOME COM A MARÉ",
+     "segundos": 5,
+     "retencao": "Desaparecimento abre a pergunta do como."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Em bancos de areia rasos, a maré baixa expõe uma faixa de areia que, horas depois, fica coberta pela água de novo.",
+     "na_tela": "Timelapse da faixa de areia sendo coberta pela água subindo.",
+     "legenda": "A MARÉ BAIXA EXPÕE A AREIA",
+     "segundos": 9,
+     "retencao": "Timelapse visual prova o fenômeno sem números."
+    },
+    {
+     "funcao": "consequência",
+     "fala": "Quem visita precisa olhar a tábua de marés antes de ir, porque o caminho de volta pode desaparecer sob o mar.",
+     "na_tela": "Pessoa consultando tábua de marés no celular com o banco de areia ao fundo.",
+     "legenda": "OLHE A TÁBUA DE MARÉS",
+     "segundos": 9,
+     "retencao": "Risco prático cria tensão real."
+    },
+    {
+     "funcao": "consequência",
+     "fala": "Barcos levam visitantes na janela certa, e o passeio tem hora para acabar: quando a água sobe, a ilha encolhe rapidamente.",
+     "na_tela": "Barcos ancorados junto ao banco de areia; água subindo pelas bordas da faixa.",
+     "legenda": "O PASSEIO TEM HORA PARA ACABAR",
+     "segundos": 9,
+     "retencao": "Prazo natural do passeio segura até o payoff."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Não é mágica nem ilha flutuante. É areia acumulada em água rasa, moldada por correnteza, vento e pelo sobe e desce da maré.",
+     "na_tela": "Corte transversal animado: banco de areia submerso, correnteza e nível da maré.",
+     "legenda": "NÃO É MÁGICA, É AREIA RASA",
+     "segundos": 9,
+     "retencao": "Explicação simples desmonta o mistério."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então ela muda de tamanho porque parte dela só existe fora d'água na maré baixa; na maré alta, o mar retoma o espaço.",
+     "na_tela": "Mesmo ângulo em dois momentos: ilha larga na maré baixa, só água na maré alta.",
+     "legenda": "O MAR RETOMA O ESPAÇO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: mudança de tamanho explicada."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você visitaria uma ilha com hora para sumir, comenta se iria de barco ou esperaria a maré baixar de novo.",
+     "na_tela": "Barco se afastando enquanto a faixa de areia encolhe ao fundo.",
+     "legenda": "IRIA DE BARCO OU ESPERARIA?",
+     "segundos": 9,
+     "retencao": "Um único pedido: escolher como visitaria."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "animais-natureza",
+   "tema": "O polvo que resolve quebra-cabeças para comer",
+   "titulo_trabalho": "O polvo que abre o pote para comer",
+   "promessa": "Mostrar como o polvo resolve quebra-cabeças e recipientes fechados para alcançar comida.",
+   "gancho": "Polvo abrindo pote para comer",
+   "gancho_formula": "animal + tarefa humana inesperada",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Estudo/experimento específico com polvos e recipientes ou quebra-cabeças (espécie e instituição), antes de citar espécie, tempo ou resultado exato.",
+    "Afirmação sobre ventosas sensíveis ao gosto: confirmar a formulação correta antes de publicar."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Um polvo pode abrir um pote fechado só para conseguir comida.",
+     "na_tela": "Polvo em aquário com braços sobre pote fechado com alimento visível dentro.",
+     "legenda": "ABRINDO O POTE PARA COMER",
+     "segundos": 5,
+     "retencao": "Tarefa humana em animal abre curiosidade imediata."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Em testes com quebra-cabeças e recipientes fechados, polvos exploram com os braços, tateiam, puxam e tentam de novo até alcançar o alimento.",
+     "na_tela": "Braços do polvo tateando tampa e bordas do recipiente em sequência de tentativas.",
+     "legenda": "TATEIA, PUXA E TENTA DE NOVO",
+     "segundos": 9,
+     "retencao": "Processo visível segura pela expectativa da abertura."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "O truque não é força bruta: é tentativa, memória e curiosidade. Eles aprendem com o que funcionou e repetem a estratégia depois.",
+     "na_tela": "Polvo repetindo o movimento que funcionou, agora mais rápido, em novo recipiente.",
+     "legenda": "TENTATIVA, MEMÓRIA E CURIOSIDADE",
+     "segundos": 9,
+     "retencao": "Aprendizado eleva o polvo além do truque."
+    },
+    {
+     "funcao": "detalhe",
+     "fala": "Os braços têm ventosas sensíveis ao toque e ao gosto, então cada braço investiga o objeto como se fosse uma mão curiosa.",
+     "na_tela": "Close nas ventosas aderindo e soltando da tampa do pote.",
+     "legenda": "CADA BRAÇO É UMA MÃO CURIOSA",
+     "segundos": 9,
+     "retencao": "Detalhe sensorial renova o interesse no meio."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Isso não significa que o polvo pense como gente. Significa que resolver problema para comer faz parte do repertório dele.",
+     "na_tela": "Polvo alcançando o alimento sem antropomorfizar; sem roupa nem fala humana.",
+     "legenda": "NÃO PENSA COMO GENTE",
+     "segundos": 9,
+     "retencao": "Correção honesta sem quebrar o encanto."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "A promessa se cumpre assim: diante de um quebra-cabeça com comida, o polvo testa, aprende e encontra um caminho para abrir.",
+     "na_tela": "Pote aberto, polvo pegando o alimento com um braço.",
+     "legenda": "TESTA, APRENDE E ABRE",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: quebra-cabeça resolvido pela comida."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você quer ver outro animal resolvendo problema para comer, comenta qual espécie deveria ser a próxima da série.",
+     "na_tela": "Aquário vazio com pote fechado esperando o próximo animal.",
+     "legenda": "QUAL ESPÉCIE É A PRÓXIMA?",
+     "segundos": 9,
+     "retencao": "Um único pedido: indicar a próxima espécie."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "animais-natureza",
+   "tema": "Por que os gatos amassam pãozinho com as patas",
+   "titulo_trabalho": "Por que seu gato amassa pãozinho em você",
+   "promessa": "Explicar o pãozinho dos gatos: memória de filhote, conforto e marcação de cheiro.",
+   "gancho": "Seu gato amassa pãozinho por isso",
+   "gancho_formula": "comportamento familiar + causa oculta",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Formulação veterinária/comportamental sobre kneading: estímulo do leite, glândulas de cheiro nas patas e sinais de tensão, antes de publicar como fato."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Seu gato amassa pãozinho porque isso vem da infância.",
+     "na_tela": "Gato adulto amassando cobertor com as patas dianteiras em ritmo alternado.",
+     "legenda": "VEM DA INFÂNCIA",
+     "segundos": 5,
+     "retencao": "Comportamento familiar com causa oculta abre o vídeo."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Filhotes pressionam a barriga da mãe com as patinhas para estimular o leite, e esse gesto pode acompanhar o gato adulto.",
+     "na_tela": "Gatinhos junto à mãe pressionando com as patinhas, cena suave e breve.",
+     "legenda": "O GESTO DO FILHOTE",
+     "segundos": 9,
+     "retencao": "Origem do gesto responde metade da pergunta."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Quando ele amassa seu colo, cobertor ou almofada, geralmente é sinal de conforto, relaxamento e de que ele se sente seguro ali.",
+     "na_tela": "Gato amassando colo de pessoa, olhos semicerrados, ronronando.",
+     "legenda": "SINAL DE CONFORTO E SEGURANÇA",
+     "segundos": 9,
+     "retencao": "Leitura emocional que o dono quer confirmar."
+    },
+    {
+     "funcao": "detalhe",
+     "fala": "As patas também têm glândulas de cheiro, então amassar pode deixar a marca dele no lugar favorito, como quem diz: isso é meu.",
+     "na_tela": "Close nas almofadinhas das patas pressionando o cobertor favorito.",
+     "legenda": "ISSO É MEU",
+     "segundos": 9,
+     "retencao": "Detalhe novo no meio renova a explicação."
+    },
+    {
+     "funcao": "virada",
+     "fala": "Nem todo gato faz, e nem sempre é carinho: se ele estiver tenso, com orelhas baixas, melhor respeitar o espaço dele.",
+     "na_tela": "Gato com orelhas baixas se afastando; mão recuando com respeito.",
+     "legenda": "NEM SEMPRE É CARINHO",
+     "segundos": 9,
+     "retencao": "Nuance evita leitura errada do comportamento."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Resumindo a promessa: o pãozinho mistura memória de filhote, conforto e marcação de cheiro, tudo com as patinhas trabalhando em ritmo.",
+     "na_tela": "Gato amassando cobertor em plano aberto, tranquilo, com os três motivos em texto na tela.",
+     "legenda": "MEMÓRIA, CONFORTO E CHEIRO",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: as três causas reunidas."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se o seu gato amassa pãozinho em você, comenta onde ele prefere fazer isso: colo, cobertor ou travesseiro da casa.",
+     "na_tela": "Três opções visuais lado a lado: colo, cobertor e travesseiro.",
+     "legenda": "COLO, COBERTOR OU TRAVESSEIRO?",
+     "segundos": 9,
+     "retencao": "Um único pedido: comentar o lugar favorito."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "animais-natureza",
+   "tema": "A ave que imita o som de uma motosserra",
+   "titulo_trabalho": "A ave que imita uma motosserra na floresta",
+   "promessa": "Mostrar que a ave-lira copia sons do ambiente, inclusive o de uma motosserra.",
+   "gancho": "Uma ave imitando uma motosserra",
+   "gancho_formula": "animal + som de máquina improvável",
+   "duracao_alvo_s": 60,
+   "verificar": [
+    "Espécie de ave-lira e registro/gravação da imitação de motosserra (fonte e local), antes de citar espécie exata ou reproduzir áudio de terceiros.",
+    "Função da imitação (atração de parceiras/território) na formulação correta para a espécie citada."
+   ],
+   "beats": [
+    {
+     "funcao": "gancho/setup",
+     "fala": "Uma ave pode imitar o som de uma motosserra ligando.",
+     "na_tela": "Ave de cauda longa em floresta; ícone de onda sonora de motosserra saindo do bico, sem áudio de terceiros.",
+     "legenda": "IMITANDO UMA MOTOSSERRA",
+     "segundos": 5,
+     "retencao": "Contraste ave/máquina abre curiosidade sonora."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "A ave-lira, da Austrália, é famosa por copiar sons do ambiente: outras aves, alarmes e até ruídos de máquinas feitas por humanos.",
+     "na_tela": "Ave-lira em galho com ícones de sons ao redor: pássaro, alarme, máquina.",
+     "legenda": "COPIA SONS DO AMBIENTE",
+     "segundos": 9,
+     "retencao": "Repertório amplo prepara o exemplo extremo."
+    },
+    {
+     "funcao": "explicação",
+     "fala": "Ela aprende ouvindo e praticando, ajustando a voz até reproduzir timbre, ritmo e aquela subida barulhenta típica de uma motosserra ligando.",
+     "na_tela": "Onda sonora animada subindo em volume e tom, sincronizada ao bico da ave.",
+     "legenda": "TIMBRE, RITMO E A SUBIDA DO SOM",
+     "segundos": 9,
+     "retencao": "Detalhe do aprendizado segura a explicação."
+    },
+    {
+     "funcao": "detalhe",
+     "fala": "Para a ave, imitar bem pode impressionar parceiras e marcar presença no território, mostrando repertório, memória e controle vocal impressionante.",
+     "na_tela": "Ave-lira exibindo a cauda em leque no chão da floresta.",
+     "legenda": "REPERTÓRIO, MEMÓRIA E CONTROLE VOCAL",
+     "segundos": 9,
+     "retencao": "Função do comportamento dá sentido à imitação."
+    },
+    {
+     "funcao": "virada",
+     "fala": "O mais estranho é o contraste: um pássaro elegante, de cauda longa, soltando som de obra no meio da floresta australiana.",
+     "na_tela": "Plano aberto da floresta silenciosa com a ave pequena no centro do quadro.",
+     "legenda": "SOM DE OBRA NA FLORESTA",
+     "segundos": 9,
+     "retencao": "Contraste visual reforça o absurdo do fato."
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então a promessa se cumpre: a ave-lira copia a motosserra porque copiar sons do ambiente é justamente a especialidade dela.",
+     "na_tela": "Ave-lira cantando com a onda sonora da motosserra desenhada na tela.",
+     "legenda": "COPIAR SONS É A ESPECIALIDADE DELA",
+     "segundos": 10,
+     "retencao": "Entrega a promessa: imitação explicada pela especialidade."
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Se você quer ouvir outra imitação absurda da natureza, comenta qual som animal deveria entrar no próximo vídeo desta série nova de natureza.",
+     "na_tela": "Floresta ao entardecer com espaço livre na tela para comentários.",
+     "legenda": "QUAL SOM ENTRA NO PRÓXIMO?",
+     "segundos": 9,
+     "retencao": "Um único pedido: sugerir o próximo som animal."
+    }
+   ]
+  },
+  {
+   "tipo_slug": "saude-fitness-longevidade",
+   "tema": "Como viver mais: os hábitos que a ciência mais repete",
+   "titulo_trabalho": "Viver mais: os hábitos que a ciência mais repete",
+   "promessa": "Listar os hábitos de estilo de vida mais repetidos nas recomendações de longevidade, sem promessa de resultado.",
+   "gancho": "Longevidade não é um truque",
+   "gancho_formula": "negação de mito + promessa de lista",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Longevidade não é um truque. É um conjunto chato de hábitos repetidos por anos, e a ciência volta sempre aos mesmos.",
+     "na_tela": "Close em tênis de caminhada ao lado de prato colorido; texto grande: NÃO É UM TRUQUE",
+     "legenda": "Não é um truque",
+     "segundos": 5,
+     "retencao": "Nega a solução mágica e abre a lista"
+    },
+    {
+     "funcao": "virada",
+     "fala": "Conteúdo educacional, sem promessa de anos a mais para ninguém. Vou mostrar o que aparece de novo e de novo nas recomendações de saúde pública.",
+     "na_tela": "Cartões na tela surgindo um a um: MOVIMENTO, SONO, COMIDA, VÍNCULOS",
+     "legenda": "O que se repete",
+     "segundos": 8,
+     "retencao": "Honestidade segura quem desconfia de milagre"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Primeiro: mexer o corpo quase todo dia. Caminhar, subir escada, treinar força dentro do seu limite. Sedentarismo prolongado é o alvo, não a perfeição.",
+     "na_tela": "Pessoa caminhando e depois levantando halteres leves em casa",
+     "legenda": "Mexa-se quase todo dia",
+     "segundos": 9,
+     "retencao": "Item concreto e executável hoje"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Segundo: dormir com regularidade e comer mais comida de verdade, com fibras, proteínas e variedade, reduzindo ultraprocessados e álcool.",
+     "na_tela": "Relógio marcando horário fixo; prato com legumes, feijão e proteína",
+     "legenda": "Sono regular, comida de verdade",
+     "segundos": 9,
+     "retencao": "Dois hábitos nomeados, sem dieta milagrosa"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Terceiro: não fumar, cuidar da pressão, do açúcar no sangue e das vacinas, e manter vínculos sociais. Solidão também pesa na saúde.",
+     "na_tela": "Checklist de exames e vacinas; amigos conversando numa praça",
+     "legenda": "Prevenção e vínculos",
+     "segundos": 9,
+     "retencao": "Amplia além de dieta e treino"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: movimento diário, sono regular, comida de verdade, prevenção em dia e gente por perto. O básico, repetido.",
+     "na_tela": "Os cinco cartões alinhados na tela, marcados um a um",
+     "legenda": "O básico, repetido",
+     "segundos": 9,
+     "retencao": "Payoff nomeia a lista completa"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Escolha um hábito só para esta semana e comece pequeno.",
+     "na_tela": "Calendário com um único dia circulado em vermelho",
+     "legenda": "Um hábito esta semana",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: recomendações vigentes de atividade física e sono de órgãos de saúde antes de citar números]",
+    "[VERIFICAR: qualquer estatística de longevidade antes de usar]"
+   ],
+   "disclaimer": "Conteúdo educacional, não substitui orientação médica. Procure um profissional de saúde para avaliação individual."
+  },
+  {
+   "tipo_slug": "saude-fitness-longevidade",
+   "tema": "Por que caminhar depois das refeições virou febre",
+   "titulo_trabalho": "Caminhar depois de comer: por que virou febre",
+   "promessa": "Explicar por que caminhadas curtas após refeições ganharam atenção, com limites e cuidados.",
+   "gancho": "Dez minutos depois do almoço",
+   "gancho_formula": "número concreto + cena cotidiana",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Dez minutos depois do almoço. É essa caminhadinha curta que virou febre nas redes, e há uma lógica simples por trás.",
+     "na_tela": "Pessoa levantando da mesa e calçando tênis; relógio na tela",
+     "legenda": "Depois do almoço",
+     "segundos": 5,
+     "retencao": "Cena reconhecível prende de imediato"
+    },
+    {
+     "funcao": "virada",
+     "fala": "Depois de comer, a glicose no sangue tende a subir. Músculo em movimento usa parte dessa glicose como energia.",
+     "na_tela": "Gráfico simples de curva subindo e suavizando, sem números",
+     "legenda": "Músculo usa glicose",
+     "segundos": 8,
+     "retencao": "Mecanismo em uma frase"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Por isso estudos observam caminhadas leves logo após a refeição, em vez de esperar horas ou fazer exercício pesado de barriga cheia.",
+     "na_tela": "Rua tranquila, passo leve, cronômetro discreto no canto",
+     "legenda": "Leve, logo depois",
+     "segundos": 9,
+     "retencao": "Diferencia de treino intenso"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Não precisa ser rápido nem longo para começar. Volta no quarteirão, escada leve ou andar dentro de casa já quebra o sofá pós-refeição.",
+     "na_tela": "Três cenas rápidas: quarteirão, escada, corredor de casa",
+     "legenda": "Vale dentro de casa",
+     "segundos": 9,
+     "retencao": "Baixa a barreira de entrada"
+    },
+    {
+     "funcao": "alerta",
+     "fala": "Conteúdo educacional: quem usa remédio para diabetes ou sente tontura, refluxo ou dor deve conversar com o profissional que acompanha o caso.",
+     "na_tela": "Símbolo de alerta suave sobre fundo neutro, sem dramatização",
+     "legenda": "Cuidado individual",
+     "segundos": 9,
+     "retencao": "Segurança antes do payoff"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então a febre tem explicação: movimento leve no momento em que o corpo está lidando com a refeição. Simples, barato e repetível.",
+     "na_tela": "Pessoa voltando para casa sorrindo; texto: SIMPLES E REPETÍVEL",
+     "legenda": "Por que virou febre",
+     "segundos": 9,
+     "retencao": "Entrega a explicação prometida"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Teste após a próxima refeição, no seu ritmo, e observe como se sente.",
+     "na_tela": "Prato vazio e tênis ao lado da porta",
+     "legenda": "Teste no seu ritmo",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: duração e intensidade estudadas e efeito sobre glicose em revisão atual antes de citar valores]",
+    "[VERIFICAR: orientação para pessoas com diabetes em fonte clínica atual]"
+   ],
+   "disclaimer": "Conteúdo educacional, não substitui orientação médica. Procure um profissional de saúde para avaliação individual."
+  },
+  {
+   "tipo_slug": "saude-fitness-longevidade",
+   "tema": "O que acontece com seu corpo quando você dorme bem por 30 dias",
+   "titulo_trabalho": "Dormir bem por 30 dias: o que pode mudar",
+   "promessa": "Descrever mudanças plausíveis e variáveis ao melhorar o sono por um mês, sem garantir resultado.",
+   "gancho": "Trinta noites mudam seu dia",
+   "gancho_formula": "prazo concreto + benefício aberto",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Conteúdo educacional: trinta noites dormindo bem podem mudar seu dia, sem o jeito mágico que muita gente promete.",
+     "na_tela": "Pessoa acordando com luz natural, sem despertador estridente",
+     "legenda": "30 noites",
+     "segundos": 5,
+     "retencao": "Prazo cria curiosidade com freio honesto"
+    },
+    {
+     "funcao": "virada",
+     "fala": "Dormir bem aqui significa horário regular, tempo suficiente e acordar sem aquela sensação de ter sido atropelado pela noite.",
+     "na_tela": "Relógio com horários iguais em vários dias da semana",
+     "legenda": "Regularidade primeiro",
+     "segundos": 8,
+     "retencao": "Define o termo antes de prometer"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Nas primeiras semanas, muita gente relata menos sonolência, mais paciência e cabeça mais clara para decidir e lembrar das coisas.",
+     "na_tela": "Pessoa trabalhando focada, café intocado ao lado",
+     "legenda": "Cabeça mais clara",
+     "segundos": 8,
+     "retencao": "Benefício cotidiano, verificável pelo viewer"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Com sono melhor, fome e vontade de beliscar também podem ficar mais previsíveis, porque cansaço costuma bagunçar escolhas alimentares.",
+     "na_tela": "Geladeira fechada à noite; prato montado com calma no dia seguinte",
+     "legenda": "Fome mais previsível",
+     "segundos": 8,
+     "retencao": "Conecta sono e comportamento"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Treino e recuperação também podem agradecer: com mais disposição, fica mais fácil se mexer e manter a constância.",
+     "na_tela": "Tênis sendo amarrado de manhã; alongamento leve",
+     "legenda": "Mais disposição",
+     "segundos": 8,
+     "retencao": "Terceira área afetada, sem exagero"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então é isso: em trinta dias, o ganho possível é energia, humor e constância melhores. Não é cura, é base funcionando.",
+     "na_tela": "Três palavras na tela: ENERGIA, HUMOR, CONSTÂNCIA",
+     "legenda": "Energia, humor, constância",
+     "segundos": 8,
+     "retencao": "Payoff explícito e limitado"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comece fixando só o horário de acordar por uma semana.",
+     "na_tela": "Despertador sendo ajustado para o mesmo horário",
+     "legenda": "Fixe o horário de acordar",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: efeitos do sono sobre apetite, memória e humor em revisão atual antes de quantificar]",
+    "[VERIFICAR: recomendação vigente de duração de sono por faixa etária]"
+   ],
+   "disclaimer": "Conteúdo educacional, não substitui orientação médica. Procure um profissional de saúde para avaliação individual."
+  },
+  {
+   "tipo_slug": "culinaria-receitas-praticas",
+   "tema": "Receita de 15 minutos com 5 ingredientes que parece de restaurante",
+   "titulo_trabalho": "Macarrão cremoso de 15 minutos com 5 ingredientes",
+   "promessa": "Entregar receita completa de 5 ingredientes em 15 minutos, com quantidades, tempos e ponto.",
+   "gancho": "Cinco ingredientes, cara de restaurante",
+   "gancho_formula": "número + contraste de resultado",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Cinco ingredientes, quinze minutos e cara de restaurante. É este macarrão cremoso de alho, limão e parmesão que você vai fazer hoje.",
+     "na_tela": "Garfo enrolando macarrão brilhante em prato fundo",
+     "legenda": "5 ingredientes, 15 minutos",
+     "segundos": 5,
+     "retencao": "Mostra o prato final primeiro"
+    },
+    {
+     "funcao": "ingredientes",
+     "fala": "Anota: duzentos gramas de espaguete, três dentes de alho, duzentos mililitros de creme de leite, um limão e cinquenta gramas de parmesão.",
+     "na_tela": "Cinco ingredientes alinhados com etiquetas de quantidade",
+     "legenda": "Anota os 5",
+     "segundos": 9,
+     "retencao": "Lista nomeada com quantidades"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Ferva o espaguete em água bem salgada pelo tempo da embalagem, até ficar al dente, e guarde uma xícara da água do cozimento.",
+     "na_tela": "Panela fervendo; xícara separando água turva do cozimento",
+     "legenda": "Guarde a água do cozimento",
+     "segundos": 9,
+     "retencao": "Segredo do molho cria expectativa"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Enquanto isso, doure o alho fatiado em fogo baixo por um minuto, sem queimar, porque alho queimado amarga o prato inteiro.",
+     "na_tela": "Alho fatiado dourando devagar em frigideira larga",
+     "legenda": "Alho sem queimar",
+     "segundos": 9,
+     "retencao": "Ponto visual claro"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Entre com o creme de leite, raspas e suco de meio limão, sal e pimenta. Ferva um minuto até encorpar levemente.",
+     "na_tela": "Molho borbulhando leve; colher deixando rastro no fundo",
+     "legenda": "Molho encorpando",
+     "segundos": 9,
+     "retencao": "Tempo e ponto do molho"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Junte o macarrão escorrido, um pouco da água reservada e o parmesão. Mexa um minuto até ficar brilhante e cremoso.",
+     "na_tela": "Macarrão sendo envolvido no molho, vapor subindo",
+     "legenda": "Brilhante e cremoso",
+     "segundos": 9,
+     "retencao": "Payoff mostra textura prometida"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Sirva na hora com o resto do limão por cima. Salve a receita para o próximo jantar corrido da semana.",
+     "na_tela": "Prato finalizado sendo levado à mesa",
+     "legenda": "Salve para o jantar corrido",
+     "segundos": 10,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: tempo de cozimento conforme a marca do espaguete usado na gravação]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "culinaria-receitas-praticas",
+   "tema": "O frango suculento de frigideira que nunca resseca",
+   "titulo_trabalho": "Frango de frigideira suculento sem ressecar",
+   "promessa": "Ensinar método de frigideira para peito de frango suculento, com segurança alimentar completa.",
+   "gancho": "Frango seco nunca mais",
+   "gancho_formula": "dor conhecida + promessa direta",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Frango seco nunca mais. O erro não é a frigideira: é a espessura desigual e o ponto que passa do limite.",
+     "na_tela": "Fatia de frango suculento sendo cortada, suco visível",
+     "legenda": "Nunca mais seco",
+     "segundos": 5,
+     "retencao": "Mostra o resultado antes do método"
+    },
+    {
+     "funcao": "preparo",
+     "fala": "Use dois filés de peito, cerca de cento e oitenta gramas cada. Bata levemente até ficarem com espessura uniforme de dois centímetros.",
+     "na_tela": "Martelo de cozinha nivelando filés entre plásticos",
+     "legenda": "Espessura uniforme",
+     "segundos": 9,
+     "retencao": "Causa do ressecamento explicada"
+    },
+    {
+     "funcao": "tempero",
+     "fala": "Tempere com uma colher de chá de sal, páprica, alho em pó e pimenta. Deixe descansar dez minutos fora da geladeira, sem exagerar.",
+     "na_tela": "Tempero sendo espalhado dos dois lados dos filés",
+     "legenda": "10 minutos de descanso",
+     "segundos": 9,
+     "retencao": "Quantidades e tempo nomeados"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Frigideira bem quente com uma colher de azeite. Sele quatro a cinco minutos de cada lado, sem ficar mexendo, até dourar bem.",
+     "na_tela": "Filés chiando na frigideira, crosta dourada se formando",
+     "legenda": "4 a 5 minutos por lado",
+     "segundos": 9,
+     "retencao": "Tempo por lado explícito"
+    },
+    {
+     "funcao": "seguranca",
+     "fala": "Segurança: o centro da peça precisa atingir setenta e quatro graus, sem parte rosada. Na dúvida, use termômetro no ponto mais grosso.",
+     "na_tela": "Termômetro espetado no centro do filé marcando 74°C; corte mostrando centro totalmente cozido",
+     "legenda": "Sem parte rosada",
+     "segundos": 9,
+     "retencao": "Segurança alimentar inegociável"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Tire do fogo, cubra e descanse cinco minutos antes de fatiar. É esse descanso que mantém o suco dentro.",
+     "na_tela": "Filé descansando coberto; depois fatiado com suco na tábua",
+     "legenda": "Descanse 5 minutos",
+     "segundos": 9,
+     "retencao": "Payoff revela o truque final"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Fatie contra as fibras e sirva com o molho da frigideira. Salve para não errar o ponto na próxima vez.",
+     "na_tela": "Fatias arrumadas com molho por cima",
+     "legenda": "Salve o ponto certo",
+     "segundos": 10,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: temperatura interna segura de 74°C para frango em fonte oficial de segurança alimentar antes de gravar]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "culinaria-receitas-praticas",
+   "tema": "Sobremesa de Natal com 3 ingredientes e zero forno",
+   "titulo_trabalho": "Pavê natalino de 3 ingredientes sem forno",
+   "promessa": "Entregar sobremesa natalina de 3 ingredientes sem forno, com quantidades, montagem e geladeira.",
+   "gancho": "Três ingredientes, zero forno",
+   "gancho_formula": "número + remoção de obstáculo",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Três ingredientes, zero forno e cara de Natal. Esta sobremesa gelada de chocolate com morango salva qualquer ceia apertada.",
+     "na_tela": "Travessa de sobremesa com morangos por cima, luzes de Natal ao fundo",
+     "legenda": "3 ingredientes, zero forno",
+     "segundos": 5,
+     "retencao": "Resultado festivo logo no início"
+    },
+    {
+     "funcao": "ingredientes",
+     "fala": "Você precisa de quatrocentos gramas de chocolate meio amargo, duas caixinhas de creme de leite e uma bandeja de morangos frescos.",
+     "na_tela": "Três ingredientes com etiquetas de quantidade na bancada",
+     "legenda": "Só 3 ingredientes",
+     "segundos": 9,
+     "retencao": "Lista curta reforça promessa"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Derreta o chocolate picado no micro-ondas em intervalos de trinta segundos, mexendo a cada pausa para não queimar.",
+     "na_tela": "Tigela de chocolate derretendo, colher mexendo entre pausas",
+     "legenda": "30 segundos por vez",
+     "segundos": 9,
+     "retencao": "Tempo e cuidado nomeados"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Misture o creme de leite até virar um creme liso e brilhante. Prove: se quiser menos doce, o chocolate meio amargo já equilibra.",
+     "na_tela": "Creme sendo misturado até ficar homogêneo e brilhante",
+     "legenda": "Creme liso e brilhante",
+     "segundos": 9,
+     "retencao": "Ponto visual do creme"
+    },
+    {
+     "funcao": "montagem",
+     "fala": "Lave e seque bem os morangos, corte ao meio e monte camadas de creme e morango numa travessa transparente.",
+     "na_tela": "Camadas se formando na travessa de vidro",
+     "legenda": "Camadas na travessa",
+     "segundos": 9,
+     "retencao": "Montagem visível e simples"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Leve à geladeira por pelo menos quatro horas, até firmar. Na hora de servir, morangos frescos por cima. Natal entregue, sem forno.",
+     "na_tela": "Colher tirando porção firme da travessa gelada",
+     "legenda": "4 horas de geladeira",
+     "segundos": 9,
+     "retencao": "Payoff com tempo de espera claro"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Faça na véspera e chegue na ceia sem correria. Salve a receita para montar sua lista de Natal.",
+     "na_tela": "Travessa pronta sendo coberta e guardada na geladeira",
+     "legenda": "Faça na véspera",
+     "segundos": 10,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: validade e conservação de sobremesa com creme de leite e fruta fresca em fonte de segurança alimentar]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "produtividade-habitos-foco",
+   "tema": "Como ser mais produtivo sem acordar às 5 da manhã",
+   "titulo_trabalho": "Produtividade sem acordar às 5 da manhã",
+   "promessa": "Mostrar sistema de produtividade baseado em energia e prioridades, sem exigir acordar às 5h.",
+   "gancho": "Produtividade não mora às cinco",
+   "gancho_formula": "negação de mito famoso",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Produtividade não mora às cinco da manhã. Ela mora nas duas horas em que seu cérebro realmente funciona bem.",
+     "na_tela": "Relógio às 5h riscado; pessoa trabalhando focada à tarde",
+     "legenda": "Não é às 5h",
+     "segundos": 5,
+     "retencao": "Ataca o mito que o viewer já ouviu"
+    },
+    {
+     "funcao": "virada",
+     "fala": "Todo mundo tem um pico de energia: manhã, tarde ou noite. O erro é gastar esse pico com e-mail, reunião e rolagem infinita.",
+     "na_tela": "Gráfico simples de energia ao longo do dia, sem números",
+     "legenda": "Descubra seu pico",
+     "segundos": 8,
+     "retencao": "Reenquadra o problema"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Primeiro passo: observe três dias e anote quando você pensa melhor. Esse bloco vira horário protegido, não sobra de agenda.",
+     "na_tela": "Caderno com três dias marcados e um bloco circulado",
+     "legenda": "Observe por 3 dias",
+     "segundos": 8,
+     "retencao": "Ação concreta e barata"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Segundo: na véspera, escolha uma tarefa principal para esse bloco. Uma só. O resto entra depois, se couber no dia.",
+     "na_tela": "Lista com um item destacado em amarelo",
+     "legenda": "Uma tarefa principal",
+     "segundos": 9,
+     "retencao": "Prioridade única reduz dispersão"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Terceiro: feche notificações durante o bloco e deixe o celular longe. Foco não é força de vontade, é ambiente desenhado.",
+     "na_tela": "Celular em outro cômodo; modo foco ativado na tela",
+     "legenda": "Celular longe",
+     "segundos": 9,
+     "retencao": "Ambiente em vez de culpa"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Pronto, a promessa: pico de energia protegido, uma prioridade e menos interrupção. Produtivo sem virar pessoa das cinco da manhã.",
+     "na_tela": "Checklist dos três itens sendo marcada na tela",
+     "legenda": "Sem acordar às 5h",
+     "segundos": 9,
+     "retencao": "Payoff recapitula o sistema"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Marque seu bloco de amanhã agora, no seu melhor horário.",
+     "na_tela": "Calendário com bloco de foco sendo criado",
+     "legenda": "Marque seu bloco",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "produtividade-habitos-foco",
+   "tema": "A regra dos 2 minutos que destrava sua lista inteira",
+   "titulo_trabalho": "Regra dos 2 minutos para destravar a lista",
+   "promessa": "Explicar e aplicar a regra dos 2 minutos para tarefas pequenas e para começar tarefas grandes.",
+   "gancho": "Dois minutos destravam tudo",
+   "gancho_formula": "tempo mínimo + resultado grande",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Dois minutos podem destravar sua lista inteira. Não é motivação: é uma regra simples para parar de adiar coisa pequena.",
+     "na_tela": "Lista longa de tarefas com vários itens riscados rápido",
+     "legenda": "2 minutos",
+     "segundos": 5,
+     "retencao": "Contraste tempo versus resultado"
+    },
+    {
+     "funcao": "regra",
+     "fala": "A regra é esta: se uma tarefa leva menos de dois minutos, faça agora. Responder, arquivar, agendar, guardar: sem anotar para depois.",
+     "na_tela": "Cronômetro de 2 minutos ao lado de tarefas sendo concluídas",
+     "legenda": "Menos de 2 minutos: agora",
+     "segundos": 8,
+     "retencao": "Regra enunciada sem rodeio"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "O custo de anotar, lembrar e revisitar uma tarefa minúscula costuma ser maior que o custo de simplesmente resolver na hora.",
+     "na_tela": "Post-its se acumulando e depois sendo jogados fora",
+     "legenda": "Anotar custa mais",
+     "segundos": 9,
+     "retencao": "Justificativa que convence"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "E para tarefa grande? Use os dois minutos como porta de entrada: abrir o documento, escrever o título, separar o material. Começar é o gargalo.",
+     "na_tela": "Documento em branco ganhando título e primeira linha",
+     "legenda": "2 minutos para começar",
+     "segundos": 9,
+     "retencao": "Estende a regra ao difícil"
+    },
+    {
+     "funcao": "alerta",
+     "fala": "Cuidado só com o desvio: dois minutos de rede social viram vinte. A regra vale para tarefa definida, não para distração disfarçada.",
+     "na_tela": "Celular sendo virado para baixo sobre a mesa",
+     "legenda": "Distração não conta",
+     "segundos": 9,
+     "retencao": "Limite honesto da técnica"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Então fica assim: tarefa curta, executa; tarefa longa, começa em dois minutos. É isso que destrava a lista inteira.",
+     "na_tela": "Lista final com itens riscados e um item grande iniciado",
+     "legenda": "Lista destravada",
+     "segundos": 9,
+     "retencao": "Payoff resume os dois usos"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Pegue sua lista agora e risque o primeiro item de dois minutos.",
+     "na_tela": "Mão riscando item de lista em papel",
+     "legenda": "Risque o primeiro item",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: origem e formulação original da regra dos 2 minutos antes de atribuir a qualquer autor]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "produtividade-habitos-foco",
+   "tema": "Por que seu cérebro foge da tarefa mais importante",
+   "titulo_trabalho": "Por que você foge da tarefa mais importante",
+   "promessa": "Explicar mecanismos de fuga da tarefa importante e dar protocolo prático de entrada.",
+   "gancho": "Seu cérebro foge do importante",
+   "gancho_formula": "personificação + dor reconhecível",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Seu cérebro foge justamente da tarefa mais importante. E não é preguiça: é um sistema de proteção funcionando do jeito errado.",
+     "na_tela": "Pessoa abrindo e fechando o mesmo documento várias vezes",
+     "legenda": "Não é preguiça",
+     "segundos": 5,
+     "retencao": "Alivia culpa e abre explicação"
+    },
+    {
+     "funcao": "explicacao",
+     "fala": "Tarefa importante costuma ser vaga, longa e com julgamento no fim. Para o cérebro, isso parece ameaça, e ameaça pede fuga imediata.",
+     "na_tela": "Tarefa escrita de forma vaga num quadro, com ponto de interrogação",
+     "legenda": "Vaga, longa, julgada",
+     "segundos": 8,
+     "retencao": "Nomeia os três gatilhos"
+    },
+    {
+     "funcao": "explicacao",
+     "fala": "Aí qualquer coisa menor vira refúgio perfeito: e-mail, gaveta arrumada, notícia urgente que não muda nada no seu dia.",
+     "na_tela": "Montagem rápida de distrações cotidianas",
+     "legenda": "O refúgio perfeito",
+     "segundos": 9,
+     "retencao": "Viewer se reconhece na cena"
+    },
+    {
+     "funcao": "protocolo",
+     "fala": "O antídoto é encolher a tarefa até ela parar de assustar: não é terminar o relatório, é abrir o arquivo e escrever três linhas ruins.",
+     "na_tela": "Tarefa grande sendo quebrada em passos pequenos na tela",
+     "legenda": "Encolha a tarefa",
+     "segundos": 9,
+     "retencao": "Protocolo executável"
+    },
+    {
+     "funcao": "protocolo",
+     "fala": "Depois, marque um bloco curto com hora para acabar e tire o celular do alcance. Cérebro aceita esforço quando enxerga a saída.",
+     "na_tela": "Timer regressivo e celular em outro cômodo",
+     "legenda": "Bloco curto, com fim",
+     "segundos": 9,
+     "retencao": "Prazo visível reduz ameaça"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Resumindo: você foge porque a tarefa parece ameaça vaga. Passo pequeno, bloco curto e ambiente limpo mudam o sinal. Explicado e resolvido.",
+     "na_tela": "Três itens aparecendo: PASSO PEQUENO, BLOCO CURTO, AMBIENTE LIMPO",
+     "legenda": "Mude o sinal",
+     "segundos": 9,
+     "retencao": "Payoff entrega causa e solução"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Escolha agora o menor passo da sua tarefa mais importante e faça só ele.",
+     "na_tela": "Primeiro passo pequeno sendo riscado da lista",
+     "legenda": "Só o menor passo",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: formulações de psicologia sobre procrastinação antes de citar autores ou estudos específicos]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "casa-organizacao-limpeza",
+   "tema": "Organização da casa em 15 minutos por dia: o sistema simples",
+   "titulo_trabalho": "Organização em 15 minutos por dia: sistema simples",
+   "promessa": "Apresentar sistema diário de 15 minutos por zonas para manter a casa organizada.",
+   "gancho": "Quinze minutos, casa sob controle",
+   "gancho_formula": "tempo curto + controle prometido",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Quinze minutos por dia mantêm a casa sob controle. Não é faxina de sábado: é um sistema pequeno que nunca acumula.",
+     "na_tela": "Timer de 15 minutos sobre bancada organizada",
+     "legenda": "15 minutos por dia",
+     "segundos": 5,
+     "retencao": "Promessa de tempo fechada"
+    },
+    {
+     "funcao": "sistema",
+     "fala": "Divida a casa em zonas: entrada, cozinha, banheiro, quartos e sala. Cada dia, uma zona só, com timer ligado e celular longe.",
+     "na_tela": "Planta simples da casa com zonas coloridas",
+     "legenda": "Uma zona por dia",
+     "segundos": 8,
+     "retencao": "Sistema visualizado"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Nos quinze minutos, faça só três coisas: recolher o que está fora do lugar, devolver cada item ao seu endereço e limpar uma superfície.",
+     "na_tela": "Cesta recolhendo objetos espalhados pela sala",
+     "legenda": "Recolher, devolver, limpar",
+     "segundos": 9,
+     "retencao": "Três ações memorizáveis"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Item sem endereço é o verdadeiro problema. Se algo não tem lugar definido, decida: ganha um lugar, sai da casa ou vai para doação.",
+     "na_tela": "Caixa de doação sendo preenchida com itens sem uso",
+     "legenda": "Todo item com endereço",
+     "segundos": 9,
+     "retencao": "Ataca a causa da bagunça"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Quando o timer apitar, pare. Mesmo incompleto. O sistema funciona porque amanhã tem outra rodada, não porque hoje foi perfeito.",
+     "na_tela": "Timer apitando e pessoa parando sem culpa",
+     "legenda": "Apitou, parou",
+     "segundos": 9,
+     "retencao": "Permissão para parar sustenta hábito"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Aqui está o sistema prometido: uma zona por dia, quinze minutos, três ações e item sempre com endereço. Simples e repetível.",
+     "na_tela": "Quatro cartões do sistema alinhados na tela",
+     "legenda": "O sistema simples",
+     "segundos": 9,
+     "retencao": "Payoff recapitula completo"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Comece hoje pela entrada da casa, que é onde a bagunça nasce.",
+     "na_tela": "Entrada da casa organizada, chaves no gancho",
+     "legenda": "Comece pela entrada",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "casa-organizacao-limpeza",
+   "tema": "Limpeza da casa: a ordem certa que economiza metade do tempo",
+   "titulo_trabalho": "A ordem certa da limpeza que economiza tempo",
+   "promessa": "Ensinar sequência de limpeza de cima para baixo e do fundo para a saída, com segurança química.",
+   "gancho": "Limpar na ordem errada cansa",
+   "gancho_formula": "erro comum + custo em tempo",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Limpar na ordem errada cansa o dobro. Você limpa o chão, depois sacode a prateleira e suja tudo de novo.",
+     "na_tela": "Poeira caindo sobre chão recém-limpo",
+     "legenda": "Ordem errada, retrabalho",
+     "segundos": 5,
+     "retencao": "Cena de frustração reconhecível"
+    },
+    {
+     "funcao": "principio",
+     "fala": "O princípio é simples: de cima para baixo e do fundo para a saída. Poeira cai, então o chão é sempre a última etapa.",
+     "na_tela": "Setas descendo do teto ao chão num cômodo ilustrado",
+     "legenda": "De cima para baixo",
+     "segundos": 8,
+     "retencao": "Princípio único e claro"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Comece por teto, luminárias e prateleiras altas, depois móveis e superfícies, sempre recolhendo o lixo de cada cômodo antes de aspirar.",
+     "na_tela": "Espanafor em prateleira alta; saco de lixo sendo fechado",
+     "legenda": "Alto primeiro, lixo fora",
+     "segundos": 9,
+     "retencao": "Sequência executável"
+    },
+    {
+     "funcao": "passo",
+     "fala": "Banheiro e cozinha pedem produto agindo enquanto você faz outra coisa: aplique, espere o tempo do rótulo e só então esfregue e enxágue.",
+     "na_tela": "Produto aplicado no box enquanto pessoa limpa a pia",
+     "legenda": "Deixe o produto agir",
+     "segundos": 9,
+     "retencao": "Tempo de espera vira aliado"
+    },
+    {
+     "funcao": "seguranca",
+     "fala": "Segurança química: nunca misture produtos de limpeza, principalmente água sanitária com outros itens, e ventile bem o ambiente durante o uso.",
+     "na_tela": "Janela aberta; produtos separados em prateleira, sem mistura",
+     "legenda": "Nunca misture produtos",
+     "segundos": 9,
+     "retencao": "Alerta de segurança obrigatório"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Fechando a ordem prometida: alto para baixo, fundo para saída, produto agindo e chão por último. Metade do retrabalho some.",
+     "na_tela": "Checklist da ordem sendo marcada item a item",
+     "legenda": "Chão por último",
+     "segundos": 9,
+     "retencao": "Payoff entrega a sequência"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Na próxima limpeza, siga essa ordem num cômodo só e compare o tempo.",
+     "na_tela": "Timer ao lado de cômodo limpo e organizado",
+     "legenda": "Teste num cômodo",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: tempos de ação e diluições conforme rótulo dos produtos usados na gravação]"
+   ],
+   "disclaimer": ""
+  },
+  {
+   "tipo_slug": "casa-organizacao-limpeza",
+   "tema": "Geladeira organizada que dura a semana inteira",
+   "titulo_trabalho": "Geladeira organizada para a semana inteira",
+   "promessa": "Mostrar sistema de zonas e potes para geladeira organizada por uma semana, com segurança alimentar.",
+   "gancho": "Geladeira organizada a semana toda",
+   "gancho_formula": "resultado duradouro prometido",
+   "duracao_alvo_s": 60,
+   "beats": [
+    {
+     "funcao": "gancho",
+     "fala": "Geladeira organizada a semana toda não é sorte: é zona certa para cada alimento e pote que você enxerga sem abrir.",
+     "na_tela": "Geladeira aberta, tudo visível em potes transparentes",
+     "legenda": "A semana toda",
+     "segundos": 5,
+     "retencao": "Resultado final logo no início"
+    },
+    {
+     "funcao": "sistema",
+     "fala": "Pense em zonas: prateleira de cima para prontos e sobras, meio para laticínios e ovos, gaveta para frutas e verduras separadas.",
+     "na_tela": "Geladeira com etiquetas de zona em cada prateleira",
+     "legenda": "Cada alimento na sua zona",
+     "segundos": 8,
+     "retencao": "Mapa mental simples"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Porta é o lugar que mais esquenta: deixe nela só molhos, temperos e bebidas. Leite e ovos duram melhor no fundo da prateleira.",
+     "na_tela": "Leite saindo da porta e indo para o fundo da prateleira",
+     "legenda": "Porta só para molhos",
+     "segundos": 9,
+     "retencao": "Erro comum corrigido"
+    },
+    {
+     "funcao": "desenvolvimento",
+     "fala": "Transfira sobras para potes transparentes com data escrita na tampa. O que você vê e sabe a idade, você come antes de estragar.",
+     "na_tela": "Potes transparentes com etiquetas de data",
+     "legenda": "Pote transparente com data",
+     "segundos": 9,
+     "retencao": "Visibilidade contra desperdício"
+    },
+    {
+     "funcao": "seguranca",
+     "fala": "Segurança: carne crua sempre na prateleira de baixo, em pote fechado, longe de alimentos prontos, para evitar contaminação cruzada.",
+     "na_tela": "Pote fechado de carne na prateleira inferior",
+     "legenda": "Carne crua embaixo",
+     "segundos": 9,
+     "retencao": "Segurança alimentar explícita"
+    },
+    {
+     "funcao": "payoff",
+     "fala": "Juntando tudo: zonas definidas, porta só para molhos, potes com data e carne embaixo. É assim que a organização dura a semana.",
+     "na_tela": "Geladeira final organizada, câmera afastando devagar",
+     "legenda": "Dura a semana inteira",
+     "segundos": 9,
+     "retencao": "Payoff recapitula o sistema"
+    },
+    {
+     "funcao": "fechamento",
+     "fala": "Reserve vinte minutos antes da próxima compra e monte as zonas.",
+     "na_tela": "Lista de compras ao lado da geladeira organizada",
+     "legenda": "Monte antes da compra",
+     "segundos": 9,
+     "retencao": "Um pedido: salvar"
+    }
+   ],
+   "verificar": [
+    "[VERIFICAR: prazos de conservação de sobras e carnes em fonte oficial de segurança alimentar antes de citar dias]"
+   ],
+   "disclaimer": ""
+  }
+ ]
+}
