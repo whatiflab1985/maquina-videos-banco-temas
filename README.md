@@ -34,5 +34,19 @@ navegador local dele.
   }
 }
 
-Regras: exatamente 10 temas + 10 ideias por tipo (12 tipos),
-sem duplicados, notas 0–100, temas evergreen fortes + sazonais da época.
+Regras: exatamente 10 temas + 10 ideias por tipo (16 tipos desde
+2026-12-12, versão 2026.12.12-2), sem duplicados, notas 0–100,
+temas evergreen fortes + sazonais da época.
+
+Tipos adicionados em 2026-12-12 (demanda validada no vidIQ, BR):
+- `saude-fitness-longevidade` — Saúde/Fitness/Longevidade (pedido do
+  usuário). Regra: educacional; sem diagnóstico, sem promessa de
+  cura/emagrecimento, sem recomendação médica personalizada.
+- `culinaria-receitas-praticas` — Culinária/Receitas práticas.
+  Regra: receita testada; segurança alimentar; sem promessa de saúde.
+- `produtividade-habitos-foco` — Produtividade/Hábitos/Foco.
+  Regra: método honesto; sem promessa de resultado garantido.
+- `casa-organizacao-limpeza` — Casa/Organização/Limpeza.
+  Regra: segurança com produtos químicos (nunca misturar, ventilar).
+Manter os mesmos slugs nas atualizações para o mapa tipo→categoria
+da máquina seguir válido.

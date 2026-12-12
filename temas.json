@@ -1,5 +1,5 @@
 {
-  "versao": "2026.12.12",
+  "versao": "2026.12.12-2",
   "atualizado_em": "2026-12-12",
   "fonte": "vidIQ + curadoria",
   "tipos": {
@@ -1992,6 +1992,670 @@
           "inscritos": 76,
           "monetizacao": 73,
           "porque": "Comunicação complexa explicada visualmente."
+        }
+      ]
+    },
+    "saude-fitness-longevidade": {
+      "temas": [
+        {
+          "titulo": "Como viver mais: os hábitos que a ciência mais repete",
+          "potencial": 94,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 95,
+          "porque": "Busca forte por longevidade com promessa educacional e salvável."
+        },
+        {
+          "titulo": "Por que caminhar depois das refeições virou febre",
+          "potencial": 92,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Hábito simples, visual e fácil de testar no dia a dia."
+        },
+        {
+          "titulo": "O que acontece com seu corpo quando você dorme bem por 30 dias",
+          "potencial": 92,
+          "alcance": 93,
+          "inscritos": 91,
+          "monetizacao": 90,
+          "porque": "Desafio de 30 dias gera série, retorno e comentários."
+        },
+        {
+          "titulo": "Força depois dos 40: por que músculo vira poupança",
+          "potencial": 92,
+          "alcance": 92,
+          "inscritos": 90,
+          "monetizacao": 94,
+          "porque": "Público 40+ com alto valor para anunciantes de saúde."
+        },
+        {
+          "titulo": "Zonas azuis: o que os lugares mais longevos têm em comum",
+          "potencial": 90,
+          "alcance": 91,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "História + ciência com curiosidade global comprovada."
+        },
+        {
+          "titulo": "Proteína no café da manhã: o que muda na sua fome",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 88,
+          "monetizacao": 93,
+          "porque": "Tema prático de alimentação com alto salvamento."
+        },
+        {
+          "titulo": "Seu equilíbrio em 10 segundos diz muito sobre seu envelhecimento",
+          "potencial": 88,
+          "alcance": 89,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Teste interativo simples que prende até o fim."
+        },
+        {
+          "titulo": "Por que sentar o dia todo cansa mais que caminhar",
+          "potencial": 88,
+          "alcance": 88,
+          "inscritos": 86,
+          "monetizacao": 89,
+          "porque": "Dor cotidiana de quem trabalha sentado, identificação total."
+        },
+        {
+          "titulo": "Alongar de manhã: mito, verdade e o que realmente importa",
+          "potencial": 86,
+          "alcance": 86,
+          "inscritos": 84,
+          "monetizacao": 87,
+          "porque": "Dúvida comum com resposta curta e compartilhável."
+        },
+        {
+          "titulo": "Água, sono e luz do sol: o trio subestimado da energia",
+          "potencial": 85,
+          "alcance": 85,
+          "inscritos": 84,
+          "monetizacao": 86,
+          "porque": "Evergreen de bem-estar sem custo, fácil de aplicar."
+        }
+      ],
+      "ideias": [
+        {
+          "titulo": "Desafio 7 dias: 10 minutos de caminhada após o almoço",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 90,
+          "monetizacao": 90,
+          "porque": "Formato desafio cria retorno diário e prova social."
+        },
+        {
+          "titulo": "3 exercícios de força sem equipamento para iniciantes",
+          "potencial": 91,
+          "alcance": 91,
+          "inscritos": 90,
+          "monetizacao": 93,
+          "porque": "Busca constante de treino em casa, série natural."
+        },
+        {
+          "titulo": "Teste do sentar e levantar: tente em casa com segurança",
+          "potencial": 90,
+          "alcance": 92,
+          "inscritos": 89,
+          "monetizacao": 88,
+          "porque": "Interativo, visual e muito comentado."
+        },
+        {
+          "titulo": "Monte um prato colorido em 60 segundos",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 87,
+          "monetizacao": 92,
+          "porque": "Visual apetitoso com dica prática salvável."
+        },
+        {
+          "titulo": "O que os centenários comem no café da manhã",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 88,
+          "monetizacao": 91,
+          "porque": "Curiosidade alimentar ligada à longevidade."
+        },
+        {
+          "titulo": "Sua rotina de sono em 5 ajustes pequenos",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Lista aplicável com alto salvamento."
+        },
+        {
+          "titulo": "Checklist anual de saúde: o que conversar com seu médico",
+          "potencial": 87,
+          "alcance": 84,
+          "inscritos": 86,
+          "monetizacao": 92,
+          "porque": "Utilidade alta e confiança, sem substituir consulta."
+        },
+        {
+          "titulo": "Postura no celular: o pescoço agradece em 1 minuto",
+          "potencial": 86,
+          "alcance": 87,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Dor universal com demonstração rápida."
+        },
+        {
+          "titulo": "Respiração 4-4-6 para desacelerar antes de dormir",
+          "potencial": 86,
+          "alcance": 86,
+          "inscritos": 85,
+          "monetizacao": 88,
+          "porque": "Prática guiada curta, boa retenção e replay."
+        },
+        {
+          "titulo": "Escada ou elevador: a conta de um ano",
+          "potencial": 85,
+          "alcance": 85,
+          "inscritos": 84,
+          "monetizacao": 85,
+          "porque": "Número acumulado surpreende e motiva."
+        }
+      ]
+    },
+    "culinaria-receitas-praticas": {
+      "temas": [
+        {
+          "titulo": "Receita de 15 minutos com 5 ingredientes que parece de restaurante",
+          "potencial": 95,
+          "alcance": 97,
+          "inscritos": 93,
+          "monetizacao": 94,
+          "porque": "Receitas é busca gigante; rapidez + poucos ingredientes salva e compartilha."
+        },
+        {
+          "titulo": "O frango suculento de frigideira que nunca resseca",
+          "potencial": 93,
+          "alcance": 95,
+          "inscritos": 92,
+          "monetizacao": 92,
+          "porque": "Proteína do dia a dia com técnica simples e payoff visual."
+        },
+        {
+          "titulo": "Sobremesa de Natal com 3 ingredientes e zero forno",
+          "potencial": 92,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
+          "porque": "Sazonal de dezembro, visual forte e fácil de replicar."
+        },
+        {
+          "titulo": "Arroz soltinho sempre: o erro que quase todo mundo comete",
+          "potencial": 92,
+          "alcance": 93,
+          "inscritos": 91,
+          "monetizacao": 90,
+          "porque": "Base da cozinha brasileira, utilidade máxima."
+        },
+        {
+          "titulo": "Marmita da semana em 1 hora: o passo a passo completo",
+          "potencial": 92,
+          "alcance": 92,
+          "inscritos": 92,
+          "monetizacao": 93,
+          "porque": "Planejamento semanal gera série e inscritos fiéis."
+        },
+        {
+          "titulo": "Air fryer: 7 coisas que ficam melhores do que você imagina",
+          "potencial": 91,
+          "alcance": 92,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Aparelho popular com lista testável e comentável."
+        },
+        {
+          "titulo": "Bolo de caneca fofinho em 3 minutos",
+          "potencial": 90,
+          "alcance": 91,
+          "inscritos": 88,
+          "monetizacao": 89,
+          "porque": "Formato curto clássico com alta repetição."
+        },
+        {
+          "titulo": "Molho de tomate caseiro que congela por meses",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Economia + sabor, salvável para fazer no fim de semana."
+        },
+        {
+          "titulo": "Jantar barato para 4 pessoas com o que tem na geladeira",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Economia doméstica com identificação imediata."
+        },
+        {
+          "titulo": "Pão de queijo de frigideira em 10 minutos",
+          "potencial": 89,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 88,
+          "porque": "Clássico brasileiro em versão rápida e visual."
+        }
+      ],
+      "ideias": [
+        {
+          "titulo": "Transforme sobras da ceia em 3 pratos novos",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 90,
+          "monetizacao": 90,
+          "porque": "Sazonal pós-Natal com economia e criatividade."
+        },
+        {
+          "titulo": "5 temperos que mudam qualquer prato sem gastar muito",
+          "potencial": 91,
+          "alcance": 91,
+          "inscritos": 90,
+          "monetizacao": 91,
+          "porque": "Lista prática com alto valor percebido."
+        },
+        {
+          "titulo": "Teste: ovo cozido perfeito em 6, 8 e 10 minutos",
+          "potencial": 90,
+          "alcance": 92,
+          "inscritos": 89,
+          "monetizacao": 88,
+          "porque": "Comparação visual que gera comentários e salvamento."
+        },
+        {
+          "titulo": "Congele certo: o guia visual da sua geladeira",
+          "potencial": 90,
+          "alcance": 89,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Utilidade doméstica salvável e série natural."
+        },
+        {
+          "titulo": "Salada que não murcha na marmita: a montagem em camadas",
+          "potencial": 89,
+          "alcance": 88,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Visual bonito com dica que resolve dor real."
+        },
+        {
+          "titulo": "Sanduíche crocante de frigideira em 5 minutos",
+          "potencial": 88,
+          "alcance": 90,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Lanche rápido com som e textura que prendem."
+        },
+        {
+          "titulo": "Chocolate quente cremoso com 4 ingredientes",
+          "potencial": 88,
+          "alcance": 89,
+          "inscritos": 86,
+          "monetizacao": 87,
+          "porque": "Sazonal aconchegante com payoff visual."
+        },
+        {
+          "titulo": "Omelete de hotel em casa: a técnica da manteiga",
+          "potencial": 88,
+          "alcance": 88,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Técnica simples com resultado impressionante."
+        },
+        {
+          "titulo": "Suco verde que realmente fica gostoso",
+          "potencial": 87,
+          "alcance": 86,
+          "inscritos": 85,
+          "monetizacao": 89,
+          "porque": "Saúde + sabor, público fiel e anunciantes fortes."
+        },
+        {
+          "titulo": "Farofa crocante de Natal em 8 minutos",
+          "potencial": 86,
+          "alcance": 87,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Acompanhamento sazonal muito buscado."
+        }
+      ]
+    },
+    "produtividade-habitos-foco": {
+      "temas": [
+        {
+          "titulo": "Como ser mais produtivo sem acordar às 5 da manhã",
+          "potencial": 93,
+          "alcance": 94,
+          "inscritos": 92,
+          "monetizacao": 94,
+          "porque": "Busca direta forte e quebra de mito do guru da madrugada."
+        },
+        {
+          "titulo": "A regra dos 2 minutos que destrava sua lista inteira",
+          "potencial": 92,
+          "alcance": 93,
+          "inscritos": 91,
+          "monetizacao": 92,
+          "porque": "Técnica simples, aplicável hoje, alto salvamento."
+        },
+        {
+          "titulo": "Por que seu cérebro foge da tarefa mais importante",
+          "potencial": 92,
+          "alcance": 92,
+          "inscritos": 90,
+          "monetizacao": 93,
+          "porque": "Psicologia prática com identificação total."
+        },
+        {
+          "titulo": "Planeje a semana em 15 minutos no domingo",
+          "potencial": 91,
+          "alcance": 90,
+          "inscritos": 91,
+          "monetizacao": 93,
+          "porque": "Ritual semanal gera retorno e série fixa."
+        },
+        {
+          "titulo": "Método Pomodoro explicado em 60 segundos",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Clássico buscado por estudantes e profissionais."
+        },
+        {
+          "titulo": "Celular longe por 1 hora: o que muda no seu foco",
+          "potencial": 90,
+          "alcance": 91,
+          "inscritos": 89,
+          "monetizacao": 91,
+          "porque": "Experimento simples com resultado comentável."
+        },
+        {
+          "titulo": "Hábitos pequenos que somam 1% ao dia",
+          "potencial": 90,
+          "alcance": 89,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Conceito famoso em formato curto e motivador."
+        },
+        {
+          "titulo": "Dizer não sem culpa: 3 frases prontas para usar",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Habilidade social prática e compartilhável."
+        },
+        {
+          "titulo": "Ambiente bagunçado, mente bagunçada? O que a ciência diz",
+          "potencial": 88,
+          "alcance": 88,
+          "inscritos": 86,
+          "monetizacao": 89,
+          "porque": "Curiosidade com aplicação imediata na mesa de trabalho."
+        },
+        {
+          "titulo": "Revisão da noite: feche o dia em 5 minutos",
+          "potencial": 88,
+          "alcance": 87,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Ritual de encerramento salvável e repetível."
+        }
+      ],
+      "ideias": [
+        {
+          "titulo": "Desafio 7 dias sem rede social na primeira hora",
+          "potencial": 91,
+          "alcance": 92,
+          "inscritos": 90,
+          "monetizacao": 91,
+          "porque": "Desafio com retorno diário e relatos nos comentários."
+        },
+        {
+          "titulo": "Sua lista de tarefas em 3 prioridades reais",
+          "potencial": 91,
+          "alcance": 91,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Método visual simples que resolve sobrecarga."
+        },
+        {
+          "titulo": "Meta de Ano Novo que sobrevive a fevereiro",
+          "potencial": 91,
+          "alcance": 90,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Sazonal de dezembro/janeiro com método anti-fracasso."
+        },
+        {
+          "titulo": "Timer de foco comigo: 25 minutos de trabalho profundo",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Formato companhia que gera inscritos fiéis."
+        },
+        {
+          "titulo": "Esvazie a cabeça no papel em 4 minutos",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 89,
+          "porque": "Técnica anti-ansiedade prática e rápida."
+        },
+        {
+          "titulo": "Checklist de foco para estudar sem travar",
+          "potencial": 89,
+          "alcance": 88,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Público estudante fiel e salvamento alto."
+        },
+        {
+          "titulo": "Notificações desligadas por um dia: o relato",
+          "potencial": 88,
+          "alcance": 88,
+          "inscritos": 87,
+          "monetizacao": 90,
+          "porque": "Experimento identificável com virada no final."
+        },
+        {
+          "titulo": "Organize seus arquivos digitais em 20 minutos",
+          "potencial": 88,
+          "alcance": 86,
+          "inscritos": 87,
+          "monetizacao": 91,
+          "porque": "Dor moderna com antes/depois satisfatório."
+        },
+        {
+          "titulo": "Uma tarefa chata por dia: o efeito acumulado",
+          "potencial": 88,
+          "alcance": 87,
+          "inscritos": 88,
+          "monetizacao": 89,
+          "porque": "Simples, motivador e fácil de comentar."
+        },
+        {
+          "titulo": "A reunião que poderia ser um áudio de 2 minutos",
+          "potencial": 87,
+          "alcance": 87,
+          "inscritos": 85,
+          "monetizacao": 88,
+          "porque": "Humor corporativo compartilhável."
+        }
+      ]
+    },
+    "casa-organizacao-limpeza": {
+      "temas": [
+        {
+          "titulo": "Organização da casa em 15 minutos por dia: o sistema simples",
+          "potencial": 92,
+          "alcance": 93,
+          "inscritos": 92,
+          "monetizacao": 92,
+          "porque": "Busca consistente com competição menor e salvamento alto."
+        },
+        {
+          "titulo": "Limpeza da casa: a ordem certa que economiza metade do tempo",
+          "potencial": 91,
+          "alcance": 92,
+          "inscritos": 91,
+          "monetizacao": 91,
+          "porque": "Método passo a passo muito buscado e replicável."
+        },
+        {
+          "titulo": "Geladeira organizada que dura a semana inteira",
+          "potencial": 91,
+          "alcance": 91,
+          "inscritos": 90,
+          "monetizacao": 92,
+          "porque": "Antes/depois visual com utilidade imediata."
+        },
+        {
+          "titulo": "Guarda-roupa enxuto: dobre tudo do mesmo tamanho",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Visual satisfatório clássico de organização."
+        },
+        {
+          "titulo": "5 cantos da casa que acumulam sujeira sem você ver",
+          "potencial": 90,
+          "alcance": 91,
+          "inscritos": 88,
+          "monetizacao": 89,
+          "porque": "Curiosidade doméstica com revelação visual."
+        },
+        {
+          "titulo": "Desapego de fim de ano: 30 itens em 30 minutos",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Sazonal de dezembro com desafio comentável."
+        },
+        {
+          "titulo": "Rotina de limpeza semanal para quem trabalha fora",
+          "potencial": 90,
+          "alcance": 88,
+          "inscritos": 90,
+          "monetizacao": 91,
+          "porque": "Público fiel, série natural e salvamento."
+        },
+        {
+          "titulo": "Casa cheirosa sem gastar com aromatizador caro",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 87,
+          "monetizacao": 90,
+          "porque": "Economia + sensorial, compartilhável."
+        },
+        {
+          "titulo": "Banheiro pequeno organizado com 4 soluções baratas",
+          "potencial": 89,
+          "alcance": 88,
+          "inscritos": 88,
+          "monetizacao": 91,
+          "porque": "Dor comum com soluções visuais e baratas."
+        },
+        {
+          "titulo": "Produtos de limpeza que você não precisa comprar",
+          "potencial": 89,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Economia doméstica com quebra de mito."
+        }
+      ],
+      "ideias": [
+        {
+          "titulo": "Antes e depois: a gaveta da bagunça em 10 minutos",
+          "potencial": 91,
+          "alcance": 92,
+          "inscritos": 90,
+          "monetizacao": 90,
+          "porque": "Transformação visual que prende e satisfaz."
+        },
+        {
+          "titulo": "Etiquetas que mudam a despensa inteira",
+          "potencial": 90,
+          "alcance": 89,
+          "inscritos": 89,
+          "monetizacao": 91,
+          "porque": "Visual organizado com alto salvamento."
+        },
+        {
+          "titulo": "Mala de viagem organizada em cubos: teste real",
+          "potencial": 90,
+          "alcance": 89,
+          "inscritos": 88,
+          "monetizacao": 92,
+          "porque": "Viagem de fim de ano, visual e útil."
+        },
+        {
+          "titulo": "Faxina de Ano Novo: o roteiro cômodo por cômodo",
+          "potencial": 90,
+          "alcance": 90,
+          "inscritos": 90,
+          "monetizacao": 91,
+          "porque": "Sazonal forte entre dezembro e janeiro."
+        },
+        {
+          "titulo": "Limpe o fogão sem esfregar por horas",
+          "potencial": 89,
+          "alcance": 90,
+          "inscritos": 88,
+          "monetizacao": 89,
+          "porque": "Dor doméstica clássica com payoff visual."
+        },
+        {
+          "titulo": "Caixa de entrada da casa: acabe com papéis na mesa",
+          "potencial": 88,
+          "alcance": 87,
+          "inscritos": 88,
+          "monetizacao": 90,
+          "porque": "Sistema prático para bagunça invisível."
+        },
+        {
+          "titulo": "Plantas em casa: o cantinho verde sem gastar muito",
+          "potencial": 88,
+          "alcance": 87,
+          "inscritos": 87,
+          "monetizacao": 90,
+          "porque": "Estética forte e público fiel."
+        },
+        {
+          "titulo": "Checklist de visita chegando: casa pronta em 30 minutos",
+          "potencial": 88,
+          "alcance": 88,
+          "inscritos": 87,
+          "monetizacao": 90,
+          "porque": "Sazonal de festas com urgência real."
+        },
+        {
+          "titulo": "Cama posta de hotel em 2 minutos",
+          "potencial": 87,
+          "alcance": 88,
+          "inscritos": 86,
+          "monetizacao": 88,
+          "porque": "Visual aconchegante e técnica simples."
+        },
+        {
+          "titulo": "Fios e cabos domados atrás da TV",
+          "potencial": 87,
+          "alcance": 86,
+          "inscritos": 86,
+          "monetizacao": 89,
+          "porque": "Antes/depois muito satisfatório."
         }
       ]
     }
