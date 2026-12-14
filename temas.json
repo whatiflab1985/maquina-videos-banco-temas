@@ -1,88 +1,88 @@
 {
-  "versao": "2026.12.12-2",
-  "atualizado_em": "2026-12-12",
-  "fonte": "vidIQ + curadoria",
+  "versao": "2026.12.14",
+  "atualizado_em": "2026-12-14",
+  "fonte": "curadoria + sazonalidade (vidIQ sem créditos gratuitos em 2026-12-14; renovação em 2026-12-20)",
   "tipos": {
     "curiosidade-ciencia": {
       "temas": [
         {
           "titulo": "Por que o céu fica vermelho no pôr do sol?",
           "potencial": 94,
-          "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 91,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Evergreen visual, busca constante e compartilhamento fácil."
         },
         {
           "titulo": "O que acontece com seu corpo em 24 horas sem dormir",
           "potencial": 91,
-          "alcance": 92,
-          "inscritos": 91,
+          "alcance": 93,
+          "inscritos": 89,
           "monetizacao": 90,
           "porque": "Curiosidade corporal com retenção natural por etapas."
         },
         {
           "titulo": "Por que bocejar é contagioso de verdade",
           "potencial": 90,
-          "alcance": 91,
+          "alcance": 92,
           "inscritos": 88,
-          "monetizacao": 91,
+          "monetizacao": 89,
           "porque": "Todo mundo já viveu, clique imediato e comentários."
         },
         {
           "titulo": "A ciência da música que gruda na sua cabeça",
           "potencial": 89,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 86,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Identificação total e alto potencial de salvamento."
         },
         {
           "titulo": "Como os fogos de artifício ganham cores diferentes",
-          "potencial": 86,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 85,
+          "potencial": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Sazonal de Réveillon com visual forte para Shorts."
         },
         {
           "titulo": "Por que o tempo parece voar em dezembro",
-          "potencial": 85,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 84,
+          "potencial": 88,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Sazonal de fim de ano com identificação imediata."
         },
         {
           "titulo": "O que a ciência diz sobre promessas de Ano Novo",
-          "potencial": 84,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 82,
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Sazonal com busca alta entre dezembro e janeiro."
         },
         {
           "titulo": "Por que você sente sono depois do almoço de Natal",
-          "potencial": 82,
-          "alcance": 82,
-          "inscritos": 80,
+          "potencial": 85,
+          "alcance": 87,
+          "inscritos": 83,
           "monetizacao": 84,
           "porque": "Sazonal e corporal, fácil de comentar e marcar alguém."
         },
         {
           "titulo": "Seu cérebro gasta quanta energia só pensando?",
           "potencial": 80,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 78,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Número surpreendente com fonte verificável."
         },
         {
           "titulo": "Por que não sentimos cócegas em nós mesmos",
           "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 79,
+          "alcance": 81,
+          "inscritos": 77,
+          "monetizacao": 78,
           "porque": "Teste interativo que gera comentários e repetições."
         }
       ],
@@ -90,81 +90,81 @@
         {
           "titulo": "Teste de 60 segundos: seu cérebro vê antes de você",
           "potencial": 92,
-          "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 89,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Formato interativo que prende até o final."
         },
         {
           "titulo": "3 ilusões que provam que seu cérebro inventa a realidade",
           "potencial": 89,
-          "alcance": 90,
-          "inscritos": 89,
+          "alcance": 91,
+          "inscritos": 87,
           "monetizacao": 88,
           "porque": "Lista visual com alto compartilhamento."
         },
         {
+          "titulo": "Por que o calor aperta mais no meio da tarde?",
+          "potencial": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Verão e curiosidade cotidiana: busca alta em dezembro"
+        },
+        {
           "titulo": "O experimento do marshmallow explicado em 1 minuto",
           "potencial": 88,
-          "alcance": 89,
+          "alcance": 90,
           "inscritos": 86,
-          "monetizacao": 89,
+          "monetizacao": 87,
           "porque": "Clássico da ciência em formato curto e salvável."
         },
         {
           "titulo": "Por que a Lua parece maior no horizonte: teste visual",
           "potencial": 87,
-          "alcance": 91,
-          "inscritos": 84,
-          "monetizacao": 84,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Demonstração simples com payoff visual claro."
+        },
+        {
+          "titulo": "Por que suamos mais em dias úmidos de verão?",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Sazonalidade de verão com explicação simples"
         },
         {
           "titulo": "Quantos segundos seu cérebro leva para decidir?",
           "potencial": 84,
-          "alcance": 85,
-          "inscritos": 83,
+          "alcance": 86,
+          "inscritos": 82,
           "monetizacao": 83,
           "porque": "Pergunta direta que gera comentários com palpites."
         },
         {
-          "titulo": "O som que só quem tem menos de 25 anos escuta",
-          "potencial": 83,
-          "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 82,
-          "porque": "Teste geracional com marcações e comentários."
-        },
-        {
           "titulo": "Por que o gelo gruda na língua: a física em 30 segundos",
           "potencial": 82,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 80,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Curiosidade rápida com demonstração segura."
         },
         {
           "titulo": "Seu reflexo é mais rápido que o de um atleta?",
           "potencial": 80,
-          "alcance": 80,
+          "alcance": 82,
           "inscritos": 78,
-          "monetizacao": 82,
+          "monetizacao": 79,
           "porque": "Desafio interativo com comparação atrativa."
-        },
-        {
-          "titulo": "O que acontece se você piscar 100 vezes seguidas",
-          "potencial": 78,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 76,
-          "porque": "Experimento simples e replicável pelo público."
         },
         {
           "titulo": "A cor que seu olho não consegue enxergar direito",
           "potencial": 77,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 77,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Visual incomum que segura a atenção."
         }
       ]
@@ -174,81 +174,81 @@
         {
           "titulo": "E se o Papai Noel tivesse que entregar tudo em 1 hora?",
           "potencial": 93,
-          "alcance": 98,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 87,
+          "monetizacao": 92,
           "porque": "Sazonal de Natal com humor e urgência cômica."
         },
         {
           "titulo": "E se seu celular cobrasse aluguel de você?",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 86,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Absurdo cotidiano com identificação total."
         },
         {
           "titulo": "E se todo mundo falasse só por rimas por um dia?",
           "potencial": 89,
           "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 87,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Formato sonoro marcante e fácil de imitar."
         },
         {
           "titulo": "E se o dinheiro crescesse em árvores no quintal?",
           "potencial": 88,
-          "alcance": 93,
+          "alcance": 90,
           "inscritos": 86,
-          "monetizacao": 82,
+          "monetizacao": 87,
           "porque": "Fantasia simples com virada moral engraçada."
+        },
+        {
+          "titulo": "E se as filas andassem de ré no shopping de Natal?",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Sazonal com caos visual engraçado."
         },
         {
           "titulo": "E se você acordasse no corpo do seu chefe?",
           "potencial": 85,
           "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 81,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Troca de papéis com conflito cômico imediato."
         },
         {
-          "titulo": "E se as filas andassem de ré no shopping de Natal?",
+          "titulo": "E se chover pipoca na noite de Réveillon?",
           "potencial": 84,
           "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 80,
-          "porque": "Sazonal com caos visual engraçado."
+          "inscritos": 82,
+          "monetizacao": 83,
+          "porque": "Sazonal absurdo com visual compartilhável."
         },
         {
           "titulo": "E se seu cachorro pudesse falar por 10 minutos?",
           "potencial": 83,
-          "alcance": 88,
+          "alcance": 85,
           "inscritos": 81,
-          "monetizacao": 78,
+          "monetizacao": 82,
           "porque": "Personagem fofo com falas que viram comentários."
         },
         {
-          "titulo": "E se chover pipoca na noite de Réveillon?",
-          "potencial": 81,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 80,
-          "porque": "Sazonal absurdo com visual compartilhável."
-        },
-        {
           "titulo": "E se sua geladeira fizesse greve em pleno verão?",
-          "potencial": 79,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 74,
+          "potencial": 82,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Conflito doméstico absurdo e identificável."
         },
         {
           "titulo": "E se ninguém pudesse dizer a palavra 'não'?",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 75,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Regra simples que gera cenas em cadeia."
         }
       ],
@@ -256,82 +256,82 @@
         {
           "titulo": "O personagem que tenta economizar ar para respirar depois",
           "potencial": 91,
-          "alcance": 96,
+          "alcance": 93,
           "inscritos": 89,
-          "monetizacao": 85,
+          "monetizacao": 90,
           "porque": "Absurdo visual com payoff em segundos."
         },
         {
           "titulo": "A reunião de condomínio dos eletrodomésticos da casa",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 84,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Objetos falantes geram série e personagens fixos."
         },
         {
           "titulo": "O super-herói cujo poder é chegar 5 minutos atrasado",
           "potencial": 87,
           "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 85,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Anti-herói identificável com piadas recorrentes."
         },
         {
           "titulo": "A fila do banco onde o tempo anda para trás",
           "potencial": 86,
-          "alcance": 91,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 80,
+          "monetizacao": 85,
           "porque": "Loop temporal cômico fácil de acompanhar."
         },
         {
           "titulo": "O Papai Noel pedindo demissão na véspera de Natal",
-          "potencial": 83,
-          "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 79,
+          "potencial": 86,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Sazonal com conflito e final surpreendente."
+        },
+        {
+          "titulo": "E se a contagem regressiva do Ano Novo travasse no 1?",
+          "potencial": 85,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
+          "porque": "Réveillon em alta nas próximas semanas"
         },
         {
           "titulo": "O tradutor que traduz pensamentos em voz alta",
           "potencial": 82,
           "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 78,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Constrangimento cômico em situações do dia a dia."
         },
         {
           "titulo": "A planta carnívora que virou vegetariana",
           "potencial": 81,
-          "alcance": 86,
+          "alcance": 83,
           "inscritos": 79,
-          "monetizacao": 76,
+          "monetizacao": 80,
           "porque": "Personagem improvável com virada fofa."
         },
         {
           "titulo": "O elevador que só para nos andares que você teme",
           "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
+          "alcance": 81,
+          "inscritos": 77,
           "monetizacao": 78,
           "porque": "Suspense leve com humor e curiosidade."
         },
         {
           "titulo": "O guarda-chuva que prevê chuva e foge dela",
           "potencial": 77,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 72,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Objeto com personalidade e gag visual."
-        },
-        {
-          "titulo": "A senha do Wi-Fi que muda conforme seu humor",
-          "potencial": 76,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 73,
-          "porque": "Tecnologia absurda com identificação imediata."
         }
       ]
     },
@@ -341,162 +341,162 @@
           "titulo": "Por que você compra mais quando está cansado",
           "potencial": 97,
           "alcance": 99,
-          "inscritos": 93,
-          "monetizacao": 97,
+          "inscritos": 95,
+          "monetizacao": 96,
           "porque": "Comportamento de compra com identificação e salvamento."
+        },
+        {
+          "titulo": "Por que adiamos tudo para janeiro (e falhamos)",
+          "potencial": 96,
+          "alcance": 98,
+          "inscritos": 94,
+          "monetizacao": 95,
+          "porque": "Sazonal de Ano Novo com busca altíssima."
         },
         {
           "titulo": "O truque do preço que termina em 99 no seu cérebro",
           "potencial": 94,
-          "alcance": 94,
-          "inscritos": 93,
-          "monetizacao": 96,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Evergreen de consumo com alto compartilhamento."
-        },
-        {
-          "titulo": "Por que adiamos tudo para janeiro (e falhamos)",
-          "potencial": 93,
-          "alcance": 93,
-          "inscritos": 90,
-          "monetizacao": 97,
-          "porque": "Sazonal de Ano Novo com busca altíssima."
         },
         {
           "titulo": "Por que você lembra do erro e esquece do acerto",
           "potencial": 92,
-          "alcance": 95,
-          "inscritos": 88,
-          "monetizacao": 92,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Viés cognitivo identificável e comentável."
         },
         {
           "titulo": "A razão de você conferir o celular sem notificação",
           "potencial": 89,
-          "alcance": 89,
+          "alcance": 91,
           "inscritos": 87,
-          "monetizacao": 91,
+          "monetizacao": 88,
           "porque": "Hábito universal com retenção por identificação."
         },
         {
           "titulo": "Por que presentes caros nem sempre emocionam mais",
           "potencial": 88,
-          "alcance": 88,
-          "inscritos": 87,
-          "monetizacao": 90,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Sazonal de Natal com virada emocional."
         },
         {
           "titulo": "O efeito plateia: por que ninguém ajuda em público",
           "potencial": 87,
-          "alcance": 90,
-          "inscritos": 83,
-          "monetizacao": 88,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Experimento social clássico com debate nos comentários."
         },
         {
           "titulo": "Por que você gosta mais de quem te fez um favor",
           "potencial": 85,
-          "alcance": 84,
-          "inscritos": 82,
-          "monetizacao": 90,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Reciprocidade explicada com exemplo cotidiano."
         },
         {
           "titulo": "Por que filas grandes fazem o produto parecer melhor",
           "potencial": 84,
-          "alcance": 85,
-          "inscritos": 81,
-          "monetizacao": 84,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Prova social visível em lojas e restaurantes."
         },
         {
           "titulo": "Sua memória muda cada vez que você conta uma história",
           "potencial": 82,
-          "alcance": 82,
+          "alcance": 84,
           "inscritos": 80,
-          "monetizacao": 85,
+          "monetizacao": 81,
           "porque": "Fato contraintuitivo com fonte e salvamento."
         }
       ],
       "ideias": [
         {
-          "titulo": "3 frases que fazem seu cérebro dizer 'sim'",
-          "potencial": 95,
-          "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 95,
-          "porque": "Lista prática salvável, sem promessa terapêutica."
+          "titulo": "Por que a lista de metas de janeiro dura tão pouco?",
+          "potencial": 98,
+          "alcance": 100,
+          "inscritos": 96,
+          "monetizacao": 97,
+          "porque": "Metas de Ano Novo: identificação imediata"
         },
         {
-          "titulo": "O teste da caneta que revela como você decide",
-          "potencial": 92,
-          "alcance": 92,
-          "inscritos": 91,
+          "titulo": "3 frases que fazem seu cérebro dizer 'sim'",
+          "potencial": 95,
+          "alcance": 97,
+          "inscritos": 93,
           "monetizacao": 94,
-          "porque": "Interativo simples com comentários de resultado."
+          "porque": "Lista prática salvável, sem promessa terapêutica."
         },
         {
           "titulo": "Por que você canta no banho e trava no palco",
           "potencial": 91,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 95,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Contraste cotidiano com explicação leve."
         },
         {
           "titulo": "A psicologia de quem sempre chega atrasado",
           "potencial": 90,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Identificação e marcações nos comentários."
         },
         {
           "titulo": "O que seu carrinho de compras diz sobre seu humor",
           "potencial": 87,
-          "alcance": 87,
+          "alcance": 89,
           "inscritos": 85,
-          "monetizacao": 89,
+          "monetizacao": 86,
           "porque": "Consumo e emoção sem diagnóstico."
         },
         {
           "titulo": "Por que abraços de 20 segundos mudam o clima",
           "potencial": 86,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 88,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Gesto simples com apelo emocional compartilhável."
         },
         {
           "titulo": "A armadilha de comparar sua vida com o feed alheio",
           "potencial": 85,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 86,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Tema atual com alto salvamento e debate."
         },
         {
           "titulo": "Por que o primeiro pedaço do bolo parece o melhor",
           "potencial": 83,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 88,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Expectativa e prazer em exemplo universal."
         },
         {
           "titulo": "Por que você fala sozinho quando está concentrado",
           "potencial": 82,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 82,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Hábito comum explicado sem patologizar."
         },
         {
           "titulo": "O silêncio constrangedor dura quanto tempo, afinal?",
           "potencial": 80,
-          "alcance": 80,
+          "alcance": 82,
           "inscritos": 78,
-          "monetizacao": 83,
+          "monetizacao": 79,
           "porque": "Pergunta curiosa com resposta mensurável."
         }
       ]
@@ -506,80 +506,80 @@
         {
           "titulo": "Ele vendeu 10% da Apple por 800 dólares",
           "potencial": 93,
-          "alcance": 98,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 89,
+          "monetizacao": 92,
           "porque": "História real famosa com número chocante no título."
+        },
+        {
+          "titulo": "O Natal em que soldados inimigos jogaram futebol",
+          "potencial": 93,
+          "alcance": 95,
+          "inscritos": 91,
+          "monetizacao": 92,
+          "porque": "Sazonal histórico emocionante e compartilhável."
+        },
+        {
+          "titulo": "Como o panetone conquistou o Brasil",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Sazonal com origem curiosa e busca em dezembro."
         },
         {
           "titulo": "A mulher que salvou um banco com uma xícara de chá",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 88,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Biografia improvável com virada narrativa forte."
         },
         {
-          "titulo": "O Natal em que soldados inimigos jogaram futebol",
-          "potencial": 90,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 89,
-          "porque": "Sazonal histórico emocionante e compartilhável."
-        },
-        {
-          "titulo": "Como o panetone conquistou o Brasil",
-          "potencial": 88,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 84,
-          "porque": "Sazonal com origem curiosa e busca em dezembro."
+          "titulo": "A invenção do 13º salário: quem teve a ideia?",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Sazonal de dezembro com interesse direto no bolso."
         },
         {
           "titulo": "O homem que sobreviveu a duas bombas atômicas",
           "potencial": 85,
           "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 83,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Fato extremo documentado com retenção alta."
-        },
-        {
-          "titulo": "A invenção do 13º salário: quem teve a ideia?",
-          "potencial": 84,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 82,
-          "porque": "Sazonal de dezembro com interesse direto no bolso."
         },
         {
           "titulo": "O carteiro que construiu um palácio de pedras sozinho",
           "potencial": 84,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 80,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "História visual de perseverança com fotos reais."
         },
         {
           "titulo": "Como nasceu a tradição de pular 7 ondas",
-          "potencial": 81,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 82,
+          "potencial": 84,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Sazonal de Réveillon com origem cultural brasileira."
         },
         {
           "titulo": "A biblioteca que sobreviveu a um incêndio de 3 dias",
           "potencial": 80,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 76,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Resiliência histórica com imagens impactantes."
         },
         {
           "titulo": "O piloto que pousou um avião no rio Hudson",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
+          "inscritos": 76,
           "monetizacao": 77,
           "porque": "Caso real de decisão sob pressão com suspense."
         }
@@ -588,80 +588,80 @@
         {
           "titulo": "A foto antiga que esconde um detalhe impossível",
           "potencial": 91,
-          "alcance": 96,
+          "alcance": 93,
           "inscritos": 89,
-          "monetizacao": 87,
+          "monetizacao": 90,
           "porque": "Mistério visual com fontes e zoom revelador."
+        },
+        {
+          "titulo": "Quem inventou o amigo secreto (e por quê)?",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Sazonal leve com origem surpreendente."
         },
         {
           "titulo": "O diário de bordo do primeiro voo sobre o Atlântico Sul",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 86,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Documento primário com narrativa de aventura."
         },
         {
-          "titulo": "Quem inventou o amigo secreto (e por quê)?",
+          "titulo": "Como nasceu a tradição da roupa branca no Réveillon",
           "potencial": 88,
-          "alcance": 89,
+          "alcance": 90,
           "inscritos": 86,
           "monetizacao": 87,
-          "porque": "Sazonal leve com origem surpreendente."
+          "porque": "Tradição brasileira de fim de ano em busca crescente"
         },
         {
           "titulo": "A carta de despedida mais famosa da história",
           "potencial": 86,
-          "alcance": 91,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 82,
+          "monetizacao": 85,
           "porque": "Emoção e documento real com leitura dramática."
+        },
+        {
+          "titulo": "Como era uma ceia de Natal há 100 anos",
+          "potencial": 85,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
+          "porque": "Sazonal nostálgico com comparação de preços."
         },
         {
           "titulo": "O mapa medieval que mostrava monstros no Brasil",
           "potencial": 83,
           "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 81,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Cartografia antiga visual e curiosa."
-        },
-        {
-          "titulo": "Como era uma ceia de Natal há 100 anos",
-          "potencial": 82,
-          "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 80,
-          "porque": "Sazonal nostálgico com comparação de preços."
         },
         {
           "titulo": "O trem que atravessou um país sem parar por 9 dias",
           "potencial": 82,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 78,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Jornada extrema com mapa animado."
-        },
-        {
-          "titulo": "A moeda brasileira que valia mais que o dólar",
-          "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 80,
-          "porque": "Economia histórica com número chamativo."
         },
         {
           "titulo": "A primeira transmissão de TV no Brasil, bastidores",
           "potencial": 78,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 74,
+          "alcance": 80,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Nostalgia com imagens de arquivo e curiosidade."
         },
         {
           "titulo": "O farol que guiou navios por 200 anos sem apagar",
           "potencial": 76,
           "alcance": 78,
-          "inscritos": 76,
+          "inscritos": 74,
           "monetizacao": 75,
           "porque": "Engenharia histórica com visual forte."
         }
@@ -672,81 +672,81 @@
         {
           "titulo": "O sinal de rádio que se repete a cada 22 minutos",
           "potencial": 92,
-          "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 85,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Mistério científico real sem acusar ninguém."
         },
         {
           "titulo": "A casa que aparece no mapa, mas não existe na rua",
           "potencial": 89,
-          "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 84,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Suspense visual verificável e comentável."
         },
         {
           "titulo": "O navio encontrado navegando sem tripulação",
           "potencial": 88,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 85,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Caso clássico documentado com perguntas abertas."
         },
         {
           "titulo": "A gravação de 1961 que ninguém conseguiu explicar",
           "potencial": 87,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 80,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Áudio misterioso com análise cuidadosa."
         },
         {
           "titulo": "O farol que apagou por 37 minutos em 1972",
           "potencial": 84,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 79,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Evento registrado com hipóteses apresentadas."
         },
         {
           "titulo": "A carta anônima que chegou 40 anos atrasada",
           "potencial": 83,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 78,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Mistério humano emocionante e compartilhável."
         },
         {
           "titulo": "O objeto que caiu do céu e sumiu do museu",
           "potencial": 82,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 76,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Peça desaparecida com registros oficiais."
         },
         {
           "titulo": "A estrada onde os carros 'sobem' sozinhos",
           "potencial": 80,
           "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 78,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Ilusão famosa testada em vídeo com explicação."
         },
         {
           "titulo": "A foto de família com uma pessoa a mais",
           "potencial": 78,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 72,
+          "alcance": 80,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Suspense visual sem gore e sem acusações."
         },
         {
           "titulo": "O relógio da torre que marca uma hora a mais",
           "potencial": 77,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 73,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Curiosidade local com investigação documental."
         }
       ],
@@ -754,81 +754,81 @@
         {
           "titulo": "3 sons do fundo do oceano sem explicação fechada",
           "potencial": 90,
-          "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 83,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Lista sonora imersiva com fontes científicas."
         },
         {
           "titulo": "O código no bilhete de trem de 1948",
           "potencial": 87,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 82,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Documento real com tentativa de decifração."
         },
         {
           "titulo": "A vila que sumiu dos registros em um inverno",
           "potencial": 86,
-          "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 83,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Mistério histórico com mapas e arquivos."
         },
         {
           "titulo": "O espelho antigo que reflete com atraso? Teste",
           "potencial": 85,
-          "alcance": 91,
-          "inscritos": 84,
-          "monetizacao": 78,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Teste filmado separando fato de lenda."
         },
         {
           "titulo": "A ligação de um número que não existe mais",
           "potencial": 82,
-          "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 77,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Relatos apresentados como relatos, sem afirmação falsa."
         },
         {
           "titulo": "O cofre selado há 100 anos: o que havia dentro",
           "potencial": 81,
-          "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 76,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Abertura documentada com suspense até o fim."
         },
         {
           "titulo": "A pegada gigante na neve fotografada em 1951",
           "potencial": 80,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 74,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Foto famosa com análise de especialistas."
         },
         {
           "titulo": "O trem fantasma ouvido em noites de neblina",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 76,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Lenda local rotulada com contexto histórico."
         },
         {
           "titulo": "O semáforo que muda sozinho às 3h da manhã",
           "potencial": 76,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 70,
+          "alcance": 78,
+          "inscritos": 74,
+          "monetizacao": 75,
           "porque": "Fenômeno filmável com hipóteses técnicas."
         },
         {
           "titulo": "A biblioteca com um livro que ninguém emprestou",
           "potencial": 75,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 71,
+          "alcance": 77,
+          "inscritos": 73,
+          "monetizacao": 74,
           "porque": "Registro curioso com investigação leve."
         }
       ]
@@ -837,164 +837,164 @@
       "temas": [
         {
           "titulo": "Para onde vai seu 13º salário em 7 dias",
-          "potencial": 97,
-          "alcance": 99,
-          "inscritos": 93,
-          "monetizacao": 99,
+          "potencial": 98,
+          "alcance": 100,
+          "inscritos": 96,
+          "monetizacao": 97,
           "porque": "Sazonal de dezembro com dado e identificação."
         },
         {
           "titulo": "Frete grátis: quem paga a conta de verdade?",
           "potencial": 95,
-          "alcance": 94,
+          "alcance": 97,
           "inscritos": 93,
-          "monetizacao": 99,
+          "monetizacao": 94,
           "porque": "Consumo evergreen com virada educativa."
         },
         {
           "titulo": "Por que lojas colocam o preço riscado do lado",
           "potencial": 94,
-          "alcance": 93,
-          "inscritos": 90,
-          "monetizacao": 99,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Psicologia de preço com exemplos visuais."
         },
         {
           "titulo": "Assinaturas esquecidas: o ralo silencioso do cartão",
           "potencial": 93,
           "alcance": 95,
-          "inscritos": 88,
-          "monetizacao": 96,
+          "inscritos": 91,
+          "monetizacao": 92,
           "porque": "Dor comum com checklist salvável, sem promessa."
         },
         {
           "titulo": "Como funciona o Pix parcelado (e o custo dele)",
           "potencial": 90,
-          "alcance": 89,
-          "inscritos": 87,
-          "monetizacao": 95,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Tema atual de busca alta explicado com clareza."
         },
         {
           "titulo": "O que é inflação usando uma cesta de mercado",
           "potencial": 90,
-          "alcance": 88,
-          "inscritos": 87,
-          "monetizacao": 94,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Educação financeira visual e evergreen."
         },
         {
           "titulo": "Por que o café da padaria custa o que custa",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 83,
-          "monetizacao": 92,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Formação de preço com bastidores de negócio."
+        },
+        {
+          "titulo": "Janeiro sem aperto: o mapa das contas do início do ano",
+          "potencial": 88,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
+          "porque": "Sazonal útil com planejamento educativo geral."
         },
         {
           "titulo": "Cashback é desconto ou armadilha de consumo?",
           "potencial": 86,
-          "alcance": 84,
-          "inscritos": 82,
-          "monetizacao": 94,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Pergunta de busca alta com análise equilibrada."
-        },
-        {
-          "titulo": "Janeiro sem aperto: o mapa das contas do início do ano",
-          "potencial": 85,
-          "alcance": 85,
-          "inscritos": 81,
-          "monetizacao": 88,
-          "porque": "Sazonal útil com planejamento educativo geral."
         },
         {
           "titulo": "Como lojas lucram vendendo abaixo do custo",
           "potencial": 84,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 89,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Estratégia de varejo contraintuitiva e clicável."
         }
       ],
       "ideias": [
         {
+          "titulo": "IPVA, IPTU e matrícula: prepare-se ainda em dezembro",
+          "potencial": 97,
+          "alcance": 99,
+          "inscritos": 95,
+          "monetizacao": 96,
+          "porque": "Contas de janeiro: utilidade e monetização fortes"
+        },
+        {
           "titulo": "3 perguntas antes de parcelar qualquer compra",
           "potencial": 96,
           "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 99,
+          "inscritos": 94,
+          "monetizacao": 95,
           "porque": "Checklist educativo salvável e compartilhável."
         },
         {
           "titulo": "O extrato que revela seus hábitos em 5 minutos",
           "potencial": 94,
-          "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 98,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Exercício prático sem recomendação personalizada."
         },
         {
           "titulo": "Por que o menor preço nem sempre é o menor custo",
           "potencial": 92,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 99,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Conceito de custo total com exemplos simples."
         },
         {
           "titulo": "A matemática do 'só 10 reais por dia'",
           "potencial": 91,
           "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 94,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Conta visual que muda a percepção de gasto."
-        },
-        {
-          "titulo": "Como um food truck calcula o preço do lanche",
-          "potencial": 88,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 93,
-          "porque": "Bastidor de pequeno negócio com números reais."
         },
         {
           "titulo": "O que acontece com seu dinheiro no banco à noite",
           "potencial": 88,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 92,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Curiosidade financeira evergreen e segura."
         },
         {
           "titulo": "Taxa, juros e multa: qual é a diferença prática",
           "potencial": 86,
           "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 90,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Educação básica com busca constante."
         },
         {
           "titulo": "Por que presentear com lista sai mais barato",
           "potencial": 84,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 92,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Sazonal de Natal com organização de compras."
         },
         {
           "titulo": "Como ler uma etiqueta de preço sem cair em truque",
           "potencial": 83,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 86,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Habilidade prática de consumo consciente."
         },
         {
           "titulo": "O custo escondido de trocar de celular todo ano",
           "potencial": 82,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 87,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Conta de longo prazo com comparação visual."
         }
       ]
@@ -1005,80 +1005,80 @@
           "titulo": "5 tarefas chatas que a IA já faz por você hoje",
           "potencial": 96,
           "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 97,
+          "inscritos": 94,
+          "monetizacao": 95,
           "porque": "Utilidade prática com salvamento altíssimo."
         },
         {
           "titulo": "Como resumir um PDF de 100 páginas em 1 minuto",
           "potencial": 93,
-          "alcance": 92,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 96,
+          "monetizacao": 92,
           "porque": "Tutorial testado com busca constante."
         },
         {
           "titulo": "A IA que transforma foto em vídeo: teste real",
           "potencial": 92,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 97,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Demonstração visual com resultado imediato."
         },
         {
           "titulo": "3 prompts para estudar qualquer matéria mais rápido",
           "potencial": 91,
           "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 92,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Educacional salvável para estudantes."
         },
         {
           "titulo": "Seu celular tem um botão secreto de IA",
           "potencial": 88,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 91,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Descoberta prática com comentários de teste."
         },
         {
           "titulo": "Como criar legenda automática em qualquer vídeo",
           "potencial": 87,
-          "alcance": 86,
+          "alcance": 89,
           "inscritos": 85,
-          "monetizacao": 90,
+          "monetizacao": 86,
           "porque": "Tutorial útil para criadores iniciantes."
         },
         {
           "titulo": "A IA que organiza suas fotos de fim de ano",
           "potencial": 86,
           "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Sazonal prático com apelo de organização."
         },
         {
           "titulo": "Retrospectiva do ano feita por IA: como montar a sua",
           "potencial": 84,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 90,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Sazonal de dezembro com passo a passo."
         },
         {
           "titulo": "Como detectar imagem falsa gerada por IA",
           "potencial": 82,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 84,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Utilidade pública com checklist visual."
         },
         {
           "titulo": "O que a IA ainda NÃO consegue fazer direito",
           "potencial": 81,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 85,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Contraponto honesto que gera debate e confiança."
         }
       ],
@@ -1087,80 +1087,80 @@
           "titulo": "Teste: IA escreve um roteiro em 30 segundos",
           "potencial": 94,
           "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 95,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Demonstração cronometrada com retenção alta."
         },
         {
           "titulo": "O app gratuito que apaga fundo de foto perfeito",
           "potencial": 91,
-          "alcance": 90,
+          "alcance": 93,
           "inscritos": 89,
-          "monetizacao": 94,
+          "monetizacao": 90,
           "porque": "Ferramenta prática com antes e depois."
+        },
+        {
+          "titulo": "3 prompts para organizar suas metas de 2027",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "IA + metas de Ano Novo, dupla em alta"
         },
         {
           "titulo": "Como transformar áudio do WhatsApp em texto",
           "potencial": 90,
-          "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 95,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Dor cotidiana com tutorial rápido."
         },
         {
           "titulo": "3 ajustes do celular que economizam bateria de verdade",
           "potencial": 89,
           "alcance": 91,
-          "inscritos": 84,
-          "monetizacao": 90,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Dica testada com busca evergreen."
         },
         {
           "titulo": "A IA que dubla seu vídeo para inglês",
           "potencial": 86,
-          "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 89,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Criadores sonham com alcance internacional."
         },
         {
           "titulo": "Planilha automática: IA monta seu controle de gastos",
           "potencial": 85,
-          "alcance": 84,
+          "alcance": 87,
           "inscritos": 83,
-          "monetizacao": 88,
+          "monetizacao": 84,
           "porque": "Utilidade de janeiro com passo a passo."
         },
         {
           "titulo": "Como recuperar foto apagada do celular (métodos reais)",
           "potencial": 84,
           "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Busca desesperada e constante, sem promessa falsa."
-        },
-        {
-          "titulo": "O teclado que escreve por você: vale a pena?",
-          "potencial": 82,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 88,
-          "porque": "Teste prático com prós e contras honestos."
         },
         {
           "titulo": "O filtro de spam que aprende com você: como ativar",
           "potencial": 80,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 82,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Tutorial de segurança simples e útil."
         },
         {
           "titulo": "IA para montar cardápio com o que tem na geladeira",
           "potencial": 79,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 83,
+          "alcance": 81,
+          "inscritos": 77,
+          "monetizacao": 78,
           "porque": "Utilidade doméstica compartilhável."
         }
       ]
@@ -1170,105 +1170,105 @@
         {
           "titulo": "7 invenções brasileiras que o mundo usa sem saber",
           "potencial": 93,
-          "alcance": 98,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 89,
+          "monetizacao": 92,
           "porque": "Orgulho nacional com compartilhamento alto."
         },
         {
           "titulo": "5 ceias de Natal mais caras do mundo (preço médio)",
-          "potencial": 90,
-          "alcance": 92,
+          "potencial": 93,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 88,
+          "monetizacao": 92,
           "porque": "Sazonal com números chamativos e critério claro."
+        },
+        {
+          "titulo": "5 cidades onde o Ano Novo chega primeiro",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Sazonal geográfico com mapa e curiosidade."
         },
         {
           "titulo": "7 animais com 'superpoderes' reais da natureza",
           "potencial": 90,
-          "alcance": 91,
+          "alcance": 92,
           "inscritos": 88,
           "monetizacao": 89,
           "porque": "Lista visual evergreen para todas as idades."
         },
         {
-          "titulo": "5 cidades onde o Ano Novo chega primeiro",
-          "potencial": 88,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 84,
-          "porque": "Sazonal geográfico com mapa e curiosidade."
+          "titulo": "5 filmes de Natal com maior bilheteria da história",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Sazonal com nostalgia e números oficiais."
+        },
+        {
+          "titulo": "7 tradições de Réveillon mais curiosas do mundo",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Fora de época sai; Réveillon entra no pico"
         },
         {
           "titulo": "7 erros de português que quase todo mundo comete",
           "potencial": 85,
           "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 83,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Identificação e comentários corrigindo amigos."
-        },
-        {
-          "titulo": "5 filmes de Natal com maior bilheteria da história",
-          "potencial": 84,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 82,
-          "porque": "Sazonal com nostalgia e números oficiais."
         },
         {
           "titulo": "7 lugares do Brasil que parecem outro planeta",
           "potencial": 84,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 80,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Turismo visual com salvamento para viagem."
         },
         {
           "titulo": "5 profissões que só existem no Brasil",
           "potencial": 81,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 82,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Curiosidade cultural comentável e compartilhável."
         },
         {
           "titulo": "5 recordes brasileiros absurdos do Guinness",
           "potencial": 80,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 76,
-          "porque": "Números extremos com fonte citada."
-        },
-        {
-          "titulo": "7 comidas de festa junina fora de época no mundo",
-          "potencial": 78,
-          "alcance": 80,
+          "alcance": 82,
           "inscritos": 78,
-          "monetizacao": 77,
-          "porque": "Contraste cultural divertido e visual."
+          "monetizacao": 79,
+          "porque": "Números extremos com fonte citada."
         }
       ],
       "ideias": [
         {
           "titulo": "Ranking: os 5 panetones mais vendidos do Brasil",
-          "potencial": 91,
+          "potencial": 94,
           "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 87,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Sazonal com critério de vendas declarado."
         },
         {
           "titulo": "7 sons que todo brasileiro reconhece de olhos fechados",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 86,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Nostalgia sonora com comentários de memória."
         },
         {
           "titulo": "5 praias brasileiras com água mais transparente",
           "potencial": 88,
-          "alcance": 89,
+          "alcance": 90,
           "inscritos": 86,
           "monetizacao": 87,
           "porque": "Lista visual salvável para férias de verão."
@@ -1276,56 +1276,56 @@
         {
           "titulo": "7 ditados populares com origem que você não sabia",
           "potencial": 86,
-          "alcance": 91,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 82,
+          "monetizacao": 85,
           "porque": "Cultura e linguagem com viradas curtas."
         },
         {
           "titulo": "Ranking das 5 maiores árvores de Natal do Brasil",
-          "potencial": 83,
-          "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 81,
+          "potencial": 86,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Sazonal visual com alturas comparadas."
         },
         {
           "titulo": "7 invenções acidentais que mudaram o mundo",
           "potencial": 82,
           "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 80,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "História rápida com payoff por item."
         },
         {
           "titulo": "5 sotaques brasileiros mais difíceis de imitar",
           "potencial": 82,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 78,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Humor leve com participação nos comentários."
         },
         {
           "titulo": "7 objetos dos anos 90 que sumiram das casas",
           "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 80,
+          "alcance": 81,
+          "inscritos": 77,
+          "monetizacao": 78,
           "porque": "Nostalgia forte com marcações de amigos."
         },
         {
           "titulo": "7 truques de mágica explicados em 10 segundos cada",
           "potencial": 78,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 74,
+          "alcance": 80,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Lista rápida com retenção item a item."
         },
         {
           "titulo": "Ranking: 5 cachoeiras mais altas do Brasil",
           "potencial": 76,
           "alcance": 78,
-          "inscritos": 76,
+          "inscritos": 74,
           "monetizacao": 75,
           "porque": "Natureza extrema com dados conferidos."
         }
@@ -1335,164 +1335,164 @@
       "temas": [
         {
           "titulo": "O tio do pavê na ceia de Natal: edição 2026",
-          "potencial": 91,
-          "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 83,
+          "potencial": 94,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Sazonal com personagem que todo brasileiro conhece."
         },
         {
           "titulo": "Quando a mãe diz 'na volta a gente compra'",
           "potencial": 89,
-          "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 82,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Nostalgia cômica com identificação total."
         },
         {
           "titulo": "O vizinho que testa o som às 7h da manhã",
           "potencial": 88,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 83,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Conflito cotidiano com gag recorrente."
         },
         {
           "titulo": "A visita que abre a geladeira sem pedir",
           "potencial": 86,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 78,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Humor doméstico compartilhável."
         },
         {
           "titulo": "O amigo que sempre esquece a carteira no rolê",
           "potencial": 83,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 77,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Personagem clássico com virada no final."
         },
         {
           "titulo": "Quando o Wi-Fi cai bem na hora do gol",
           "potencial": 83,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 76,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Desespero moderno identificável."
         },
         {
           "titulo": "O chefe que marca reunião na sexta às 18h",
           "potencial": 82,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 74,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Humor de escritório com comentários de desabafo."
         },
         {
           "titulo": "A avó que acha que você está magro demais",
           "potencial": 80,
           "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 76,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Carinho e comida em humor familiar."
         },
         {
           "titulo": "Quando você finge que entendeu o que falaram",
           "potencial": 78,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 70,
+          "alcance": 80,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Constrangimento universal em esquete curta."
         },
         {
           "titulo": "O entregador que não acha seu número nunca",
           "potencial": 77,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 71,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Situação real com exagero cômico."
         }
       ],
       "ideias": [
         {
-          "titulo": "O personagem que negocia até o preço do cafezinho",
-          "potencial": 89,
-          "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 81,
-          "porque": "Exagero cômico com bordão repetível."
+          "titulo": "O amigo que promete academia todo janeiro",
+          "potencial": 95,
+          "alcance": 97,
+          "inscritos": 93,
+          "monetizacao": 94,
+          "porque": "Humor de metas de Ano Novo, compartilhável"
         },
         {
           "titulo": "A reunião de família para decidir o cardápio da ceia",
-          "potencial": 87,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 80,
+          "potencial": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Sazonal com personagens em conflito leve."
         },
         {
-          "titulo": "O aluno que só estuda na véspera: saga completa",
-          "potencial": 86,
-          "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 81,
-          "porque": "Identificação estudantil com série potencial."
+          "titulo": "O personagem que negocia até o preço do cafezinho",
+          "potencial": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Exagero cômico com bordão repetível."
         },
         {
           "titulo": "O cachorro que julga suas escolhas em silêncio",
           "potencial": 84,
-          "alcance": 91,
-          "inscritos": 84,
-          "monetizacao": 76,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Expressão animal com legenda engraçada."
         },
         {
           "titulo": "A fila do banheiro em festa de família",
           "potencial": 81,
-          "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 75,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Situação universal com timing cômico."
         },
         {
           "titulo": "O amigo fitness que vira outra pessoa no rodízio",
           "potencial": 81,
-          "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 74,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Contraste engraçado e comentável."
         },
         {
           "titulo": "Quando a bateria está em 1% e longe da tomada",
           "potencial": 80,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 72,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Tensão cômica moderna com final inesperado."
         },
         {
           "titulo": "O pai que conserta tudo com fita adesiva",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 74,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Personagem brasileiro clássico e querido."
         },
         {
           "titulo": "O síndico que conhece todos os segredos do prédio",
           "potencial": 76,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 68,
+          "alcance": 78,
+          "inscritos": 74,
+          "monetizacao": 75,
           "porque": "Personagem de série com mistério leve."
         },
         {
           "titulo": "A tia que manda bom dia com imagem todo dia",
           "potencial": 75,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 69,
+          "alcance": 77,
+          "inscritos": 73,
+          "monetizacao": 74,
           "porque": "Humor de WhatsApp com identificação total."
         }
       ]
@@ -1502,163 +1502,163 @@
         {
           "titulo": "A lenda da noiva da estrada contada por caminhoneiros",
           "potencial": 92,
-          "alcance": 98,
-          "inscritos": 91,
-          "monetizacao": 85,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Lenda rotulada com atmosfera e relatos."
         },
         {
           "titulo": "O casarão abandonado que a cidade evita à noite",
           "potencial": 89,
-          "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 84,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Local real com história e lenda separadas."
         },
         {
           "titulo": "A boneca antiga que mudava de lugar (relato de família)",
           "potencial": 88,
-          "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 85,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Relato apresentado como relato, suspense leve."
         },
         {
           "titulo": "O sino da igreja que tocou sozinho em 1987",
           "potencial": 87,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 80,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Evento local com registros e hipóteses."
         },
         {
           "titulo": "A lenda do lobisomem nas noites de lua cheia",
           "potencial": 84,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 79,
+          "alcance": 86,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Folclore brasileiro com contexto cultural."
         },
         {
           "titulo": "O quarto de hotel que ninguém reserva (lenda urbana)",
           "potencial": 83,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 78,
+          "alcance": 85,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Lenda rotulada com investigação do boato."
         },
         {
           "titulo": "A estrada de terra onde o rádio só chia",
           "potencial": 82,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 76,
+          "alcance": 84,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Atmosfera de suspense sem pânico real."
         },
         {
           "titulo": "O cemitério mais antigo do Brasil e suas histórias",
           "potencial": 80,
           "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 78,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "História e lenda com respeito e contexto."
         },
         {
           "titulo": "O apito do trem que não passa mais por ali",
           "potencial": 78,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 72,
+          "alcance": 80,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Nostalgia sombria com explicação histórica."
         },
         {
           "titulo": "A casa da esquina que acende a luz às 3h",
           "potencial": 77,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 73,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Mistério cotidiano filmável e comentável."
         }
       ],
       "ideias": [
         {
+          "titulo": "A lenda da mulher de branco na noite de Ano Novo",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Lenda rotulada com gancho de Réveillon"
+        },
+        {
           "titulo": "3 lendas brasileiras que você ouviu na infância",
           "potencial": 90,
-          "alcance": 96,
-          "inscritos": 89,
-          "monetizacao": 83,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Nostalgia de medo leve com comentários."
         },
         {
           "titulo": "O jogo do copo: o que a ciência explica",
           "potencial": 87,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 82,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Fenômeno explicado sem incentivar prática."
         },
         {
           "titulo": "A foto antiga com sombra que ninguém notou",
           "potencial": 86,
-          "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 83,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Análise visual separando fato de imaginação."
         },
         {
           "titulo": "O corredor da escola velha depois do horário",
           "potencial": 85,
-          "alcance": 91,
-          "inscritos": 84,
-          "monetizacao": 78,
-          "porque": "Cenário familiar com suspense leve."
-        },
-        {
-          "titulo": "A lenda do boto cor-de-rosa explicada para crianças",
-          "potencial": 82,
-          "alcance": 85,
+          "alcance": 87,
           "inscritos": 83,
-          "monetizacao": 77,
-          "porque": "Folclore com versão leve e educativa."
+          "monetizacao": 84,
+          "porque": "Cenário familiar com suspense leve."
         },
         {
           "titulo": "O relógio que parou na hora da despedida (relato)",
           "potencial": 81,
-          "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 76,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "História emocional com toque misterioso."
         },
         {
           "titulo": "A vila onde ninguém assobia à noite: o porquê",
           "potencial": 80,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 74,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Tradição local com origem curiosa."
         },
         {
           "titulo": "O espelho coberto nas casas antigas: a tradição",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 76,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Costume histórico com explicação cultural."
         },
         {
           "titulo": "O livro de visitas com uma assinatura impossível",
           "potencial": 76,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 70,
+          "alcance": 78,
+          "inscritos": 74,
+          "monetizacao": 75,
           "porque": "Documento curioso com investigação leve."
         },
         {
           "titulo": "A trilha da mata onde o GPS sempre falha",
           "potencial": 75,
-          "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 71,
+          "alcance": 77,
+          "inscritos": 73,
+          "monetizacao": 74,
           "porque": "Suspense com hipóteses técnicas apresentadas."
         }
       ]
@@ -1668,80 +1668,80 @@
         {
           "titulo": "A cidade onde o sol não se põe por 2 meses",
           "potencial": 93,
-          "alcance": 98,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 89,
+          "monetizacao": 92,
           "porque": "Extremo geográfico visual e evergreen."
+        },
+        {
+          "titulo": "O país onde já é Ano Novo enquanto aqui é Natal",
+          "potencial": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
+          "porque": "Sazonal com fusos horários explicados no mapa."
         },
         {
           "titulo": "O lugar mais quente habitado do planeta Terra",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 88,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Recorde com dados e vida cotidiana."
         },
         {
           "titulo": "A ilha brasileira que muda de tamanho com a maré",
           "potencial": 90,
-          "alcance": 91,
+          "alcance": 92,
           "inscritos": 88,
           "monetizacao": 89,
           "porque": "Geografia nacional pouco conhecida e visual."
         },
         {
-          "titulo": "O país onde já é Ano Novo enquanto aqui é Natal",
-          "potencial": 88,
-          "alcance": 93,
-          "inscritos": 86,
-          "monetizacao": 84,
-          "porque": "Sazonal com fusos horários explicados no mapa."
+          "titulo": "A cidade brasileira mais fria no verão",
+          "potencial": 87,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
+          "porque": "Contraintuitivo nacional com dados do clima."
         },
         {
           "titulo": "A estrada mais perigosa do Brasil em números",
           "potencial": 85,
           "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 83,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Dados oficiais com visual de mapa forte."
         },
         {
           "titulo": "O deserto que floresce depois da chuva rara",
           "potencial": 84,
           "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 82,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Contraste visual espetacular e compartilhável."
-        },
-        {
-          "titulo": "A cidade brasileira mais fria no verão",
-          "potencial": 84,
-          "alcance": 88,
-          "inscritos": 81,
-          "monetizacao": 80,
-          "porque": "Contraintuitivo nacional com dados do clima."
         },
         {
           "titulo": "O rio que corre para dois oceanos ao mesmo tempo",
           "potencial": 81,
-          "alcance": 82,
-          "inscritos": 80,
-          "monetizacao": 82,
+          "alcance": 83,
+          "inscritos": 79,
+          "monetizacao": 80,
           "porque": "Fenômeno geográfico raro explicado simples."
         },
         {
           "titulo": "O ponto do Brasil mais perto da África",
           "potencial": 80,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 76,
+          "alcance": 82,
+          "inscritos": 78,
+          "monetizacao": 79,
           "porque": "Mapa mental que muda a percepção de distância."
         },
         {
           "titulo": "A menor cidade do Brasil tem quantos moradores?",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
+          "inscritos": 76,
           "monetizacao": 77,
           "porque": "Número surpreendente com vida local."
         }
@@ -1750,23 +1750,23 @@
         {
           "titulo": "Mapa animado: o Brasil caberia dentro de quais países",
           "potencial": 91,
-          "alcance": 96,
+          "alcance": 93,
           "inscritos": 89,
-          "monetizacao": 87,
+          "monetizacao": 90,
           "porque": "Comparação de escala visual e salvável."
         },
         {
           "titulo": "A fronteira onde você almoça em dois países",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 86,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Curiosidade de fronteira com mapa próprio."
         },
         {
           "titulo": "O lago que muda de cor conforme a estação",
           "potencial": 88,
-          "alcance": 89,
+          "alcance": 90,
           "inscritos": 86,
           "monetizacao": 87,
           "porque": "Natureza visual com explicação científica."
@@ -1774,58 +1774,58 @@
         {
           "titulo": "7 capitais brasileiras que já foram outra cidade",
           "potencial": 86,
-          "alcance": 91,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 82,
+          "monetizacao": 85,
           "porque": "História geográfica em lista rápida."
+        },
+        {
+          "titulo": "Como o Réveillon acontece em 24 fusos diferentes",
+          "potencial": 85,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
+          "porque": "Sazonal global com contagem visual."
+        },
+        {
+          "titulo": "Onde o Ano Novo chega primeiro no Brasil?",
+          "potencial": 85,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
+          "porque": "Curiosidade geográfica de Réveillon"
         },
         {
           "titulo": "A montanha mais alta do Brasil fica onde, afinal?",
           "potencial": 83,
           "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 81,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Pergunta com resposta pouco conhecida."
         },
         {
           "titulo": "O arquipélago brasileiro que quase ninguém visita",
           "potencial": 82,
           "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 80,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Destino remoto com imagens impactantes."
-        },
-        {
-          "titulo": "Como o Réveillon acontece em 24 fusos diferentes",
-          "potencial": 82,
-          "alcance": 86,
-          "inscritos": 79,
-          "monetizacao": 78,
-          "porque": "Sazonal global com contagem visual."
         },
         {
           "titulo": "A cidade dividida por uma linha no meio da rua",
           "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 80,
+          "alcance": 81,
+          "inscritos": 77,
+          "monetizacao": 78,
           "porque": "Fronteira urbana curiosa e filmável."
         },
         {
           "titulo": "A praia onde o rio encontra o mar em cores distintas",
           "potencial": 78,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 74,
-          "porque": "Fenômeno visual brasileiro compartilhável."
-        },
-        {
-          "titulo": "O cânion brasileiro maior que o Grand Canyon?",
-          "potencial": 76,
-          "alcance": 78,
+          "alcance": 80,
           "inscritos": 76,
-          "monetizacao": 75,
-          "porque": "Comparação com medidas conferidas."
+          "monetizacao": 77,
+          "porque": "Fenômeno visual brasileiro compartilhável."
         }
       ]
     },
@@ -1834,81 +1834,81 @@
         {
           "titulo": "O polvo que resolve quebra-cabeças para comer",
           "potencial": 93,
-          "alcance": 98,
+          "alcance": 95,
           "inscritos": 91,
-          "monetizacao": 87,
+          "monetizacao": 92,
           "porque": "Inteligência animal filmável e surpreendente."
         },
         {
           "titulo": "Por que os gatos amassam pãozinho com as patas",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 86,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Comportamento fofo com explicação real."
         },
         {
           "titulo": "A ave que imita o som de uma motosserra",
           "potencial": 89,
           "alcance": 91,
-          "inscritos": 88,
-          "monetizacao": 87,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Som absurdo real que prende nos primeiros segundos."
         },
         {
           "titulo": "O peixe que anda fora da água por horas",
           "potencial": 88,
-          "alcance": 93,
+          "alcance": 90,
           "inscritos": 86,
-          "monetizacao": 82,
+          "monetizacao": 87,
           "porque": "Adaptação extrema com visual incomum."
         },
         {
           "titulo": "Como as formigas evitam trânsito em trilhas lotadas",
           "potencial": 85,
           "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 81,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Organização natural com lição visual."
         },
         {
           "titulo": "O cachorro que reconhece 1.000 palavras (o que o estudo mostrou)",
           "potencial": 84,
           "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 80,
+          "inscritos": 82,
+          "monetizacao": 83,
           "porque": "Pesquisa famosa com apelo emocional."
         },
         {
           "titulo": "A tartaruga que viveu mais de 190 anos",
           "potencial": 83,
-          "alcance": 88,
+          "alcance": 85,
           "inscritos": 81,
-          "monetizacao": 78,
+          "monetizacao": 82,
           "porque": "Longevidade recorde com história documentada."
         },
         {
           "titulo": "Por que os flamingos ficam rosas de verdade",
           "potencial": 81,
-          "alcance": 82,
-          "inscritos": 80,
+          "alcance": 83,
+          "inscritos": 79,
           "monetizacao": 80,
           "porque": "Cor famosa com explicação alimentar simples."
         },
         {
           "titulo": "A aranha que constrói teia do tamanho de um carro",
           "potencial": 79,
-          "alcance": 83,
-          "inscritos": 79,
-          "monetizacao": 74,
+          "alcance": 81,
+          "inscritos": 77,
+          "monetizacao": 78,
           "porque": "Escala impressionante com registro real."
         },
         {
           "titulo": "O morcego que poliniza flores à noite",
           "potencial": 78,
           "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 75,
+          "inscritos": 76,
+          "monetizacao": 77,
           "porque": "Animal injustiçado com função ecológica vital."
         }
       ],
@@ -1916,81 +1916,81 @@
         {
           "titulo": "Teste: seu gato reconhece a sua voz? Estudo explica",
           "potencial": 91,
-          "alcance": 96,
+          "alcance": 93,
           "inscritos": 89,
-          "monetizacao": 85,
+          "monetizacao": 90,
           "porque": "Interativo com comentários de tutores."
         },
         {
           "titulo": "O pinguim que volta todo ano para o mesmo humano",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 84,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "História real emocionante e compartilhável."
+        },
+        {
+          "titulo": "Por que cães têm medo de fogos e como ajudar",
+          "potencial": 88,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
+          "porque": "Fogos de fim de ano: utilidade emocional alta"
         },
         {
           "titulo": "3 animais que fingem de mortos para sobreviver",
           "potencial": 87,
           "alcance": 89,
-          "inscritos": 86,
-          "monetizacao": 85,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Estratégia natural com visual curioso."
         },
         {
           "titulo": "A coruja que gira a cabeça quase 270 graus",
           "potencial": 86,
-          "alcance": 91,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 80,
+          "monetizacao": 85,
           "porque": "Anatomia extrema explicada em segundos."
         },
         {
           "titulo": "O cavalo-marinho macho que carrega os filhotes",
           "potencial": 83,
           "alcance": 85,
-          "inscritos": 83,
-          "monetizacao": 79,
+          "inscritos": 81,
+          "monetizacao": 82,
           "porque": "Inversão de papéis real e fofa."
         },
         {
           "titulo": "Como os golfinhos se chamam pelo 'nome'",
           "potencial": 82,
           "alcance": 84,
-          "inscritos": 83,
-          "monetizacao": 78,
+          "inscritos": 80,
+          "monetizacao": 81,
           "porque": "Comunicação animal com estudo citado."
         },
         {
           "titulo": "A planta que fecha a armadilha em 0,1 segundo",
           "potencial": 81,
-          "alcance": 86,
+          "alcance": 83,
           "inscritos": 79,
-          "monetizacao": 76,
+          "monetizacao": 80,
           "porque": "Velocidade natural filmável em câmera lenta."
-        },
-        {
-          "titulo": "O urso que hiberna sem comer por 7 meses",
-          "potencial": 79,
-          "alcance": 80,
-          "inscritos": 78,
-          "monetizacao": 78,
-          "porque": "Extremo corporal com dados reais."
         },
         {
           "titulo": "O camaleão muda de cor por humor, não só camuflagem",
           "potencial": 77,
-          "alcance": 81,
-          "inscritos": 77,
-          "monetizacao": 72,
+          "alcance": 79,
+          "inscritos": 75,
+          "monetizacao": 76,
           "porque": "Mito corrigido com fato verificável."
         },
         {
           "titulo": "A abelha que avisa onde está a flor dançando",
           "potencial": 76,
           "alcance": 78,
-          "inscritos": 76,
-          "monetizacao": 73,
+          "inscritos": 74,
+          "monetizacao": 75,
           "porque": "Comunicação complexa explicada visualmente."
         }
       ]
@@ -2002,7 +2002,7 @@
           "potencial": 94,
           "alcance": 96,
           "inscritos": 92,
-          "monetizacao": 95,
+          "monetizacao": 93,
           "porque": "Busca forte por longevidade com promessa educacional e salvável."
         },
         {
@@ -2010,154 +2010,154 @@
           "potencial": 92,
           "alcance": 94,
           "inscritos": 90,
-          "monetizacao": 92,
+          "monetizacao": 91,
           "porque": "Hábito simples, visual e fácil de testar no dia a dia."
         },
         {
           "titulo": "O que acontece com seu corpo quando você dorme bem por 30 dias",
           "potencial": 92,
-          "alcance": 93,
-          "inscritos": 91,
-          "monetizacao": 90,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Desafio de 30 dias gera série, retorno e comentários."
         },
         {
           "titulo": "Força depois dos 40: por que músculo vira poupança",
           "potencial": 92,
-          "alcance": 92,
+          "alcance": 94,
           "inscritos": 90,
-          "monetizacao": 94,
+          "monetizacao": 91,
           "porque": "Público 40+ com alto valor para anunciantes de saúde."
         },
         {
           "titulo": "Zonas azuis: o que os lugares mais longevos têm em comum",
           "potencial": 90,
-          "alcance": 91,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "História + ciência com curiosidade global comprovada."
         },
         {
           "titulo": "Proteína no café da manhã: o que muda na sua fome",
           "potencial": 90,
-          "alcance": 90,
+          "alcance": 92,
           "inscritos": 88,
-          "monetizacao": 93,
+          "monetizacao": 89,
           "porque": "Tema prático de alimentação com alto salvamento."
         },
         {
           "titulo": "Seu equilíbrio em 10 segundos diz muito sobre seu envelhecimento",
           "potencial": 88,
-          "alcance": 89,
-          "inscritos": 87,
-          "monetizacao": 88,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Teste interativo simples que prende até o fim."
         },
         {
           "titulo": "Por que sentar o dia todo cansa mais que caminhar",
           "potencial": 88,
-          "alcance": 88,
+          "alcance": 90,
           "inscritos": 86,
-          "monetizacao": 89,
+          "monetizacao": 87,
           "porque": "Dor cotidiana de quem trabalha sentado, identificação total."
         },
         {
           "titulo": "Alongar de manhã: mito, verdade e o que realmente importa",
           "potencial": 86,
-          "alcance": 86,
+          "alcance": 88,
           "inscritos": 84,
-          "monetizacao": 87,
+          "monetizacao": 85,
           "porque": "Dúvida comum com resposta curta e compartilhável."
         },
         {
           "titulo": "Água, sono e luz do sol: o trio subestimado da energia",
           "potencial": 85,
-          "alcance": 85,
-          "inscritos": 84,
-          "monetizacao": 86,
+          "alcance": 87,
+          "inscritos": 83,
+          "monetizacao": 84,
           "porque": "Evergreen de bem-estar sem custo, fácil de aplicar."
         }
       ],
       "ideias": [
         {
+          "titulo": "Calor de verão: hidratação e sinais de alerta",
+          "potencial": 94,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
+          "porque": "Educacional e sazonal, sem promessa"
+        },
+        {
           "titulo": "Desafio 7 dias: 10 minutos de caminhada após o almoço",
           "potencial": 91,
           "alcance": 93,
-          "inscritos": 90,
+          "inscritos": 89,
           "monetizacao": 90,
           "porque": "Formato desafio cria retorno diário e prova social."
         },
         {
           "titulo": "3 exercícios de força sem equipamento para iniciantes",
           "potencial": 91,
-          "alcance": 91,
-          "inscritos": 90,
-          "monetizacao": 93,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Busca constante de treino em casa, série natural."
         },
         {
           "titulo": "Teste do sentar e levantar: tente em casa com segurança",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 89,
-          "monetizacao": 88,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Interativo, visual e muito comentado."
         },
         {
           "titulo": "Monte um prato colorido em 60 segundos",
           "potencial": 90,
-          "alcance": 90,
-          "inscritos": 87,
-          "monetizacao": 92,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Visual apetitoso com dica prática salvável."
         },
         {
           "titulo": "O que os centenários comem no café da manhã",
           "potencial": 90,
-          "alcance": 90,
+          "alcance": 92,
           "inscritos": 88,
-          "monetizacao": 91,
+          "monetizacao": 89,
           "porque": "Curiosidade alimentar ligada à longevidade."
         },
         {
           "titulo": "Sua rotina de sono em 5 ajustes pequenos",
           "potencial": 89,
-          "alcance": 89,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Lista aplicável com alto salvamento."
         },
         {
           "titulo": "Checklist anual de saúde: o que conversar com seu médico",
           "potencial": 87,
-          "alcance": 84,
-          "inscritos": 86,
-          "monetizacao": 92,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Utilidade alta e confiança, sem substituir consulta."
         },
         {
           "titulo": "Postura no celular: o pescoço agradece em 1 minuto",
           "potencial": 86,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 86,
+          "alcance": 88,
+          "inscritos": 84,
+          "monetizacao": 85,
           "porque": "Dor universal com demonstração rápida."
         },
         {
           "titulo": "Respiração 4-4-6 para desacelerar antes de dormir",
           "potencial": 86,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 88,
-          "porque": "Prática guiada curta, boa retenção e replay."
-        },
-        {
-          "titulo": "Escada ou elevador: a conta de um ano",
-          "potencial": 85,
-          "alcance": 85,
+          "alcance": 88,
           "inscritos": 84,
           "monetizacao": 85,
-          "porque": "Número acumulado surpreende e motiva."
+          "porque": "Prática guiada curta, boa retenção e replay."
         }
       ]
     },
@@ -2172,49 +2172,49 @@
           "porque": "Receitas é busca gigante; rapidez + poucos ingredientes salva e compartilha."
         },
         {
+          "titulo": "Sobremesa de Natal com 3 ingredientes e zero forno",
+          "potencial": 95,
+          "alcance": 97,
+          "inscritos": 93,
+          "monetizacao": 94,
+          "porque": "Sazonal de dezembro, visual forte e fácil de replicar."
+        },
+        {
           "titulo": "O frango suculento de frigideira que nunca resseca",
           "potencial": 93,
           "alcance": 95,
-          "inscritos": 92,
+          "inscritos": 91,
           "monetizacao": 92,
           "porque": "Proteína do dia a dia com técnica simples e payoff visual."
         },
         {
-          "titulo": "Sobremesa de Natal com 3 ingredientes e zero forno",
+          "titulo": "Arroz soltinho sempre: o erro que quase todo mundo comete",
           "potencial": 92,
           "alcance": 94,
           "inscritos": 90,
           "monetizacao": 91,
-          "porque": "Sazonal de dezembro, visual forte e fácil de replicar."
-        },
-        {
-          "titulo": "Arroz soltinho sempre: o erro que quase todo mundo comete",
-          "potencial": 92,
-          "alcance": 93,
-          "inscritos": 91,
-          "monetizacao": 90,
           "porque": "Base da cozinha brasileira, utilidade máxima."
         },
         {
           "titulo": "Marmita da semana em 1 hora: o passo a passo completo",
           "potencial": 92,
-          "alcance": 92,
-          "inscritos": 92,
-          "monetizacao": 93,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Planejamento semanal gera série e inscritos fiéis."
         },
         {
           "titulo": "Air fryer: 7 coisas que ficam melhores do que você imagina",
           "potencial": 91,
-          "alcance": 92,
-          "inscritos": 90,
-          "monetizacao": 92,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Aparelho popular com lista testável e comentável."
         },
         {
           "titulo": "Bolo de caneca fofinho em 3 minutos",
           "potencial": 90,
-          "alcance": 91,
+          "alcance": 92,
           "inscritos": 88,
           "monetizacao": 89,
           "porque": "Formato curto clássico com alta repetição."
@@ -2222,81 +2222,97 @@
         {
           "titulo": "Molho de tomate caseiro que congela por meses",
           "potencial": 90,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Economia + sabor, salvável para fazer no fim de semana."
         },
         {
           "titulo": "Jantar barato para 4 pessoas com o que tem na geladeira",
           "potencial": 89,
-          "alcance": 89,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Economia doméstica com identificação imediata."
         },
         {
           "titulo": "Pão de queijo de frigideira em 10 minutos",
           "potencial": 89,
-          "alcance": 90,
-          "inscritos": 89,
+          "alcance": 91,
+          "inscritos": 87,
           "monetizacao": 88,
           "porque": "Clássico brasileiro em versão rápida e visual."
         }
       ],
       "ideias": [
         {
+          "titulo": "Pavê fácil de Natal com camadas que não desmancham",
+          "potencial": 96,
+          "alcance": 98,
+          "inscritos": 94,
+          "monetizacao": 95,
+          "porque": "Ceia de Natal: busca no pico"
+        },
+        {
           "titulo": "Transforme sobras da ceia em 3 pratos novos",
-          "potencial": 91,
-          "alcance": 93,
-          "inscritos": 90,
-          "monetizacao": 90,
+          "potencial": 94,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
           "porque": "Sazonal pós-Natal com economia e criatividade."
         },
         {
           "titulo": "5 temperos que mudam qualquer prato sem gastar muito",
           "potencial": 91,
-          "alcance": 91,
-          "inscritos": 90,
-          "monetizacao": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Lista prática com alto valor percebido."
         },
         {
           "titulo": "Teste: ovo cozido perfeito em 6, 8 e 10 minutos",
           "potencial": 90,
           "alcance": 92,
-          "inscritos": 89,
-          "monetizacao": 88,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Comparação visual que gera comentários e salvamento."
         },
         {
           "titulo": "Congele certo: o guia visual da sua geladeira",
           "potencial": 90,
-          "alcance": 89,
-          "inscritos": 90,
-          "monetizacao": 92,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Utilidade doméstica salvável e série natural."
         },
         {
           "titulo": "Salada que não murcha na marmita: a montagem em camadas",
           "potencial": 89,
-          "alcance": 88,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Visual bonito com dica que resolve dor real."
+        },
+        {
+          "titulo": "Farofa crocante de Natal em 8 minutos",
+          "potencial": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
+          "porque": "Acompanhamento sazonal muito buscado."
         },
         {
           "titulo": "Sanduíche crocante de frigideira em 5 minutos",
           "potencial": 88,
           "alcance": 90,
-          "inscritos": 87,
-          "monetizacao": 88,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Lanche rápido com som e textura que prendem."
         },
         {
           "titulo": "Chocolate quente cremoso com 4 ingredientes",
           "potencial": 88,
-          "alcance": 89,
+          "alcance": 90,
           "inscritos": 86,
           "monetizacao": 87,
           "porque": "Sazonal aconchegante com payoff visual."
@@ -2304,26 +2320,10 @@
         {
           "titulo": "Omelete de hotel em casa: a técnica da manteiga",
           "potencial": 88,
-          "alcance": 88,
-          "inscritos": 87,
-          "monetizacao": 88,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Técnica simples com resultado impressionante."
-        },
-        {
-          "titulo": "Suco verde que realmente fica gostoso",
-          "potencial": 87,
-          "alcance": 86,
-          "inscritos": 85,
-          "monetizacao": 89,
-          "porque": "Saúde + sabor, público fiel e anunciantes fortes."
-        },
-        {
-          "titulo": "Farofa crocante de Natal em 8 minutos",
-          "potencial": 86,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 86,
-          "porque": "Acompanhamento sazonal muito buscado."
         }
       ]
     },
@@ -2332,329 +2332,329 @@
         {
           "titulo": "Como ser mais produtivo sem acordar às 5 da manhã",
           "potencial": 93,
-          "alcance": 94,
-          "inscritos": 92,
-          "monetizacao": 94,
+          "alcance": 95,
+          "inscritos": 91,
+          "monetizacao": 92,
           "porque": "Busca direta forte e quebra de mito do guru da madrugada."
         },
         {
           "titulo": "A regra dos 2 minutos que destrava sua lista inteira",
           "potencial": 92,
-          "alcance": 93,
-          "inscritos": 91,
-          "monetizacao": 92,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Técnica simples, aplicável hoje, alto salvamento."
         },
         {
           "titulo": "Por que seu cérebro foge da tarefa mais importante",
           "potencial": 92,
-          "alcance": 92,
+          "alcance": 94,
           "inscritos": 90,
-          "monetizacao": 93,
+          "monetizacao": 91,
           "porque": "Psicologia prática com identificação total."
         },
         {
           "titulo": "Planeje a semana em 15 minutos no domingo",
           "potencial": 91,
-          "alcance": 90,
-          "inscritos": 91,
-          "monetizacao": 93,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Ritual semanal gera retorno e série fixa."
         },
         {
           "titulo": "Método Pomodoro explicado em 60 segundos",
           "potencial": 90,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Clássico buscado por estudantes e profissionais."
         },
         {
           "titulo": "Celular longe por 1 hora: o que muda no seu foco",
           "potencial": 90,
-          "alcance": 91,
-          "inscritos": 89,
-          "monetizacao": 91,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Experimento simples com resultado comentável."
         },
         {
           "titulo": "Hábitos pequenos que somam 1% ao dia",
           "potencial": 90,
-          "alcance": 89,
-          "inscritos": 90,
-          "monetizacao": 92,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Conceito famoso em formato curto e motivador."
         },
         {
           "titulo": "Dizer não sem culpa: 3 frases prontas para usar",
           "potencial": 89,
-          "alcance": 89,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Habilidade social prática e compartilhável."
         },
         {
           "titulo": "Ambiente bagunçado, mente bagunçada? O que a ciência diz",
           "potencial": 88,
-          "alcance": 88,
+          "alcance": 90,
           "inscritos": 86,
-          "monetizacao": 89,
+          "monetizacao": 87,
           "porque": "Curiosidade com aplicação imediata na mesa de trabalho."
         },
         {
           "titulo": "Revisão da noite: feche o dia em 5 minutos",
           "potencial": 88,
-          "alcance": 87,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Ritual de encerramento salvável e repetível."
         }
       ],
       "ideias": [
         {
+          "titulo": "Meta de Ano Novo que sobrevive a fevereiro",
+          "potencial": 94,
+          "alcance": 96,
+          "inscritos": 92,
+          "monetizacao": 93,
+          "porque": "Sazonal de dezembro/janeiro com método anti-fracasso."
+        },
+        {
+          "titulo": "Retrospectiva do ano em 10 minutos: o que repetir",
+          "potencial": 93,
+          "alcance": 95,
+          "inscritos": 91,
+          "monetizacao": 92,
+          "porque": "Fechamento de ano com método honesto"
+        },
+        {
           "titulo": "Desafio 7 dias sem rede social na primeira hora",
           "potencial": 91,
-          "alcance": 92,
-          "inscritos": 90,
-          "monetizacao": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Desafio com retorno diário e relatos nos comentários."
         },
         {
           "titulo": "Sua lista de tarefas em 3 prioridades reais",
           "potencial": 91,
-          "alcance": 91,
-          "inscritos": 90,
-          "monetizacao": 92,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Método visual simples que resolve sobrecarga."
-        },
-        {
-          "titulo": "Meta de Ano Novo que sobrevive a fevereiro",
-          "potencial": 91,
-          "alcance": 90,
-          "inscritos": 90,
-          "monetizacao": 92,
-          "porque": "Sazonal de dezembro/janeiro com método anti-fracasso."
         },
         {
           "titulo": "Timer de foco comigo: 25 minutos de trabalho profundo",
           "potencial": 90,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Formato companhia que gera inscritos fiéis."
         },
         {
           "titulo": "Esvazie a cabeça no papel em 4 minutos",
           "potencial": 89,
-          "alcance": 89,
-          "inscritos": 88,
-          "monetizacao": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Técnica anti-ansiedade prática e rápida."
         },
         {
           "titulo": "Checklist de foco para estudar sem travar",
           "potencial": 89,
-          "alcance": 88,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Público estudante fiel e salvamento alto."
         },
         {
           "titulo": "Notificações desligadas por um dia: o relato",
           "potencial": 88,
-          "alcance": 88,
-          "inscritos": 87,
-          "monetizacao": 90,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Experimento identificável com virada no final."
         },
         {
           "titulo": "Organize seus arquivos digitais em 20 minutos",
           "potencial": 88,
-          "alcance": 86,
-          "inscritos": 87,
-          "monetizacao": 91,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Dor moderna com antes/depois satisfatório."
         },
         {
           "titulo": "Uma tarefa chata por dia: o efeito acumulado",
           "potencial": 88,
-          "alcance": 87,
-          "inscritos": 88,
-          "monetizacao": 89,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Simples, motivador e fácil de comentar."
-        },
-        {
-          "titulo": "A reunião que poderia ser um áudio de 2 minutos",
-          "potencial": 87,
-          "alcance": 87,
-          "inscritos": 85,
-          "monetizacao": 88,
-          "porque": "Humor corporativo compartilhável."
         }
       ]
     },
     "casa-organizacao-limpeza": {
       "temas": [
         {
+          "titulo": "Desapego de fim de ano: 30 itens em 30 minutos",
+          "potencial": 93,
+          "alcance": 95,
+          "inscritos": 91,
+          "monetizacao": 92,
+          "porque": "Sazonal de dezembro com desafio comentável."
+        },
+        {
           "titulo": "Organização da casa em 15 minutos por dia: o sistema simples",
           "potencial": 92,
-          "alcance": 93,
-          "inscritos": 92,
-          "monetizacao": 92,
+          "alcance": 94,
+          "inscritos": 90,
+          "monetizacao": 91,
           "porque": "Busca consistente com competição menor e salvamento alto."
         },
         {
           "titulo": "Limpeza da casa: a ordem certa que economiza metade do tempo",
           "potencial": 91,
-          "alcance": 92,
-          "inscritos": 91,
-          "monetizacao": 91,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Método passo a passo muito buscado e replicável."
         },
         {
           "titulo": "Geladeira organizada que dura a semana inteira",
           "potencial": 91,
-          "alcance": 91,
-          "inscritos": 90,
-          "monetizacao": 92,
+          "alcance": 93,
+          "inscritos": 89,
+          "monetizacao": 90,
           "porque": "Antes/depois visual com utilidade imediata."
         },
         {
           "titulo": "Guarda-roupa enxuto: dobre tudo do mesmo tamanho",
           "potencial": 90,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 90,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Visual satisfatório clássico de organização."
         },
         {
           "titulo": "5 cantos da casa que acumulam sujeira sem você ver",
           "potencial": 90,
-          "alcance": 91,
+          "alcance": 92,
           "inscritos": 88,
           "monetizacao": 89,
           "porque": "Curiosidade doméstica com revelação visual."
         },
         {
-          "titulo": "Desapego de fim de ano: 30 itens em 30 minutos",
-          "potencial": 90,
-          "alcance": 90,
-          "inscritos": 89,
-          "monetizacao": 90,
-          "porque": "Sazonal de dezembro com desafio comentável."
-        },
-        {
           "titulo": "Rotina de limpeza semanal para quem trabalha fora",
           "potencial": 90,
-          "alcance": 88,
-          "inscritos": 90,
-          "monetizacao": 91,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Público fiel, série natural e salvamento."
         },
         {
           "titulo": "Casa cheirosa sem gastar com aromatizador caro",
           "potencial": 89,
-          "alcance": 89,
+          "alcance": 91,
           "inscritos": 87,
-          "monetizacao": 90,
+          "monetizacao": 88,
           "porque": "Economia + sensorial, compartilhável."
         },
         {
           "titulo": "Banheiro pequeno organizado com 4 soluções baratas",
           "potencial": 89,
-          "alcance": 88,
-          "inscritos": 88,
-          "monetizacao": 91,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Dor comum com soluções visuais e baratas."
         },
         {
           "titulo": "Produtos de limpeza que você não precisa comprar",
           "potencial": 89,
-          "alcance": 89,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Economia doméstica com quebra de mito."
         }
       ],
       "ideias": [
         {
+          "titulo": "Visitas no Natal: casa pronta sem faxina pesada",
+          "potencial": 97,
+          "alcance": 99,
+          "inscritos": 95,
+          "monetizacao": 96,
+          "porque": "Receber visitas é a dor da estação"
+        },
+        {
+          "titulo": "Faxina de Ano Novo: o roteiro cômodo por cômodo",
+          "potencial": 93,
+          "alcance": 95,
+          "inscritos": 91,
+          "monetizacao": 92,
+          "porque": "Sazonal forte entre dezembro e janeiro."
+        },
+        {
           "titulo": "Antes e depois: a gaveta da bagunça em 10 minutos",
           "potencial": 91,
-          "alcance": 92,
-          "inscritos": 90,
+          "alcance": 93,
+          "inscritos": 89,
           "monetizacao": 90,
           "porque": "Transformação visual que prende e satisfaz."
         },
         {
           "titulo": "Etiquetas que mudam a despensa inteira",
           "potencial": 90,
-          "alcance": 89,
-          "inscritos": 89,
-          "monetizacao": 91,
+          "alcance": 92,
+          "inscritos": 88,
+          "monetizacao": 89,
           "porque": "Visual organizado com alto salvamento."
         },
         {
           "titulo": "Mala de viagem organizada em cubos: teste real",
           "potencial": 90,
-          "alcance": 89,
+          "alcance": 92,
           "inscritos": 88,
-          "monetizacao": 92,
+          "monetizacao": 89,
           "porque": "Viagem de fim de ano, visual e útil."
-        },
-        {
-          "titulo": "Faxina de Ano Novo: o roteiro cômodo por cômodo",
-          "potencial": 90,
-          "alcance": 90,
-          "inscritos": 90,
-          "monetizacao": 91,
-          "porque": "Sazonal forte entre dezembro e janeiro."
         },
         {
           "titulo": "Limpe o fogão sem esfregar por horas",
           "potencial": 89,
-          "alcance": 90,
-          "inscritos": 88,
-          "monetizacao": 89,
+          "alcance": 91,
+          "inscritos": 87,
+          "monetizacao": 88,
           "porque": "Dor doméstica clássica com payoff visual."
         },
         {
           "titulo": "Caixa de entrada da casa: acabe com papéis na mesa",
           "potencial": 88,
-          "alcance": 87,
-          "inscritos": 88,
-          "monetizacao": 90,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Sistema prático para bagunça invisível."
-        },
-        {
-          "titulo": "Plantas em casa: o cantinho verde sem gastar muito",
-          "potencial": 88,
-          "alcance": 87,
-          "inscritos": 87,
-          "monetizacao": 90,
-          "porque": "Estética forte e público fiel."
         },
         {
           "titulo": "Checklist de visita chegando: casa pronta em 30 minutos",
           "potencial": 88,
-          "alcance": 88,
-          "inscritos": 87,
-          "monetizacao": 90,
+          "alcance": 90,
+          "inscritos": 86,
+          "monetizacao": 87,
           "porque": "Sazonal de festas com urgência real."
         },
         {
           "titulo": "Cama posta de hotel em 2 minutos",
           "potencial": 87,
-          "alcance": 88,
-          "inscritos": 86,
-          "monetizacao": 88,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Visual aconchegante e técnica simples."
         },
         {
           "titulo": "Fios e cabos domados atrás da TV",
           "potencial": 87,
-          "alcance": 86,
-          "inscritos": 86,
-          "monetizacao": 89,
+          "alcance": 89,
+          "inscritos": 85,
+          "monetizacao": 86,
           "porque": "Antes/depois muito satisfatório."
         }
       ]
